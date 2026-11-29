@@ -1,0 +1,449 @@
+[
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "gdpr-028",
+    "question": "What is one condition under which a transfer of personal data to a third country may take place in the absence of an adequacy decision or appropriate safeguards, according to GDPR Article 49?",
+    "reference_answer": "One condition under which a transfer of personal data to a third country may take place in the absence of an adequacy decision or appropriate safeguards is that the data subject has explicitly consented to the proposed transfer, after having been informed of the possible risks of such transfers for the data subject due to the absence of an adequacy decision and appropriate safeguards (GDPR Article 49(1)(a)).",
+    "M1_prediction": "The data protection officer is ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring compliance with data protection regulations, which includes ensuring that the GDPR Article 39(1)(b), the controller or processor. This includes a third countries, which states that the controller or processor.",
+    "M1_F1": 17.48,
+    "M2_prediction": "A transfer of personal data to a third country must be transferred to a third country. According to GDPR Article 49(1)(b), the transfer of personal data to a third country must be transferred to a third country. According to GDPR Article 49(1)(b), the transfer of personal data to a third country is not necessary for a transfer of personal data to a third country. According to GDPR Article 49(1)(b), the transfer of personal data to a third country is not necessary for a transfer of personal data subject to a transfer of personal data to a transfer of personal data to a transfer of personal data to GDPR Article 49(1)(b of personal data to the GDPR Article 49(1)(b of personal data to",
+    "M2_F1": 25.93,
+    "M3_prediction": "A transfer of personal data to a third country or an international organisation may take place in a separate country. According to Article 46(1)(b), the controller or processor must provide appropriate safeguards to the data subject's consent, as stipulated in Article 41(1). This includes ensuring that the data subjects are subject to an adequacy decision (GDPR), which states that a transfer is not only permitted by the GDPR.",
+    "M3_F1": 46.96,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 45(1)",
+      "Regulation (EU) 2016/679 (GDPR), Article 46(1)",
+      "Regulation (EU) 2016/679 (GDPR), Article 45(7)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03227,
+        "dense_score": 0.751,
+        "chunk_id": 407,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 45(1)",
+        "type": "article",
+        "number": 45,
+        "paragraph": 1,
+        "title": "Transfers on the basis of an adequacy decision",
+        "text": "Article 45 (Transfers on the basis of an adequacy decision) - Paragraph 1: A transfer of personal data to a third country or an international organisation may take place where the Commission has decided that the third country, a territory or one or more specified sectors within that third country, or the international organisation in question ensures an adequate level of protection. Such a transfer shall not require any specific authorisation."
+      },
+      {
+        "rank": 2,
+        "score": 0.03175,
+        "dense_score": 0.7297,
+        "chunk_id": 416,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 46(1)",
+        "type": "article",
+        "number": 46,
+        "paragraph": 1,
+        "title": "Transfers subject to appropriate safeguards",
+        "text": "Article 46 (Transfers subject to appropriate safeguards) - Paragraph 1: In the absence of a decision pursuant to Article 45(3), a controller or processor may transfer personal data to a third country or an international organisation only if the controller or processor has provided appropriate safeguards, and on condition that enforceable data subject rights and effective legal remedies for data subjects are available."
+      },
+      {
+        "rank": 3,
+        "score": 0.03126,
+        "dense_score": 0.7318,
+        "chunk_id": 413,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 45(7)",
+        "type": "article",
+        "number": 45,
+        "paragraph": 7,
+        "title": "Transfers on the basis of an adequacy decision",
+        "text": "Article 45 (Transfers on the basis of an adequacy decision) - Paragraph 7: A decision pursuant to paragraph 5 of this Article is without prejudice to transfers of personal data to the third country, a territory or one or more specified sectors within that third country, or the international organisation in question pursuant to Articles 46 to 49."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "gdpr-067",
+    "question": "A private foundation with a political aim processes data on its members' political opinions. Can this foundation, as part of its legitimate activities, also process data on members' past criminal convictions to ensure they align with the foundation's principles?",
+    "reference_answer": "No, this processing would not be lawful. While a not-for-profit body with a political aim may process special category data such as political opinions relating to its members under specific conditions, data relating to criminal convictions is governed by a different and more restrictive set of rules. The processing of data on criminal convictions and offences is only lawful if it is carried out under the control of an official authority or is specifically authorised by Union or Member State law that provides for appropriate safeguards. The exception for the legitimate activities of a foundation found in Article 9 does not apply to the processing of data about criminal convictions, which is exclusively regulated by Article 10.",
+    "M1_prediction": "The data protection officer is outlined in Article 39(1)(b, which states that the data protection officer is ensuring compliance with the GDPR Article 39(1).",
+    "M1_F1": 15.62,
+    "M2_prediction": "A private foundation with a political purpose, as outlined in Article 46(1)(b).",
+    "M2_F1": 10.26,
+    "M3_prediction": "The processing of personal data is carried out by a controller or processor. This includes ensuring that the data subjects adhere to the principles of the GDPR.",
+    "M3_F1": 20.16,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 56",
+      "Regulation (EU) 2016/679 (GDPR), Recital 97",
+      "Regulation (EU) 2016/679 (GDPR), Recital 158"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03175,
+        "dense_score": 0.3859,
+        "chunk_id": 72,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 56",
+        "type": "recital",
+        "number": 56,
+        "paragraph": null,
+        "title": "Recital 56",
+        "text": "Recital 56: Where in the course of electoral activities, the operation of the democratic system in a Member State requires that political parties compile personal data on people's political opinions, the processing of such data may be permitted for reasons of public interest, provided that appropriate safeguards are established."
+      },
+      {
+        "rank": 2,
+        "score": 0.03058,
+        "dense_score": 0.3611,
+        "chunk_id": 121,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 97",
+        "type": "recital",
+        "number": 97,
+        "paragraph": null,
+        "title": "Recital 97",
+        "text": "Recital 97: Where the processing is carried out by a public authority, except for courts or independent judicial authorities when acting in their judicial capacity, where, in the private sector, processing is carried out by a controller whose core activities consist of processing operations that require regular and systematic monitoring of the data subjects on a large scale, or where the core activities of the controller or the processor consist of processing on a large scale of special categories of personal data and data relating to criminal convictions and offences, a person with expert knowledge of data protection law and practices should assist the controller or processor to monitor internal compliance with this Regulation. In the private sector, the core activities of a controller relate to its primary activities and do not relate to the processing of personal data as ancillary activities. The necessary level of expert knowledge should be determined in particular according to the data processing operations carried out 4.5.2016 L 119/18 Official Journal of the European Union EN and the protection required for the personal data processed by the controller or the processor. Such data protection officers, whether or not they are an employee of the controller, should be in a position to perform their duties and tasks in an independent manner."
+      },
+      {
+        "rank": 3,
+        "score": 0.02947,
+        "dense_score": 0.3766,
+        "chunk_id": 191,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 158",
+        "type": "recital",
+        "number": 158,
+        "paragraph": null,
+        "title": "Recital 158",
+        "text": "Recital 158: Where personal data are processed for archiving purposes, this Regulation should also apply to that processing, bearing in mind that this Regulation should not apply to deceased persons. Public authorities or public or private bodies that hold records of public interest should be services which, pursuant to Union or Member State law, have a legal obligation to acquire, preserve, appraise, arrange, describe, communicate, promote, disseminate and provide access to records of enduring value for general public interest. Member States should also be authorised to provide for the further processing of personal data for archiving purposes, for example with a view to providing specific information related to the political behaviour under former totalitarian state regimes, genocide, crimes against humanity, in particular the Holocaust, or war crimes. 4.5.2016 L 119/29 Official Journal of the European Union EN"
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "gdpr-063",
+    "question": "An organization lawfully collected employee photographs solely for creating staff ID cards. Can it later use these same photographs to implement a facial recognition system for building access control without obtaining new authorization?",
+    "reference_answer": "No, the organization cannot repurpose the photographs for a facial recognition system without a new, specific legal basis. The initial collection was for a specified purpose (ID cards), and using them for biometric identification constitutes further processing for an incompatible purpose, violating the 'purpose limitation' principle. Furthermore, processing biometric data for the purpose of uniquely identifying a person is generally prohibited as it falls under special categories of personal data, unless a specific exception applies, such as obtaining the data subject's explicit consent for this new purpose.",
+    "M1_prediction": "The data protection officer is ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring compliance with data protection regulations, which includes a third countries.. This is not the controller or processor. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes a third countries. This includes outlined in Article 46. This is not only a third countries, which states that the controller or processor.",
+    "M1_F1": 5.03,
+    "M2_prediction": "The organization must implement a facial recognition system for obtaining new authorization.",
+    "M2_F1": 16.47,
+    "M3_prediction": "The data subject’s data subject is not subject to the processing of personal data, as stipulated in Article 5(1)(b), which includes ensuring that the data subject's consent, as outlined in Article 6(1). Therefore, the controller must ensure that personal data is subject to a legal basis, as stated in Article 4(1). Thus, the processing must be handled by a controller or processor or processor (GDPR), which is responsible for monitoring compliance with the GDPR.",
+    "M3_F1": 21.28,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 51",
+      "Regulation (EU) 2016/679 (GDPR), Article 5(1)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 57"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03227,
+        "dense_score": 0.4391,
+        "chunk_id": 65,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 51",
+        "type": "recital",
+        "number": 51,
+        "paragraph": null,
+        "title": "Recital 51",
+        "text": "Recital 51: Personal data which are, by their nature, particularly sensitive in relation to fundamental rights and freedoms merit specific protection as the context of their processing could create significant risks to the fundamental rights and freedoms. Those personal data should include personal data revealing racial or ethnic origin, whereby the use of the term ‘racial origin’ in this Regulation does not imply an acceptance by the Union of theories which attempt to determine the existence of separate human races. The processing of photographs should not systemati­ cally be considered to be processing of special categories of personal data as they are covered by the definition of biometric data only when processed through a specific technical means allowing the unique identification or authentication of a natural person. Such personal data should not be processed, unless processing is allowed in specific cases set out in this Regulation, taking into account that Member States law may lay down specific provisions on data protection in order to adapt the application of the rules of this Regulation for compliance with a legal obligation or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller. In addition to the specific requirements for such processing, the general principles and other rules of this Regulation should apply, in particular as regards the conditions for lawful processing. Derogations from the general prohibition for processing such special categories of personal data should be explicitly provided, inter alia, where"
+      },
+      {
+        "rank": 2,
+        "score": 0.01639,
+        "dense_score": 0.0,
+        "chunk_id": 227,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 5(1)",
+        "type": "article",
+        "number": 5,
+        "paragraph": 1,
+        "title": "Principles relating to processing of personal data",
+        "text": "Article 5 (Principles relating to processing of personal data) - Paragraph 1: Personal data shall be: (a) processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’); (b) collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; further processing for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes shall, in accordance with Article 89(1), not be considered to be incompatible with the initial purposes (‘purpose limitation’); (c) adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimisation’); (d) accurate and, where necessary, kept up to date; every reasonable step must be taken to ensure that personal data that are inaccurate, having regard to the purposes for which they are processed, are erased or rectified without delay (‘accuracy’); 4.5.2016 L 119/35 Official Journal of the European Union EN (1) Directive (EU) 2015/1535 of the European Parliament and of the Council of 9 September 2015 laying down a procedure for the provision of information in the field of technical regulations and of rules on Information Society services (OJ L 241, 17.9.2015, p. 1). (e) kept in a form which permits identification of data subjects for no longer than is necessary for the purposes for which the personal data are processed; personal data may be stored for longer periods insofar as the personal data will be processed solely for archiving purposes in the public interest, scientific or historical research purposes"
+      },
+      {
+        "rank": 3,
+        "score": 0.01613,
+        "dense_score": 0.3915,
+        "chunk_id": 73,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 57",
+        "type": "recital",
+        "number": 57,
+        "paragraph": null,
+        "title": "Recital 57",
+        "text": "Recital 57: If the personal data processed by a controller do not permit the controller to identify a natural person, the data controller should not be obliged to acquire additional information in order to identify the data subject for the sole purpose of complying with any provision of this Regulation. However, the controller should not refuse to take additional information provided by the data subject in order to support the exercise of his or her rights. Identification should include the digital identification of a data subject, for example through authentication mechanism such as the same credentials, used by the data subject to log-in to the on-line service offered by the data controller."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "gdpr-072",
+    "question": "An employer uses employee medical records to build a predictive model for future staff absenteeism, claiming this is necessary for the legitimate business interest of workforce planning. Is this processing lawful on that basis alone?",
+    "reference_answer": "No, this processing is not lawful on the basis of legitimate interests alone. While legitimate interests can be a valid legal basis for processing personal data under the GDPR, the data in question—employee medical records—qualifies as 'data concerning health,' which is a special category of personal data. The processing of such special categories is generally prohibited unless one of the specific exceptions applies. Therefore, in addition to establishing a lawful basis like legitimate interests, the employer must also satisfy one of the specific conditions for processing special category data, such as obtaining the employees' explicit consent or demonstrating that the processing is necessary for assessing the working capacity of the employee under specific legal safeguards.",
+    "M1_prediction": "The data protection officer is ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring ensuring compliance with data protection regulations, which includes ensuring ensuring ensuring ensuring ensuring ensuring ensuring a third countries........................... This is not for monitoring compliance with data protection regulations, as outlined in Article 39(1)(b), the controller or processor, which includes outlined in Article 39(1), which includes outlined in Article 39(1).",
+    "M1_F1": 15.85,
+    "M2_prediction": "This is necessary for the legitimate business interests, which includes ensuring that the data subject is not a necessary basis for the legitimate business interests, as outlined in Article 46(1)(b). This includes ensuring that the data subject's role in ensuring that the data subject is not a legitimate business interest, as outlined in Article 46(1)(b). This is essential for ensuring that the legal basis is enforceable, which includes ensuring that the code of conduct is not necessary for the legitimate business interests. This includes ensuring that the data is necessary for the legitimate business interests.",
+    "M2_F1": 32.61,
+    "M3_prediction": "The data subject's consent, as outlined in Article 9(1)(b). This includes ensuring that the data subject is not subject, as stipulated in Article 8(1). Therefore, the processing of personal data is essential for monitoring compliance with the GDPR, as stated in Article 6(1)(a), which includes obtaining consent from the controller or processor.",
+    "M3_F1": 29.73,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 9(2)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 40",
+      "Regulation (EU) 2016/679 (GDPR), Recital 35"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03227,
+        "dense_score": 0.4394,
+        "chunk_id": 243,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 9(2)",
+        "type": "article",
+        "number": 9,
+        "paragraph": 2,
+        "title": "Processing of special categories of personal data",
+        "text": "Article 9 (Processing of special categories of personal data) - Paragraph 2: or to persons who have regular contact with it in connection with its purposes and that the personal data are not disclosed outside that body without the consent of the data subjects; (e) processing relates to personal data which are manifestly made public by the data subject; (f) processing is necessary for the establishment, exercise or defence of legal claims or whenever courts are acting in their judicial capacity; (g) processing is necessary for reasons of substantial public interest, on the basis of Union or Member State law which shall be proportionate to the aim pursued, respect the essence of the right to data protection and provide for suitable and specific measures to safeguard the fundamental rights and the interests of the data subject; (h) processing is necessary for the purposes of preventive or occupational medicine, for the assessment of the working capacity of the employee, medical diagnosis, the provision of health or social care or treatment or the management of health or social care systems and services on the basis of Union or Member State law or pursuant to contract with a health professional and subject to the conditions and safeguards referred to in paragraph 3; (i) processing is necessary for reasons of public interest in the area of public health, such as protecting against serious cross-border threats to health or ensuring high standards of quality and safety of health care and of medicinal products or medical devices, on the basis of Union or Member State law which provides"
+      },
+      {
+        "rank": 2,
+        "score": 0.03009,
+        "dense_score": 0.3942,
+        "chunk_id": 49,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 40",
+        "type": "recital",
+        "number": 40,
+        "paragraph": null,
+        "title": "Recital 40",
+        "text": "Recital 40: In order for processing to be lawful, personal data should be processed on the basis of the consent of the data subject concerned or some other legitimate basis, laid down by law, either in this Regulation or in other Union or 4.5.2016 L 119/7 Official Journal of the European Union EN Member State law as referred to in this Regulation, including the necessity for compliance with the legal obligation to which the controller is subject or the necessity for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract."
+      },
+      {
+        "rank": 3,
+        "score": 0.02862,
+        "dense_score": 0.3795,
+        "chunk_id": 41,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 35",
+        "type": "recital",
+        "number": 35,
+        "paragraph": null,
+        "title": "Recital 35",
+        "text": "Recital 35: Personal data concerning health should include all data pertaining to the health status of a data subject which reveal information relating to the past, current or future physical or mental health status of the data subject. This includes information about the natural person collected in the course of the registration for, or the provision of, health care services as referred to in Directive 2011/24/EU of the European Parliament and of the Council (1) to that natural person; a number, symbol or particular assigned to a natural person to uniquely identify the natural person for health purposes; information derived from the testing or examination of a body part or bodily substance, including from genetic data and biological samples; and any information on, for example, a disease, disability, disease risk, medical history, clinical treatment or the physiological or biomedical state of the data subject independent of its source, for example from a physician or other health professional, a hospital, a medical device or an in vitro diagnostic test."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "gdpr-066",
+    "question": "An e-commerce company obtains customer consent to process their email addresses solely for the purpose of sending transactional updates like order confirmations. Can the company later use these same email addresses to send promotional marketing newsletters by justifying it as a legitimate business interest?",
+    "reference_answer": "No, the company cannot lawfully repurpose the email addresses for promotional marketing by justifying it as a legitimate business interest. The principle of 'purpose limitation' dictates that data collected for a specified purpose should not be processed in a manner incompatible with that purpose. Since the original processing was based on consent for the specific purpose of transactional updates, introducing a new, unrelated purpose like marketing requires a new legal basis. The compatibility test for further processing cannot be used to switch the legal basis from the original consent to a new one like legitimate interests. Therefore, the company would need to obtain new, specific consent from the customers for the marketing activities.",
+    "M1_prediction": "The data protection officer is outlined in Article 39(1)(b, which states that the data protection officer is ensuring that the data protection officer is ensuring compliance with the GDPR Article 39(1).",
+    "M1_F1": 8.13,
+    "M2_prediction": "The company is able to provide a legitimate business interest to the purpose of processing their personal data. This includes ensuring that the code of conduct is not a legitimate business interest, as outlined in Article 46(1). This includes ensuring that the code of conduct is not a legitimate business interest, as outlined in Article 46(1)(b), which includes ensuring that the processing of their personal data is not a legitimate business interest. Therefore, the company can only use the same email addresses as outlined in Article 46(1). This means that the purpose of the purpose of the same email addresses for the same email addresses for the same email addresses for the same email addresses of the same email addresses for the same email addresses of the same email addresses for the purpose for the purpose",
+    "M2_F1": 29.52,
+    "M3_prediction": "The data subject's consent must be provided for the processing of personal data.",
+    "M3_F1": 11.21,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 47",
+      "Regulation (EU) 2016/679 (GDPR), Recital 32"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03252,
+        "dense_score": 0.2729,
+        "chunk_id": 59,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 47",
+        "type": "recital",
+        "number": 47,
+        "paragraph": null,
+        "title": "Recital 47",
+        "text": "Recital 47: to the processing by public authorities in the performance of their tasks. The processing of personal data strictly necessary for the purposes of preventing fraud also constitutes a legitimate interest of the data controller concerned. The processing of personal data for direct marketing purposes may be regarded as carried out for a legitimate interest."
+      },
+      {
+        "rank": 2,
+        "score": 0.03101,
+        "dense_score": 0.2579,
+        "chunk_id": 38,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 32",
+        "type": "recital",
+        "number": 32,
+        "paragraph": null,
+        "title": "Recital 32",
+        "text": "Recital 32: Consent should be given by a clear affirmative act establishing a freely given, specific, informed and unambiguous indication of the data subject's agreement to the processing of personal data relating to him or her, such as by a written statement, including by electronic means, or an oral statement. This could include ticking a box when visiting an internet website, choosing technical settings for information society services or another statement or conduct which clearly indicates in this context the data subject's acceptance of the proposed processing of his or her personal data. Silence, pre-ticked boxes or inactivity should not therefore constitute consent. Consent should cover all processing activities carried out for the same purpose or purposes. When the processing has multiple purposes, consent should be given for all of them. If the data subject's consent is to be given following a request by electronic means, the request must be clear, concise and not unnecessarily disruptive to the use of the service for which it is provided."
+      },
+      {
+        "rank": 3,
+        "score": 0.03021,
+        "dense_score": 0.2041,
+        "chunk_id": 58,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 47",
+        "type": "recital",
+        "number": 47,
+        "paragraph": null,
+        "title": "Recital 47",
+        "text": "Recital 47: The legitimate interests of a controller, including those of a controller to which the personal data may be disclosed, or of a third party, may provide a legal basis for processing, provided that the interests or the fundamental rights and freedoms of the data subject are not overriding, taking into consideration the reasonable expectations of data subjects based on their relationship with the controller. Such legitimate interest could exist for example where there is a relevant and appropriate relationship between the data subject and the controller in situations such as where the data subject is a client or in the service of the controller. At any rate the existence of a legitimate interest would need careful assessment including whether a data subject can reasonably expect at the time and in the context of the collection of the personal data that processing for that purpose may take place. The interests and fundamental rights of the data subject could in particular override the interest of the data controller where personal data are processed in circumstances where data subjects do not reasonably expect further processing. Given that it is for the legislator to provide by law for the legal basis for public authorities to process personal data, that legal basis should not apply to the processing by public authorities in the performance of their tasks. The processing of personal data strictly necessary for the purposes of preventing fraud also constitutes a legitimate interest of the data controller concerned. The processing of personal data"
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "gdpr-081",
+    "question": "What conditions must be met for the lawful processing of special categories of personal data, and how does the controller ensure transparency regarding this processing to data subjects?",
+    "reference_answer": "To lawfully process special categories of personal data, a controller must meet specific conditions outlined in the regulation. For example, explicit consent from the data subject is required as per the stipulations in Article 9(2)(a), unless certain exceptions apply. Additionally, the controller is obligated to provide transparent information regarding the processing of personal data to data subjects, as mandated by Article 12(1), ensuring that this information is concise, intelligible, and easily accessible. Therefore, compliance with these conditions ensures both the legality of processing special categories of personal data and the transparency required towards data subjects.",
+    "M1_prediction": "The data protection officer is outlined in Article 39(1)(b, which states that the data protection officer is ensuring that the data protection officer is ensuring that the data protection officer is a third countries, which includes a third countries, which includes a third countries, which states that the data protection officer is ensuring compliance with the GDPR Article 39(1).",
+    "M1_F1": 23.36,
+    "M2_prediction": "The controller must ensure that the processing of personal data to data subjects is subject to the lawful processing of personal data, which includes ensuring that the processing of personal data can be handled by the controller or processor, which includes ensuring that the processing of personal data can be handled by the controller or processor, which includes ensuring that the processing of personal data can be handled by the controller or processor, which includes ensuring that the processing of personal data to data subjects is subject to the processing of personal data to data subjects. Therefore, the controller must ensure that the controller must ensure that the processing of personal data subjects are adherence to data subjects are adherence to data subjects are adherence to data subjects are adherence to data subjects are adherence to data subjects are adherence to data subjects",
+    "M2_F1": 27.78,
+    "M3_prediction": "The data subject's consent, as outlined in Article 6(1).",
+    "M3_F1": 14.74,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 39",
+      "Regulation (EU) 2016/679 (GDPR), Article 6(4)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 10"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03252,
+        "dense_score": 0.7246,
+        "chunk_id": 47,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 39",
+        "type": "recital",
+        "number": 39,
+        "paragraph": null,
+        "title": "Recital 39",
+        "text": "Recital 39: Any processing of personal data should be lawful and fair. It should be transparent to natural persons that personal data concerning them are collected, used, consulted or otherwise processed and to what extent the personal data are or will be processed. The principle of transparency requires that any information and communi­ cation relating to the processing of those personal data be easily accessible and easy to understand, and that clear and plain language be used. That principle concerns, in particular, information to the data subjects on the identity of the controller and the purposes of the processing and further information to ensure fair and transparent processing in respect of the natural persons concerned and their right to obtain confirmation and communication of personal data concerning them which are being processed. Natural persons should be made aware of risks, rules, safeguards and rights in relation to the processing of personal data and how to exercise their rights in relation to such processing. In particular, the specific purposes for which personal data are processed should be explicit and legitimate and determined at the time of the collection of the personal data. The personal data should be adequate, relevant and limited to what is necessary for the purposes for which they are processed. This requires, in particular, ensuring that the period for which the personal data are stored is limited to a strict minimum. Personal data should be processed only if the purpose of the processing could not reasonably be fulfilled by other"
+      },
+      {
+        "rank": 2,
+        "score": 0.03154,
+        "dense_score": 0.7282,
+        "chunk_id": 233,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 6(4)",
+        "type": "article",
+        "number": 6,
+        "paragraph": 4,
+        "title": "Lawfulness of processing",
+        "text": "Article 6 (Lawfulness of processing) - Paragraph 4: Where the processing for a purpose other than that for which the personal data have been collected is not based on the data subject's consent or on a Union or Member State law which constitutes a necessary and proportionate measure in a democratic society to safeguard the objectives referred to in Article 23(1), the controller shall, in order to ascertain whether processing for another purpose is compatible with the purpose for which the personal data are initially collected, take into account, inter alia: (a) any link between the purposes for which the personal data have been collected and the purposes of the intended further processing; (b) the context in which the personal data have been collected, in particular regarding the relationship between data subjects and the controller; (c) the nature of the personal data, in particular whether special categories of personal data are processed, pursuant to Article 9, or whether personal data related to criminal convictions and offences are processed, pursuant to Article 10; (d) the possible consequences of the intended further processing for data subjects; (e) the existence of appropriate safeguards, which may include encryption or pseudonymisation."
+      },
+      {
+        "rank": 3,
+        "score": 0.03128,
+        "dense_score": 0.6974,
+        "chunk_id": 11,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 10",
+        "type": "recital",
+        "number": 10,
+        "paragraph": null,
+        "title": "Recital 10",
+        "text": "Recital 10: In order to ensure a consistent and high level of protection of natural persons and to remove the obstacles to flows of personal data within the Union, the level of protection of the rights and freedoms of natural persons with regard to the processing of such data should be equivalent in all Member States. Consistent and homogenous application of the rules for the protection of the fundamental rights and freedoms of natural persons with regard to the processing of personal data should be ensured throughout the Union. Regarding the processing of personal data for compliance with a legal obligation, for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller, Member States should be allowed to maintain or introduce national provisions to further specify the application of the rules of this Regulation. In conjunction with the general and horizontal law on data protection implementing Directive 95/46/EC, Member States have several sector-specific laws in areas that need more specific provisions. This Regulation also provides a margin of manoeuvre for Member States to specify its rules, including for the processing of special categories of personal data (‘sensitive data’). To that extent, this Regulation does not exclude Member State law that sets out the circumstances for specific processing situations, including determining more precisely the conditions under which the processing of personal data is lawful. 4.5.2016 L 119/2 Official Journal of the European Union EN"
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "gdpr-074",
+    "question": "Can a private company, citing its legitimate business interests, process data about its employees' past criminal convictions for a general workforce security screening?",
+    "reference_answer": "No, a private company cannot process data about criminal convictions solely on the basis of its legitimate interests. While 'legitimate interests' is a potential legal basis for processing personal data under GDPR Article 6(1)(f), GDPR Article 10 establishes much stricter requirements for data relating to criminal convictions. Such data can only be processed under the control of an official authority or when the processing is explicitly authorised by Union or Member State law which provides for appropriate safeguards. A company's general business interest in security does not, by itself, fulfill these specific and more restrictive legal conditions.",
+    "M1_prediction": "The data protection officer is ensuring compliance with data protection regulations, which includes ensuring ensuring a third countries, which includes ensuring a third countries, which includes ensuring a third countries, which includes ensuring a third countries. This includes ensuring that the controller or processor. This includes a third countries. This includes a third countries, as outlined in Article 39(1)(b), the data protection officer's that the controller or processor.",
+    "M1_F1": 12.16,
+    "M2_prediction": "A private company's legitimate business interests are not a legitimate business interests, as outlined in Article 46(1)(b). This includes ensuring that the processing of data about its employees' past criminal convictions, as outlined in Article 46(1)(b). This includes ensuring that the processing of data about its employees' personal data, which includes ensuring that the data subject's legitimate business interests are subject to the processing of their personal data.",
+    "M2_F1": 34.21,
+    "M3_prediction": "The processing of personal data is carried out by a controller or processor. This includes ensuring that the controller is responsible for monitoring compliance with this Regulation, which includes monitoring the compliance with the GDPR Regulation, as stipulated in Article 6(1). Therefore, the controller must provide appropriate safeguards for personal data, as stated in Article 8(1)(b), which includes the monitoring of the data subjects' rights, as outlined in Article 10(1). This means that the processing is strictly controlled by the controller and processor, as specified in Article 12(1). Furthermore, adherence to the data subject to the controller's, a",
+    "M3_F1": 28.57,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 10",
+      "Regulation (EU) 2016/679 (GDPR), Recital 19",
+      "Regulation (EU) 2016/679 (GDPR), Recital 97"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03227,
+        "dense_score": 0.5096,
+        "chunk_id": 247,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 10",
+        "type": "article",
+        "number": 10,
+        "paragraph": null,
+        "title": "Processing of personal data relating to criminal convictions and offences",
+        "text": "Article 10 (Processing of personal data relating to criminal convictions and offences): Processing of personal data relating to criminal convictions and offences or related security measures based on Article 6(1) shall be carried out only under the control of official authority or when the processing is authorised by Union or Member State law providing for appropriate safeguards for the rights and freedoms of data subjects. Any comprehensive register of criminal convictions shall be kept only under the control of official authority."
+      },
+      {
+        "rank": 2,
+        "score": 0.03101,
+        "dense_score": 0.4185,
+        "chunk_id": 23,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 19",
+        "type": "recital",
+        "number": 19,
+        "paragraph": null,
+        "title": "Recital 19",
+        "text": "Recital 19: scope of this Regulation, Member States should be able to maintain or introduce more specific provisions to adapt the application of the rules of this Regulation. Such provisions may determine more precisely specific requirements for the processing of personal data by those competent authorities for those other purposes, taking into account the constitutional, organisational and administrative structure of the respective Member State. When the processing of personal data by private bodies falls within the scope of this Regulation, this Regulation should provide for the possibility for Member States under specific conditions to restrict by law certain obligations and rights when such a restriction constitutes a necessary and proportionate measure in a democratic society to safeguard specific important interests including public security and the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, including the safeguarding against and the prevention of threats to public security. This is relevant for instance in the framework of anti-money laundering or the activities of forensic laboratories."
+      },
+      {
+        "rank": 3,
+        "score": 0.02985,
+        "dense_score": 0.3867,
+        "chunk_id": 121,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 97",
+        "type": "recital",
+        "number": 97,
+        "paragraph": null,
+        "title": "Recital 97",
+        "text": "Recital 97: Where the processing is carried out by a public authority, except for courts or independent judicial authorities when acting in their judicial capacity, where, in the private sector, processing is carried out by a controller whose core activities consist of processing operations that require regular and systematic monitoring of the data subjects on a large scale, or where the core activities of the controller or the processor consist of processing on a large scale of special categories of personal data and data relating to criminal convictions and offences, a person with expert knowledge of data protection law and practices should assist the controller or processor to monitor internal compliance with this Regulation. In the private sector, the core activities of a controller relate to its primary activities and do not relate to the processing of personal data as ancillary activities. The necessary level of expert knowledge should be determined in particular according to the data processing operations carried out 4.5.2016 L 119/18 Official Journal of the European Union EN and the protection required for the personal data processed by the controller or the processor. Such data protection officers, whether or not they are an employee of the controller, should be in a position to perform their duties and tasks in an independent manner."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "gdpr-046",
+    "question": "Is it true that the GDPR allows any Union or Member State law to impose unlimited restrictions on the transfer of personal data to third countries without needing to provide important reasons of public interest?",
+    "reference_answer": "No, it is not true that the GDPR allows any Union or Member State law to impose unlimited restrictions on the transfer of personal data to third countries. According to Article 46 of the GDPR, in the absence of an adequacy decision, transfers of personal data may only occur if appropriate safeguards are provided. While Article 49 allows for certain derogations, any restrictions imposed by Union or Member State law must be based on \"important reasons of public interest.\" This means that limitations on data transfers cannot be arbitrary or unlimited; they must be justified and specifically articulated as serving significant public interests. Therefore, the assumption that any law can impose unrestricted limitations is incorrect.",
+    "M1_prediction": "The data protection officer is outlined in Article 39(1)(b, which states that the GDPR Article 39(1).",
+    "M1_F1": 11.38,
+    "M2_prediction": "The GDPR does not require the transfer of personal data to third countries. Therefore, the GDPR is a requirement for ensuring that the transfer of personal data to third countries is not only permitted by law, as stated in Article 46(1)(b). Therefore, Article 46(1) states that the GDPR can only occur if the transfer of personal data to third countries is not restricted. Therefore, Article 46(1)(b), the law requires that the transfer of personal data to third countries is not restricted. Therefore, Article 46(1)(b), the GDPR.",
+    "M2_F1": 38.92,
+    "M3_prediction": "A controller or processor must provide appropriate safeguards for personal data to third countries, as outlined in Article 39(1)(b). This includes ensuring that the data subject's rights are in place, as stipulated in Article 46(1). Therefore, the controller must ensure that the processing of personal data is subject to a legal basis, as stated in Article 41(1). Furthermore, Article 41(4) includes a framework for monitoring compliance with the GDPR Article 46(2)(b), which includes establishing adherence to the laws of lawfulness (GDPR Article 39(4).",
+    "M3_F1": 32.61,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 102",
+      "Regulation (EU) 2016/679 (GDPR), Recital 112",
+      "Regulation (EU) 2016/679 (GDPR), Recital 115"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03154,
+        "dense_score": 0.7489,
+        "chunk_id": 126,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 102",
+        "type": "recital",
+        "number": 102,
+        "paragraph": null,
+        "title": "Recital 102",
+        "text": "Recital 102: This Regulation is without prejudice to international agreements concluded between the Union and third countries regulating the transfer of personal data including appropriate safeguards for the data subjects. Member States may conclude international agreements which involve the transfer of personal data to third countries or in­ ternational organisations, as far as such agreements do not affect this Regulation or any other provisions of Union law and include an appropriate level of protection for the fundamental rights of the data subjects."
+      },
+      {
+        "rank": 2,
+        "score": 0.03132,
+        "dense_score": 0.6013,
+        "chunk_id": 137,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 112",
+        "type": "recital",
+        "number": 112,
+        "paragraph": null,
+        "title": "Recital 112",
+        "text": "Recital 112: Those derogations should in particular apply to data transfers required and necessary for important reasons of public interest, for example in cases of international data exchange between competition authorities, tax or customs administrations, between financial supervisory authorities, between services competent for social security matters, or for public health, for example in the case of contact tracing for contagious diseases or in order to reduce and/or eliminate doping in sport. A transfer of personal data should also be regarded as lawful where it is necessary to protect an interest which is essential for the data subject's or another person's vital interests, including physical integrity or life, if the data subject is incapable of giving consent. In the absence of an adequacy decision, Union or Member State law may, for important reasons of public interest, expressly set limits to the transfer of specific categories of data to a third country or an international organisation. Member States should notify such provisions to the Commission. Any transfer to an international humanitarian organisation of personal data of a data subject who is physically or legally incapable of giving consent, with a view to accomplishing a task incumbent under the Geneva Conventions or to complying with international humanitarian law applicable in armed conflicts, could be considered to be necessary for an important reason of public interest or because it is in the vital interest of the data subject."
+      },
+      {
+        "rank": 3,
+        "score": 0.03101,
+        "dense_score": 0.6304,
+        "chunk_id": 140,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 115",
+        "type": "recital",
+        "number": 115,
+        "paragraph": null,
+        "title": "Recital 115",
+        "text": "Recital 115: Some third countries adopt laws, regulations and other legal acts which purport to directly regulate the processing activities of natural and legal persons under the jurisdiction of the Member States. This may include judgments of courts or tribunals or decisions of administrative authorities in third countries requiring a controller or processor to transfer or disclose personal data, and which are not based on an international agreement, such as a mutual legal assistance treaty, in force between the requesting third country and the Union or a Member State. The extraterritorial application of those laws, regulations and other legal acts may be in breach of international law and may impede the attainment of the protection of natural persons ensured in the Union by this Regulation. Transfers should only be allowed where the conditions of this Regulation for a transfer to third countries are met. This may be the case, inter alia, where disclosure is necessary for an important ground of public interest recognised in Union or Member State law to which the controller is subject."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  }
+]

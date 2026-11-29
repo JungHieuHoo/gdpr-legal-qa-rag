@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gdpr-023",
+    "question": "What is the article number that refers to the consistency mechanism in the GDPR?",
+    "answer": "Article 63."
+  },
+  {
+    "id": "gdpr-057",
+    "question": "How does GDPR require that controllers and processors submit their assessments and safeguards to a public registry for transparency?",
+    "answer": "The premise that GDPR requires controllers and processors to submit their assessments and safeguards to a public registry for transparency is incorrect. According to Article 30 of the GDPR, while controllers and processors are required to maintain records of processing activities, including assessments and safeguards, there is no requirement for these records to be submitted to a public registry. Instead, these records must be made available to supervisory authorities upon request, not to the public. The focus of GDPR is on accountability and transparency to regulators rather than public disclosure."
+  },
+  {
+    "id": "gdpr-075",
+    "question": "An employer lawfully processes an employee's health data to assess their working capacity for a specific job. Can the employer later reuse this data to create a company-wide wellness program aimed at reducing health insurance costs, without obtaining new authorization from the employee?",
+    "answer": "No, the employer cannot reuse the health data for this new purpose. According to the principle of 'purpose limitation', personal data must be collected for specified, explicit, and legitimate purposes and not be further processed in a manner that is incompatible with those initial purposes. While the initial processing of health data to assess an employee's working capacity is a special category of data that may be lawful under a specific exception, using it for a new, unrelated purpose like a corporate wellness program is incompatible with the original purpose. This subsequent processing would require a new, separate legal basis, which was not obtained."
+  },
+  {
+    "id": "gdpr-094",
+    "question": "How does the responsibility of data protection officers in overseeing compliance with data protection regulations relate to the establishment of binding corporate rules for international data transfers?",
+    "answer": "Data protection officers are tasked with monitoring compliance with data protection regulations, which includes ensuring that appropriate safeguards are in place for data transfers. According to GDPR Article 39(1)(b), the data protection officer must monitor compliance with this Regulation and other data protection provisions. In relation to international data transfers, GDPR Article 47(1) states that binding corporate rules must be legally binding and apply to every member of the group, ensuring that data protection principles are upheld. This means that the monitoring responsibilities of data protection officers include overseeing the adherence to these binding corporate rules to ensure compliance with data protection regulations during international transfers."
+  },
+  {
+    "id": "gdpr-104",
+    "question": "What obligations do controllers have regarding the implementation of appropriate safeguards for data transfers, and how does this relate to the role of the supervisory authority in monitoring compliance?",
+    "answer": "Controllers must implement appropriate safeguards when transferring personal data to third countries or international organizations, as outlined in the GDPR. Specifically, Article 46(1) states that transfers may only occur if the controller or processor provides these safeguards, ensuring enforceable data subject rights and effective legal remedies. Additionally, Article 41(1) highlights that the monitoring of compliance with approved codes of conduct can be performed by bodies accredited by the supervisory authority, which is responsible for ensuring adherence to these safeguards. This dual obligation emphasizes the importance of both proactive measures by the controllers and the supervisory authority's role in oversight and enforcement."
+  },
+  {
+    "id": "gdpr-120",
+    "question": "What obligations do data controllers have to ensure compliance with approved codes of conduct, and how do these relate to the mechanisms established for monitoring compliance?",
+    "answer": "Data controllers are obliged to adhere to approved codes of conduct, which are designed to ensure the proper application of data protection regulations. Article 40(4) mandates that these codes include mechanisms for monitoring compliance by controllers or processors who commit to applying them. Additionally, Article 41(1) states that compliance with such codes may be overseen by an accredited body with expertise in the subject matter. This multi-layered approach ensures that while controllers are responsible for following the codes, there is also an independent mechanism in place to verify adherence and address any infringements."
+  },
+  {
+    "id": "gdpr-140",
+    "question": "How does the role of the data protection officer in monitoring compliance relate to the establishment of binding corporate rules for data transfers to third countries?",
+    "answer": "The data protection officer's tasks include monitoring compliance with data protection regulations and advising on the implementation of policies, which is crucial for organizations that establish binding corporate rules. These rules require approval from the competent supervisory authority and must ensure enforceable rights for data subjects, as specified in the GDPR. The data protection officer plays a key role in ensuring that these rules are adhered to and that the necessary compliance procedures are in place, as outlined in Article 39(1)(b) regarding monitoring compliance, and Article 47(1)(b) which emphasizes the enforceability of rights for data subjects under binding corporate rules."
+  },
+  {
+    "id": "gdpr-148",
+    "question": "How does the requirement for data protection certification relate to the obligations of data controllers when transferring personal data to third countries?",
+    "answer": "Data protection certification serves as a mechanism to demonstrate compliance with the GDPR and can provide appropriate safeguards for transfers of personal data to third countries. According to GDPR Article 42(2), certification mechanisms can be established for controllers not subject to the Regulation to demonstrate safeguards in international data transfers. Additionally, Article 46(1) states that in the absence of an adequacy decision, a controller may only transfer personal data if appropriate safeguards are provided, which can include certification under Article 42. Therefore, certification not only aids compliance but also specifically supports the obligations of data controllers regarding international data transfers."
+  }
+]

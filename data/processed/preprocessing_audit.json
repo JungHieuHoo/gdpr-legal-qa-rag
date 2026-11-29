@@ -1,0 +1,473 @@
+{
+  "dataset": "SNTSVV/ClaimRAG-LAW (GDPR; Das, Abualhaija and Bianculli)",
+  "source_url": "https://huggingface.co/datasets/SNTSVV/ClaimRAG-LAW/raw/22ffd485c076f7da780d087a047e97d3ba781044/GDPR-RAG-LAW.json",
+  "source_sha256": "828d9616899cc72a3fae992d91df91350fa33aba876deeb4ae08243d37efaf75",
+  "license": "CC BY 4.0",
+  "seed": 42,
+  "raw_count": 149,
+  "label_counts": {
+    "Correct": 113,
+    "Partially Correct": 36
+  },
+  "kept_count": 82,
+  "exclusions_by_reason": {
+    "question_depends_on_external_context": 2,
+    "label_Partially Correct": 36,
+    "question_has_misleading_article_reference": 1,
+    "answer_over_word_limit": 28
+  },
+  "split_counts": {
+    "train": 66,
+    "val": 8,
+    "test": 8
+  },
+  "group_count": 40,
+  "multi_sample_group_count": 11,
+  "reviewed_near_duplicate_groups": [
+    [
+      1,
+      6
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      18
+    ],
+    [
+      20,
+      24
+    ],
+    [
+      26,
+      27,
+      29,
+      30
+    ],
+    [
+      43,
+      54
+    ],
+    [
+      52,
+      55,
+      58
+    ],
+    [
+      78,
+      79,
+      80,
+      83,
+      84,
+      85,
+      86
+    ],
+    [
+      87,
+      89,
+      91,
+      93,
+      100,
+      102,
+      103,
+      105,
+      106,
+      109,
+      110,
+      112,
+      115,
+      122,
+      141
+    ],
+    [
+      96,
+      98,
+      101,
+      111
+    ],
+    [
+      107,
+      108,
+      114,
+      116,
+      117,
+      119,
+      129,
+      130,
+      133,
+      134,
+      145
+    ],
+    [
+      125,
+      128,
+      131,
+      132,
+      138,
+      139
+    ],
+    [
+      142,
+      147
+    ]
+  ],
+  "max_answer_words": 120,
+  "answer_word_range": [
+    2,
+    120
+  ],
+  "group_assignments": {
+    "gdpr-087": {
+      "split": "train",
+      "ids": [
+        "gdpr-087",
+        "gdpr-091",
+        "gdpr-093",
+        "gdpr-100",
+        "gdpr-102",
+        "gdpr-103",
+        "gdpr-105",
+        "gdpr-106",
+        "gdpr-109",
+        "gdpr-112",
+        "gdpr-115",
+        "gdpr-122"
+      ]
+    },
+    "gdpr-107": {
+      "split": "train",
+      "ids": [
+        "gdpr-107",
+        "gdpr-108",
+        "gdpr-114",
+        "gdpr-116",
+        "gdpr-117",
+        "gdpr-119",
+        "gdpr-129",
+        "gdpr-130",
+        "gdpr-134",
+        "gdpr-145"
+      ]
+    },
+    "gdpr-078": {
+      "split": "train",
+      "ids": [
+        "gdpr-078",
+        "gdpr-079",
+        "gdpr-080",
+        "gdpr-083",
+        "gdpr-085",
+        "gdpr-086"
+      ]
+    },
+    "gdpr-096": {
+      "split": "train",
+      "ids": [
+        "gdpr-090",
+        "gdpr-096",
+        "gdpr-098",
+        "gdpr-101",
+        "gdpr-111"
+      ]
+    },
+    "gdpr-009": {
+      "split": "train",
+      "ids": [
+        "gdpr-009",
+        "gdpr-010",
+        "gdpr-011",
+        "gdpr-012",
+        "gdpr-018"
+      ]
+    },
+    "gdpr-026": {
+      "split": "train",
+      "ids": [
+        "gdpr-026",
+        "gdpr-027",
+        "gdpr-029",
+        "gdpr-030"
+      ]
+    },
+    "gdpr-125": {
+      "split": "train",
+      "ids": [
+        "gdpr-125",
+        "gdpr-131",
+        "gdpr-138"
+      ]
+    },
+    "gdpr-020": {
+      "split": "train",
+      "ids": [
+        "gdpr-020",
+        "gdpr-024"
+      ]
+    },
+    "gdpr-052": {
+      "split": "train",
+      "ids": [
+        "gdpr-052",
+        "gdpr-055"
+      ]
+    },
+    "gdpr-001": {
+      "split": "train",
+      "ids": [
+        "gdpr-001",
+        "gdpr-006"
+      ]
+    },
+    "gdpr-142": {
+      "split": "train",
+      "ids": [
+        "gdpr-142",
+        "gdpr-147"
+      ]
+    },
+    "gdpr-031": {
+      "split": "train",
+      "ids": [
+        "gdpr-031"
+      ]
+    },
+    "gdpr-045": {
+      "split": "train",
+      "ids": [
+        "gdpr-045"
+      ]
+    },
+    "gdpr-135": {
+      "split": "train",
+      "ids": [
+        "gdpr-135"
+      ]
+    },
+    "gdpr-077": {
+      "split": "train",
+      "ids": [
+        "gdpr-077"
+      ]
+    },
+    "gdpr-076": {
+      "split": "train",
+      "ids": [
+        "gdpr-076"
+      ]
+    },
+    "gdpr-094": {
+      "split": "val",
+      "ids": [
+        "gdpr-094"
+      ]
+    },
+    "gdpr-046": {
+      "split": "test",
+      "ids": [
+        "gdpr-046"
+      ]
+    },
+    "gdpr-021": {
+      "split": "train",
+      "ids": [
+        "gdpr-021"
+      ]
+    },
+    "gdpr-104": {
+      "split": "val",
+      "ids": [
+        "gdpr-104"
+      ]
+    },
+    "gdpr-072": {
+      "split": "test",
+      "ids": [
+        "gdpr-072"
+      ]
+    },
+    "gdpr-082": {
+      "split": "train",
+      "ids": [
+        "gdpr-082"
+      ]
+    },
+    "gdpr-075": {
+      "split": "val",
+      "ids": [
+        "gdpr-075"
+      ]
+    },
+    "gdpr-066": {
+      "split": "test",
+      "ids": [
+        "gdpr-066"
+      ]
+    },
+    "gdpr-049": {
+      "split": "train",
+      "ids": [
+        "gdpr-049"
+      ]
+    },
+    "gdpr-120": {
+      "split": "val",
+      "ids": [
+        "gdpr-120"
+      ]
+    },
+    "gdpr-074": {
+      "split": "test",
+      "ids": [
+        "gdpr-074"
+      ]
+    },
+    "gdpr-070": {
+      "split": "train",
+      "ids": [
+        "gdpr-070"
+      ]
+    },
+    "gdpr-140": {
+      "split": "val",
+      "ids": [
+        "gdpr-140"
+      ]
+    },
+    "gdpr-067": {
+      "split": "test",
+      "ids": [
+        "gdpr-067"
+      ]
+    },
+    "gdpr-062": {
+      "split": "train",
+      "ids": [
+        "gdpr-062"
+      ]
+    },
+    "gdpr-148": {
+      "split": "val",
+      "ids": [
+        "gdpr-148"
+      ]
+    },
+    "gdpr-081": {
+      "split": "test",
+      "ids": [
+        "gdpr-081"
+      ]
+    },
+    "gdpr-022": {
+      "split": "train",
+      "ids": [
+        "gdpr-022"
+      ]
+    },
+    "gdpr-023": {
+      "split": "val",
+      "ids": [
+        "gdpr-023"
+      ]
+    },
+    "gdpr-028": {
+      "split": "test",
+      "ids": [
+        "gdpr-028"
+      ]
+    },
+    "gdpr-054": {
+      "split": "train",
+      "ids": [
+        "gdpr-054"
+      ]
+    },
+    "gdpr-057": {
+      "split": "val",
+      "ids": [
+        "gdpr-057"
+      ]
+    },
+    "gdpr-063": {
+      "split": "test",
+      "ids": [
+        "gdpr-063"
+      ]
+    },
+    "gdpr-007": {
+      "split": "train",
+      "ids": [
+        "gdpr-007"
+      ]
+    }
+  },
+  "excluded_source_ids": {
+    "2": "question_depends_on_external_context",
+    "3": "label_Partially Correct",
+    "4": "label_Partially Correct",
+    "5": "label_Partially Correct",
+    "8": "label_Partially Correct",
+    "13": "label_Partially Correct",
+    "14": "label_Partially Correct",
+    "15": "label_Partially Correct",
+    "16": "label_Partially Correct",
+    "17": "question_has_misleading_article_reference",
+    "19": "question_depends_on_external_context",
+    "25": "label_Partially Correct",
+    "32": "label_Partially Correct",
+    "33": "answer_over_word_limit",
+    "34": "answer_over_word_limit",
+    "35": "label_Partially Correct",
+    "36": "answer_over_word_limit",
+    "37": "label_Partially Correct",
+    "38": "label_Partially Correct",
+    "39": "label_Partially Correct",
+    "40": "label_Partially Correct",
+    "41": "label_Partially Correct",
+    "42": "label_Partially Correct",
+    "43": "answer_over_word_limit",
+    "44": "label_Partially Correct",
+    "47": "answer_over_word_limit",
+    "48": "label_Partially Correct",
+    "50": "answer_over_word_limit",
+    "51": "answer_over_word_limit",
+    "53": "label_Partially Correct",
+    "56": "answer_over_word_limit",
+    "58": "answer_over_word_limit",
+    "59": "label_Partially Correct",
+    "60": "answer_over_word_limit",
+    "61": "answer_over_word_limit",
+    "64": "answer_over_word_limit",
+    "65": "answer_over_word_limit",
+    "68": "answer_over_word_limit",
+    "69": "answer_over_word_limit",
+    "71": "answer_over_word_limit",
+    "73": "label_Partially Correct",
+    "84": "answer_over_word_limit",
+    "88": "label_Partially Correct",
+    "89": "answer_over_word_limit",
+    "92": "label_Partially Correct",
+    "95": "label_Partially Correct",
+    "97": "answer_over_word_limit",
+    "99": "answer_over_word_limit",
+    "110": "answer_over_word_limit",
+    "113": "label_Partially Correct",
+    "118": "label_Partially Correct",
+    "121": "label_Partially Correct",
+    "123": "label_Partially Correct",
+    "124": "answer_over_word_limit",
+    "126": "label_Partially Correct",
+    "127": "label_Partially Correct",
+    "128": "answer_over_word_limit",
+    "132": "answer_over_word_limit",
+    "133": "answer_over_word_limit",
+    "136": "label_Partially Correct",
+    "137": "label_Partially Correct",
+    "139": "answer_over_word_limit",
+    "141": "answer_over_word_limit",
+    "143": "label_Partially Correct",
+    "144": "label_Partially Correct",
+    "146": "label_Partially Correct",
+    "149": "answer_over_word_limit"
+  }
+}

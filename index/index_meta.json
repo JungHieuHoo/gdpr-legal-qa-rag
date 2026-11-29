@@ -1,0 +1,19 @@
+{
+  "doc_name": "Regulation (EU) 2016/679 (GDPR)",
+  "source_file": "gdpr_full.pdf",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "max_words_per_chunk": 250,
+  "overlap_words": 40,
+  "num_chunks": 621,
+  "recital_chunks": 210,
+  "article_chunks": 411,
+  "embedding_dim": 384,
+  "similarity": "cosine (IndexFlatIP + L2 normalized)",
+  "leakage_check": {
+    "test_file_found": true,
+    "test_samples": 8,
+    "leaked_questions": 0,
+    "leaked_reference_answers": 0,
+    "status": "CLEAN"
+  }
+}

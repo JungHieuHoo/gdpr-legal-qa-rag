@@ -1,0 +1,4 @@
+﻿System,Num_Test,Exact_Match,Token_F1,ROUGE_1,ROUGE_2,ROUGE_L,BERTScore_F1
+M1_From_Scratch,8,0.0,13.63,19.52,2.94,12.02,N/A
+M2_FineTuned,8,0.0,26.96,32.14,10.47,21.85,N/A
+M3_RAG,8,0.0,25.66,30.89,10.16,18.96,N/A
