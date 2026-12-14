@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GDPR Legal QA — M1 / M2 / M3 Hybrid RAG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-badge">EU</div>
+        <div>
+          <h1>GDPR Legal Question Answering</h1>
+          <p class="subtitle">Regulation (EU) 2016/679 • T5-Efficient-Tiny (M1 / M2) &amp; Hybrid RAG + Legal Citations (M3)</p>
+        </div>
+      </div>
+      <div class="topbar-meta">
+        <span id="hw-pill" class="pill pill-neutral">Loading runtime...</span>
+        <span class="pill pill-success">Leakage: CLEAN</span>
+        <span class="pill pill-accent">expanded_v2 • N=1,000</span>
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="qa">1. Live QA &amp; M1–M3 Comparison</button>
+      <button class="tab-btn" data-tab="dashboard">2. Experiment Dashboard</button>
+      <button class="tab-btn" data-tab="explorer">3. Test Set &amp; Error Explorer (100)</button>
+      <button class="tab-btn" data-tab="corpus">4. GDPR Corpus Search (621 Chunks)</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: LIVE QA -->
+    <section id="tab-qa" class="tab-panel active">
+      <div class="card query-card">
+        <div class="card-header">
+          <div>
+            <h2>Ask an English Legal Question about EU GDPR</h2>
+            <p class="muted">Compare Transformer from scratch (M1), fine-tuned Transformer (M2), and Hybrid RAG + Legal Citations (M3) live.</p>
+          </div>
+          <div class="controls-row">
+            <label class="control">
+              <span>Retriever</span>
+              <select id="qa-retriever">
+                <option value="hybrid" selected>Hybrid (FAISS + BM25 RRF)</option>
+                <option value="dense">Dense Only (FAISS MiniLM)</option>
+              </select>
+            </label>
+            <label class="control">
+              <span>Top-k</span>
+              <select id="qa-topk">
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3" selected>3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="presets-bar" id="preset-buttons"></div>
+
+        <div class="input-group">
+          <textarea id="qa-input" rows="3" placeholder="e.g., What are the requirements for processors to process data only on documented instructions from the controller under the GDPR?"></textarea>
+          <div class="input-actions">
+            <div class="checkbox-row">
+              <label><input type="checkbox" id="chk-m1" checked /> Run M1</label>
+              <label><input type="checkbox" id="chk-m2" checked /> Run M2</label>
+              <label><input type="checkbox" id="chk-m3" checked /> Run M3 (RAG)</label>
+            </div>
+            <button id="qa-submit" class="btn-primary">Run M1 / M2 / M3 Inference</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="qa-loading" class="loading-bar hidden">
+        <div class="spinner"></div>
+        <span>Running live retrieval and sequence-to-sequence generation on GPU...</span>
+      </div>
+
+      <div id="qa-results" class="hidden">
+        <div class="compare-grid">
+          <article class="model-card" id="card-m1">
+            <div class="model-card-head">
+              <div>
+                <span class="tag tag-m1">M1</span>
+                <h3>From Scratch</h3>
+              </div>
+              <span class="latency" id="m1-latency">—</span>
+            </div>
+            <p class="model-desc">T5-Efficient-Tiny (15.57M), random init, 800 train pairs.</p>
+            <div class="answer-box" id="m1-answer"></div>
+          </article>
+
+          <article class="model-card" id="card-m2">
+            <div class="model-card-head">
+              <div>
+                <span class="tag tag-m2">M2</span>
+                <h3>Fine-Tuned Pretrained</h3>
+              </div>
+              <span class="latency" id="m2-latency">—</span>
+            </div>
+            <p class="model-desc">Pretrained T5-Efficient-Tiny fine-tuned on the same 800 pairs.</p>
+            <div class="answer-box" id="m2-answer"></div>
+          </article>
+
+          <article class="model-card model-card-m3" id="card-m3">
+            <div class="model-card-head">
+              <div>
+                <span class="tag tag-m3">M3</span>
+                <h3>Hybrid RAG + Citations</h3>
+              </div>
+              <span class="latency" id="m3-latency">—</span>
+            </div>
+            <p class="model-desc" id="m3-meta-line">Question-first prompt • 512-token budget • Official GDPR passages.</p>
+            <div class="answer-box" id="m3-answer"></div>
+            <div class="citations-wrap">
+              <div class="citations-title">Attached Legal Citations (Section 5)</div>
+              <div class="citation-badges" id="m3-citations"></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="card evidence-card">
+          <div class="card-header">
+            <div>
+              <h3>Retrieved GDPR Statutory Evidence (Top-<span id="ev-topk">3</span>)</h3>
+              <p class="muted">Official text from Regulation (EU) 2016/679 (EUR-Lex) fused via Reciprocal Rank Fusion (RRF, k=60).</p>
+            </div>
+            <span id="trunc-badge" class="pill pill-success">Question Truncated: No (0 tokens lost)</span>
+          </div>
+          <div id="m3-passages" class="passages-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: EXPERIMENT DASHBOARD -->
+    <section id="tab-dashboard" class="tab-panel">
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Quantitative Comparison on Held-Out Test Set (N = 100)</h3>
+              <p class="muted">Clear monotonic progression M1 &lt; M2 &lt; M3 on Token F1, ROUGE-1, and BERTScore F1.</p>
+            </div>
+          </div>
+          <div id="metrics-bars" class="bars-container"></div>
+          <div class="table-wrap" style="margin-top: 16px;">
+            <table class="data-table" id="expanded-metrics-table"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Training &amp; Validation Loss (15 Epochs)</h3>
+              <p class="muted">M1 (best val 4.1816) vs M2 (best val 3.1297) — both selected at epoch 15.</p>
+            </div>
+          </div>
+          <div class="plot-box">
+            <img src="/api/loss-plot" alt="Training and validation loss plot for M1 and M2" />
+          </div>
+          <div class="table-wrap" style="margin-top: 12px;">
+            <table class="data-table" id="training-summary-table"></table>
+          </div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Progress: baseline_v1 (N=8) vs expanded_v2 (N=100)</h3>
+              <p class="muted">Addressing dataset size feedback and fixing the M3 prompt truncation bug.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="comparison-v1-v2-table"></table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h3>Independent Legal Citation Evaluation (Section 5)</h3>
+              <p class="muted">Evaluated separately from answer overlap metrics.</p>
+            </div>
+          </div>
+          <div id="citation-metrics-box" class="citation-stats-grid"></div>
+          <p class="muted small-note" style="margin-top: 12px;">
+            <strong>Key Finding:</strong> Hybrid RRF retrieves the governing GDPR provision with strong recall (50% Rank-1 manual audit; 72.3% Top-3 exact Article match), while the 15.5M-parameter T5-tiny generator remains the primary bottleneck for strict prose grounding.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: TEST SET & ERROR EXPLORER -->
+    <section id="tab-explorer" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Held-Out Test Set &amp; Error Analysis Explorer (N = 100)</h2>
+            <p class="muted">Inspect every test question, compare M1/M2/M3 predictions, and review the 6 featured error-analysis cases.</p>
+          </div>
+          <div class="filter-bar">
+            <input type="text" id="exp-search" placeholder="Search question, ID, or citation..." />
+            <select id="exp-source">
+              <option value="all">All Sources (100)</option>
+              <option value="claimrag_law">ClaimRAG-LAW (4)</option>
+              <option value="ayi_gdpr_en">AYI-NEDJIMI (4)</option>
+              <option value="cycloevan_gdpr_sft">Cycloevan GDPR (92)</option>
+            </select>
+            <select id="exp-filter">
+              <option value="all">All Cases</option>
+              <option value="featured">6 Featured Error Analysis Cases</option>
+              <option value="m3_win">M3 &gt; M2 (Token F1)</option>
+              <option value="m3_loss">M3 &lt; M2 (Token F1)</option>
+              <option value="audited">20 Manually Audited Citations</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="table-wrap explorer-table-wrap">
+          <table class="data-table clickable-rows" id="explorer-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Source</th>
+                <th>Question</th>
+                <th>M1 F1</th>
+                <th>M2 F1</th>
+                <th>M3 F1</th>
+                <th>Δ (M3−M2)</th>
+                <th>Primary Citation</th>
+              </tr>
+            </thead>
+            <tbody id="explorer-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="sample-detail-card" class="card detail-card hidden">
+        <div class="card-header">
+          <div>
+            <div class="detail-badges" id="detail-badges"></div>
+            <h3 id="detail-question"></h3>
+          </div>
+          <button id="close-detail" class="btn-secondary">Close</button>
+        </div>
+        <div class="detail-ref">
+          <div class="detail-label">Reference Answer</div>
+          <p id="detail-ref-text"></p>
+        </div>
+        <div class="compare-grid" style="margin-top: 14px;">
+          <div class="model-card">
+            <div class="model-card-head"><span class="tag tag-m1">M1</span><span id="detail-m1-score" class="latency"></span></div>
+            <div class="answer-box" id="detail-m1-pred"></div>
+          </div>
+          <div class="model-card">
+            <div class="model-card-head"><span class="tag tag-m2">M2</span><span id="detail-m2-score" class="latency"></span></div>
+            <div class="answer-box" id="detail-m2-pred"></div>
+          </div>
+          <div class="model-card model-card-m3">
+            <div class="model-card-head"><span class="tag tag-m3">M3</span><span id="detail-m3-score" class="latency"></span></div>
+            <div class="answer-box" id="detail-m3-pred"></div>
+          </div>
+        </div>
+        <div id="detail-audit-note" class="audit-callout hidden"></div>
+        <div style="margin-top: 14px;">
+          <div class="detail-label">Retrieved GDPR Passages for M3</div>
+          <div id="detail-passages" class="passages-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: CORPUS SEARCH -->
+    <section id="tab-corpus" class="tab-panel">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Official GDPR Statutory Corpus Explorer (621 Chunks)</h2>
+            <p class="muted">Test Hybrid (FAISS + BM25 RRF) or Dense retrieval directly over 210 Recital chunks and 411 Article chunks.</p>
+          </div>
+          <div class="controls-row">
+            <label class="control">
+              <span>Mode</span>
+              <select id="corpus-retriever">
+                <option value="hybrid" selected>Hybrid (RRF)</option>
+                <option value="dense">Dense (FAISS)</option>
+              </select>
+            </label>
+            <label class="control">
+              <span>Results</span>
+              <select id="corpus-topk">
+                <option value="3">Top 3</option>
+                <option value="5" selected>Top 5</option>
+                <option value="10">Top 10</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="search-row">
+          <input type="text" id="corpus-input" placeholder="Search GDPR law (e.g., right to erasure, data breach 72 hours, Article 28 processor, biometric data)..." />
+          <button id="corpus-submit" class="btn-primary">Search 621 Chunks</button>
+        </div>
+
+        <div id="corpus-meta" class="muted small-note" style="margin-top: 10px;"></div>
+        <div id="corpus-results" class="passages-list" style="margin-top: 14px;"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Ton Duc Thang University — Natural Language Processing Final Project (2026) • Đàm Trung Hiếu (523K0004) &amp; Phạm Minh Hiếu (523V0001)</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

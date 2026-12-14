@@ -1,0 +1,15 @@
+{
+  "total_test_questions": 100,
+  "citation_coverage_pct": 100.0,
+  "annotated_samples": 20,
+  "correct_provision_accuracy_pct": 50.0,
+  "provision_supports_answer_pct": 0.0,
+  "automated_article_recall_on_83_article_refs": {
+    "evaluated_questions": 83,
+    "rank1_exact_article_match": 41,
+    "rank1_exact_article_match_pct": 49.4,
+    "top3_exact_article_match": 60,
+    "top3_exact_article_match_pct": 72.3
+  },
+  "note": "Manual audit completed on 20 stratified test questions (all 4 ClaimRAG-LAW + all 4 AYI-NEDJIMI + 12 evenly spaced Cycloevan samples), complemented by automated Article-level recall across all 83 test questions referencing specific GDPR articles."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gdpr-028",
+    "question": "What is one condition under which a transfer of personal data to a third country may take place in the absence of an adequacy decision or appropriate safeguards, according to GDPR Article 49?",
+    "answer": "One condition under which a transfer of personal data to a third country may take place in the absence of an adequacy decision or appropriate safeguards is that the data subject has explicitly consented to the proposed transfer, after having been informed of the possible risks of such transfers for the data subject due to the absence of an adequacy decision and appropriate safeguards (GDPR Article 49(1)(a))."
+  },
+  {
+    "id": "gdpr-046",
+    "question": "Is it true that the GDPR allows any Union or Member State law to impose unlimited restrictions on the transfer of personal data to third countries without needing to provide important reasons of public interest?",
+    "answer": "No, it is not true that the GDPR allows any Union or Member State law to impose unlimited restrictions on the transfer of personal data to third countries. According to Article 46 of the GDPR, in the absence of an adequacy decision, transfers of personal data may only occur if appropriate safeguards are provided. While Article 49 allows for certain derogations, any restrictions imposed by Union or Member State law must be based on \"important reasons of public interest.\" This means that limitations on data transfers cannot be arbitrary or unlimited; they must be justified and specifically articulated as serving significant public interests. Therefore, the assumption that any law can impose unrestricted limitations is incorrect."
+  },
+  {
+    "id": "gdpr-063",
+    "question": "An organization lawfully collected employee photographs solely for creating staff ID cards. Can it later use these same photographs to implement a facial recognition system for building access control without obtaining new authorization?",
+    "answer": "No, the organization cannot repurpose the photographs for a facial recognition system without a new, specific legal basis. The initial collection was for a specified purpose (ID cards), and using them for biometric identification constitutes further processing for an incompatible purpose, violating the 'purpose limitation' principle. Furthermore, processing biometric data for the purpose of uniquely identifying a person is generally prohibited as it falls under special categories of personal data, unless a specific exception applies, such as obtaining the data subject's explicit consent for this new purpose."
+  },
+  {
+    "id": "gdpr-066",
+    "question": "An e-commerce company obtains customer consent to process their email addresses solely for the purpose of sending transactional updates like order confirmations. Can the company later use these same email addresses to send promotional marketing newsletters by justifying it as a legitimate business interest?",
+    "answer": "No, the company cannot lawfully repurpose the email addresses for promotional marketing by justifying it as a legitimate business interest. The principle of 'purpose limitation' dictates that data collected for a specified purpose should not be processed in a manner incompatible with that purpose. Since the original processing was based on consent for the specific purpose of transactional updates, introducing a new, unrelated purpose like marketing requires a new legal basis. The compatibility test for further processing cannot be used to switch the legal basis from the original consent to a new one like legitimate interests. Therefore, the company would need to obtain new, specific consent from the customers for the marketing activities."
+  },
+  {
+    "id": "gdpr-067",
+    "question": "A private foundation with a political aim processes data on its members' political opinions. Can this foundation, as part of its legitimate activities, also process data on members' past criminal convictions to ensure they align with the foundation's principles?",
+    "answer": "No, this processing would not be lawful. While a not-for-profit body with a political aim may process special category data such as political opinions relating to its members under specific conditions, data relating to criminal convictions is governed by a different and more restrictive set of rules. The processing of data on criminal convictions and offences is only lawful if it is carried out under the control of an official authority or is specifically authorised by Union or Member State law that provides for appropriate safeguards. The exception for the legitimate activities of a foundation found in Article 9 does not apply to the processing of data about criminal convictions, which is exclusively regulated by Article 10."
+  },
+  {
+    "id": "gdpr-072",
+    "question": "An employer uses employee medical records to build a predictive model for future staff absenteeism, claiming this is necessary for the legitimate business interest of workforce planning. Is this processing lawful on that basis alone?",
+    "answer": "No, this processing is not lawful on the basis of legitimate interests alone. While legitimate interests can be a valid legal basis for processing personal data under the GDPR, the data in question—employee medical records—qualifies as 'data concerning health,' which is a special category of personal data. The processing of such special categories is generally prohibited unless one of the specific exceptions applies. Therefore, in addition to establishing a lawful basis like legitimate interests, the employer must also satisfy one of the specific conditions for processing special category data, such as obtaining the employees' explicit consent or demonstrating that the processing is necessary for assessing the working capacity of the employee under specific legal safeguards."
+  },
+  {
+    "id": "gdpr-074",
+    "question": "Can a private company, citing its legitimate business interests, process data about its employees' past criminal convictions for a general workforce security screening?",
+    "answer": "No, a private company cannot process data about criminal convictions solely on the basis of its legitimate interests. While 'legitimate interests' is a potential legal basis for processing personal data under GDPR Article 6(1)(f), GDPR Article 10 establishes much stricter requirements for data relating to criminal convictions. Such data can only be processed under the control of an official authority or when the processing is explicitly authorised by Union or Member State law which provides for appropriate safeguards. A company's general business interest in security does not, by itself, fulfill these specific and more restrictive legal conditions."
+  },
+  {
+    "id": "gdpr-081",
+    "question": "What conditions must be met for the lawful processing of special categories of personal data, and how does the controller ensure transparency regarding this processing to data subjects?",
+    "answer": "To lawfully process special categories of personal data, a controller must meet specific conditions outlined in the regulation. For example, explicit consent from the data subject is required as per the stipulations in Article 9(2)(a), unless certain exceptions apply. Additionally, the controller is obligated to provide transparent information regarding the processing of personal data to data subjects, as mandated by Article 12(1), ensuring that this information is concise, intelligible, and easily accessible. Therefore, compliance with these conditions ensures both the legality of processing special categories of personal data and the transparency required towards data subjects."
+  }
+]

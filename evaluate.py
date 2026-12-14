@@ -111,13 +111,13 @@ def compute_metrics_for_system(
     return summary, per_sample
 
 
-def evaluate_citations_sheet():
-    """Tổng hợp kết quả đánh giá trích dẫn (Mục 8) nếu người dùng đã điền 1/0 trong CSV."""
-    if not CITATION_SHEET_PATH.exists():
+def evaluate_citations_sheet(citation_sheet_path: Path, citation_summary_out: Path):
+    """Tổng hợp kết quả đánh giá trích dẫn (Mục 5) nếu người dùng đã điền 1/0 trong CSV."""
+    if not citation_sheet_path.exists():
         return
 
     rows = []
-    with open(CITATION_SHEET_PATH, "r", encoding="utf-8-sig") as f:
+    with open(citation_sheet_path, "r", encoding="utf-8-sig") as f:
         for row in csv.DictReader(f):
             rows.append(row)
 
@@ -158,10 +158,10 @@ def evaluate_citations_sheet():
         ),
     }
 
-    CITATION_SUMMARY_OUT.write_text(
+    citation_summary_out.write_text(
         json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
     )
-    print("\n=== BÁO CÁO TRÍCH DẪN PHÁP LÝ (MỤC 8 - RIÊNG BIỆT) ===")
+    print("\n=== BÁO CÁO TRÍCH DẪN PHÁP LÝ (RIÊNG BIỆT) ===")
     print(json.dumps(report, indent=2, ensure_ascii=False))
 
 
@@ -170,21 +170,45 @@ def main():
         description="Đánh giá so sánh M1, M2, M3 và lọc mẫu phân tích lỗi"
     )
     parser.add_argument(
+        "--run_dir",
+        type=Path,
+        default=RUN_DIR,
+        help="Thư mục chứa kết quả dự đoán M1/M2/M3 (mặc định: runs/baseline_v1)",
+    )
+    parser.add_argument(
+        "--test_path",
+        type=Path,
+        default=TEST_PATH,
+        help="Đường dẫn tập test JSON (mặc định: data/processed/test.json)",
+    )
+    parser.add_argument(
         "--skip_bertscore",
         action="store_true",
         help="Bỏ qua BERTScore nếu máy chạy CPU chậm hoặc bị chặn thư viện",
     )
     args = parser.parse_args()
 
-    test_records = load_json_records(TEST_PATH)
+    run_dir = args.run_dir if args.run_dir.is_absolute() else (BASE_DIR / args.run_dir)
+    test_path = args.test_path if args.test_path.is_absolute() else (BASE_DIR / args.test_path)
+
+    m1_pred_path = run_dir / "M1_predictions.json"
+    m2_pred_path = run_dir / "M2_predictions.json"
+    m3_pred_path = run_dir / "M3_predictions.json"
+    summary_out = run_dir / "evaluation_summary.csv"
+    per_sample_out = run_dir / "per_sample_comparison.csv"
+    error_cases_out = run_dir / "error_analysis_candidates.json"
+    citation_sheet_path = run_dir / "citation_evaluation_sheet.csv"
+    citation_summary_out = run_dir / "citation_evaluation_summary.json"
+
+    test_records = load_json_records(test_path)
     ids = [get_record_id(r, i) for i, r in enumerate(test_records)]
     questions = [extract_field(r, QUESTION_KEYS) for r in test_records]
     references = [extract_field(r, REFERENCE_KEYS) for r in test_records]
 
     systems = {
-        "M1_From_Scratch": M1_PRED_PATH,
-        "M2_FineTuned": M2_PRED_PATH,
-        "M3_RAG": M3_PRED_PATH,
+        "M1_From_Scratch": m1_pred_path,
+        "M2_FineTuned": m2_pred_path,
+        "M3_RAG": m3_pred_path,
     }
 
     all_preds: Dict[str, List[str]] = {}
@@ -211,10 +235,10 @@ def main():
         summary_rows.append(row)
 
     # 1. Xuất bảng tổng hợp so sánh M1 - M2 - M3
-    write_csv(SUMMARY_OUT, summary_rows)
+    write_csv(summary_out, summary_rows)
     print("\n=== BẢNG SO SÁNH ĐỊNH LƯỢNG M1 - M2 - M3 (%) ===")
     print_table(summary_rows)
-    print(f"-> Đã lưu bảng tổng hợp tại: {SUMMARY_OUT}")
+    print(f"-> Đã lưu bảng tổng hợp tại: {summary_out}")
 
     # 2. Xuất bảng so sánh chi tiết từng câu hỏi
     per_rows = []
@@ -230,8 +254,8 @@ def main():
             row[f"{sys_name}_ROUGEL"] = round(all_per_sample[sys_name]["rougeL"][i] * 100, 2)
         per_rows.append(row)
 
-    write_csv(PER_SAMPLE_OUT, per_rows)
-    print(f"-> Đã lưu chi tiết từng câu tại: {PER_SAMPLE_OUT}")
+    write_csv(per_sample_out, per_rows)
+    print(f"-> Đã lưu chi tiết từng câu tại: {per_sample_out}")
 
     # 3. Tự động lọc mẫu để viết Error Analysis (tối đa 4 câu cải thiện + 4 câu còn lỗi)
     if "M3_RAG" in all_preds:
@@ -276,13 +300,13 @@ def main():
                     }
                 )
 
-        ERROR_CASES_OUT.write_text(
+        error_cases_out.write_text(
             json.dumps(selected, indent=2, ensure_ascii=False), encoding="utf-8"
         )
-        print(f"-> Đã lọc sẵn {len(selected)} câu mẫu phân tích lỗi tại: {ERROR_CASES_OUT}")
+        print(f"-> Đã lọc sẵn {len(selected)} câu mẫu phân tích lỗi tại: {error_cases_out}")
 
-    # 4. Đánh giá bảng trích dẫn (Mục 8)
-    evaluate_citations_sheet()
+    # 4. Đánh giá bảng trích dẫn (Mục 5)
+    evaluate_citations_sheet(citation_sheet_path, citation_summary_out)
 
 
 if __name__ == "__main__":

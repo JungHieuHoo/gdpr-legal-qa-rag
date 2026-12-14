@@ -1,0 +1,10 @@
+{
+  "question_prompt": "answer briefly: {question}",
+  "question_context_prompt": "answer briefly: {question}\ncontext: {context}",
+  "max_input_tokens_baseline": 192,
+  "generation_kwargs": {
+    "max_new_tokens": 160,
+    "num_beams": 2,
+    "do_sample": false
+  }
+}

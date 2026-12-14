@@ -180,20 +180,15 @@ class GDPRRetriever:
         return results
 
 
-def build_rag_prompt(question: str, passages: List[Dict], max_passage_words: int = 160) -> str:
-    """Ghép câu hỏi và Top-k đoạn luật thành prompt chuẩn cho Seq2Seq (T5/FLAN-T5/BART)."""
+def build_rag_prompt(question: str, passages: List[Dict], max_passage_words: int = 100) -> str:
+    """Place the question first (matching M2's training prefix) so truncation never drops the question."""
     context_blocks = []
     for p in passages:
         words = p["text"].split()
         snippet = " ".join(words[:max_passage_words])
         context_blocks.append(f"[{p['citation']}] {snippet}")
     context_str = "\n".join(context_blocks)
-    return (
-        "Answer the following legal question concisely using the provided GDPR passages.\n"
-        f"Context:\n{context_str}\n"
-        f"Question: {question}\n"
-        "Answer:"
-    )
+    return f"answer briefly: {question}\ncontext:\n{context_str}"
 
 
 def deduplicate_citations(passages: List[Dict]) -> List[str]:
@@ -218,31 +213,51 @@ def main():
         help="Chế độ tìm kiếm: hybrid (FAISS+BM25) hoặc dense (FAISS)",
     )
     parser.add_argument(
+        "--run_dir",
+        type=Path,
+        default=RUN_DIR,
+        help="Thư mục chứa checkpoint M2 và lưu kết quả M3 (mặc định: runs/baseline_v1)",
+    )
+    parser.add_argument(
+        "--test_path",
+        type=Path,
+        default=TEST_PATH,
+        help="Đường dẫn tập test JSON (mặc định: data/processed/test.json)",
+    )
+    parser.add_argument(
         "--model_path",
         type=str,
-        default=str(M2_CHECKPOINT_DEFAULT),
-        help="Đường dẫn M2_best_checkpoint (hoặc tên model HuggingFace nếu muốn thử model khác)",
+        default=None,
+        help="Đường dẫn M2_best_checkpoint (mặc định: <run_dir>/M2_best_checkpoint)",
     )
+    parser.add_argument("--max_passage_words", type=int, default=100, help="Số từ tối đa mỗi đoạn truy xuất")
     parser.add_argument("--max_input_length", type=int, default=512, help="Độ dài token đầu vào tối đa")
-    parser.add_argument("--max_new_tokens", type=int, default=128, help="Độ dài câu trả lời tối đa")
-    parser.add_argument("--num_beams", type=int, default=4, help="Beam search size")
+    parser.add_argument("--max_new_tokens", type=int, default=160, help="Độ dài câu trả lời tối đa")
+    parser.add_argument("--num_beams", type=int, default=2, help="Beam search size")
     args = parser.parse_args()
 
-    print(f"1. Đang tải tập Test từ: {TEST_PATH}")
-    test_records = load_json_records(TEST_PATH)
+    run_dir = args.run_dir if args.run_dir.is_absolute() else (BASE_DIR / args.run_dir)
+    test_path = args.test_path if args.test_path.is_absolute() else (BASE_DIR / args.test_path)
+    model_path = args.model_path or str(run_dir / "M2_best_checkpoint")
+    m3_out_path = run_dir / "M3_predictions.json"
+    citation_sheet_path = run_dir / "citation_evaluation_sheet.csv"
+
+    print(f"1. Đang tải tập Test từ: {test_path}")
+    test_records = load_json_records(test_path)
     print(f" -> Tổng số câu hỏi Test: {len(test_records)}")
 
     print(f"2. Đang khởi tạo Retriever (mode={args.retriever}, top_k={args.top_k})...")
     retriever = GDPRRetriever(mode=args.retriever)
 
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    print(f"3. Đang nạp mô hình M2 từ: {args.model_path} (device={device})...")
-    tokenizer = AutoTokenizer.from_pretrained(args.model_path)
-    model = AutoModelForSeq2SeqLM.from_pretrained(args.model_path).to(device)
+    print(f"3. Đang nạp mô hình M2 từ: {model_path} (device={device})...")
+    tokenizer = AutoTokenizer.from_pretrained(model_path)
+    model = AutoModelForSeq2SeqLM.from_pretrained(model_path).to(device)
     model.eval()
 
     m3_results = []
     citation_rows = []
+    question_truncated_count = 0
 
     print("4. Đang chạy suy luận M3 (RAG + Legal Citations)...")
     for idx, rec in enumerate(tqdm(test_records, desc="M3 RAG Inference")):
@@ -251,7 +266,10 @@ def main():
         reference = extract_field(rec, REFERENCE_KEYS)
 
         passages = retriever.retrieve(question, top_k=args.top_k)
-        prompt = build_rag_prompt(question, passages)
+        prompt = build_rag_prompt(question, passages, max_passage_words=args.max_passage_words)
+        q_prefix_len = len(tokenizer.encode(f"answer briefly: {question}", add_special_tokens=False))
+        if q_prefix_len >= args.max_input_length:
+            question_truncated_count += 1
         inputs = tokenizer(
             prompt,
             return_tensors="pt",
@@ -304,16 +322,17 @@ def main():
             }
         )
 
-    RUN_DIR.mkdir(parents=True, exist_ok=True)
-    M3_OUT_PATH.write_text(json.dumps(m3_results, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"\n-> Đã lưu kết quả M3 tại: {M3_OUT_PATH}")
+    run_dir.mkdir(parents=True, exist_ok=True)
+    m3_out_path.write_text(json.dumps(m3_results, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"\n-> Đã lưu kết quả M3 tại: {m3_out_path}")
+    print(f"-> Số câu hỏi bị cắt cụt (question truncation): {question_truncated_count}/{len(test_records)}")
 
     fieldnames = list(citation_rows[0].keys()) if citation_rows else []
-    with open(CITATION_SHEET_PATH, "w", encoding="utf-8-sig", newline="") as f:
+    with open(citation_sheet_path, "w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fieldnames)
         writer.writeheader()
         writer.writerows(citation_rows)
-    print(f"-> Đã tạo bảng chấm điểm trích dẫn tại: {CITATION_SHEET_PATH}")
+    print(f"-> Đã tạo bảng chấm điểm trích dẫn tại: {citation_sheet_path}")
 
     print("\n=== XEM NHANH 2 KẾT QUẢ ĐẦU TIÊN CỦA M3 ===")
     for item in m3_results[:2]:

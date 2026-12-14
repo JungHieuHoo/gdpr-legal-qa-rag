@@ -1,122 +1,74 @@
 {
-  "dataset": "SNTSVV/ClaimRAG-LAW (GDPR; Das, Abualhaija and Bianculli)",
-  "source_url": "https://huggingface.co/datasets/SNTSVV/ClaimRAG-LAW/raw/22ffd485c076f7da780d087a047e97d3ba781044/GDPR-RAG-LAW.json",
-  "source_sha256": "828d9616899cc72a3fae992d91df91350fa33aba876deeb4ae08243d37efaf75",
-  "license": "CC BY 4.0",
+  "mode": "expanded_gdpr_v2",
   "seed": 42,
-  "raw_count": 149,
-  "label_counts": {
-    "Correct": 113,
-    "Partially Correct": 36
-  },
-  "kept_count": 82,
-  "exclusions_by_reason": {
-    "question_depends_on_external_context": 2,
-    "label_Partially Correct": 36,
-    "question_has_misleading_article_reference": 1,
-    "answer_over_word_limit": 28
-  },
+  "target_total": 1000,
+  "total_kept": 1000,
   "split_counts": {
-    "train": 66,
-    "val": 8,
-    "test": 8
+    "train": 800,
+    "val": 100,
+    "test": 100
   },
-  "group_count": 40,
-  "multi_sample_group_count": 11,
-  "reviewed_near_duplicate_groups": [
-    [
-      1,
-      6
-    ],
-    [
-      9,
-      10,
-      11,
-      12,
-      18
-    ],
-    [
-      20,
-      24
-    ],
-    [
-      26,
-      27,
-      29,
-      30
-    ],
-    [
-      43,
-      54
-    ],
-    [
-      52,
-      55,
-      58
-    ],
-    [
-      78,
-      79,
-      80,
-      83,
-      84,
-      85,
-      86
-    ],
-    [
-      87,
-      89,
-      91,
-      93,
-      100,
-      102,
-      103,
-      105,
-      106,
-      109,
-      110,
-      112,
-      115,
-      122,
-      141
-    ],
-    [
-      96,
-      98,
-      101,
-      111
-    ],
-    [
-      107,
-      108,
-      114,
-      116,
-      117,
-      119,
-      129,
-      130,
-      133,
-      134,
-      145
-    ],
-    [
-      125,
-      128,
-      131,
-      132,
-      138,
-      139
-    ],
-    [
-      142,
-      147
-    ]
-  ],
+  "split_source_counts": {
+    "train": {
+      "ayi_gdpr_en": 22,
+      "cycloevan_gdpr_sft": 704,
+      "claimrag_law": 74
+    },
+    "val": {
+      "ayi_gdpr_en": 7,
+      "cycloevan_gdpr_sft": 89,
+      "claimrag_law": 4
+    },
+    "test": {
+      "ayi_gdpr_en": 4,
+      "cycloevan_gdpr_sft": 92,
+      "claimrag_law": 4
+    }
+  },
+  "group_count": 862,
+  "multi_sample_group_count": 86,
   "max_answer_words": 120,
   "answer_word_range": [
     2,
     120
   ],
+  "sources": {
+    "claimrag_law": {
+      "dataset": "SNTSVV/ClaimRAG-LAW (GDPR; Das, Abualhaija and Bianculli)",
+      "source_url": "https://huggingface.co/datasets/SNTSVV/ClaimRAG-LAW/raw/22ffd485c076f7da780d087a047e97d3ba781044/GDPR-RAG-LAW.json",
+      "source_sha256": "828d9616899cc72a3fae992d91df91350fa33aba876deeb4ae08243d37efaf75",
+      "license": "CC BY 4.0",
+      "raw_count": 149,
+      "kept_count": 82,
+      "exclusions_by_reason": {
+        "question_depends_on_external_context": 2,
+        "label_Partially Correct": 36,
+        "question_has_misleading_article_reference": 1,
+        "answer_over_word_limit": 28
+      }
+    },
+    "ayi_gdpr_en": {
+      "dataset": "AYI-NEDJIMI/gdpr-en (QA subset)",
+      "source_url": "https://huggingface.co/datasets/AYI-NEDJIMI/gdpr-en",
+      "source_sha256": "42cd0b589f5f12bab08316f2f117f217d4c2e3df2251da8ad39e4b4002c2cf16",
+      "license": "Apache-2.0",
+      "raw_count": 153,
+      "kept_count": 33
+    },
+    "cycloevan_gdpr_sft": {
+      "dataset": "cycloevan/gdpr-sft-2277-combined (concise answer extraction)",
+      "source_url": "https://huggingface.co/datasets/cycloevan/gdpr-sft-2277-combined",
+      "source_sha256": "88c829582080f4fd0e663c8fe4b214dc1b108aba7bd51887ed004501c2969c8d",
+      "license": "Apache-2.0",
+      "raw_count": 2277,
+      "kept_count": 885,
+      "exclusions_by_reason": {
+        "non_gdpr_regulation": 64,
+        "could_not_extract_concise_answer": 5,
+        "exact_duplicate_question": 214
+      }
+    }
+  },
   "group_assignments": {
     "gdpr-087": {
       "split": "train",
@@ -161,6 +113,17 @@
         "gdpr-086"
       ]
     },
+    "cyc-0298": {
+      "split": "train",
+      "ids": [
+        "cyc-0298",
+        "cyc-0299",
+        "cyc-0300",
+        "cyc-0304",
+        "cyc-0306",
+        "cyc-0308"
+      ]
+    },
     "gdpr-096": {
       "split": "train",
       "ids": [
@@ -181,6 +144,24 @@
         "gdpr-018"
       ]
     },
+    "cyc-0926": {
+      "split": "train",
+      "ids": [
+        "cyc-0926",
+        "cyc-1438",
+        "cyc-1512",
+        "cyc-2253"
+      ]
+    },
+    "cyc-0919": {
+      "split": "train",
+      "ids": [
+        "cyc-0919",
+        "cyc-1041",
+        "cyc-1085",
+        "cyc-1850"
+      ]
+    },
     "gdpr-026": {
       "split": "train",
       "ids": [
@@ -188,6 +169,72 @@
         "gdpr-027",
         "gdpr-029",
         "gdpr-030"
+      ]
+    },
+    "cyc-0751": {
+      "split": "train",
+      "ids": [
+        "cyc-0751",
+        "cyc-1111",
+        "cyc-1314",
+        "cyc-1873"
+      ]
+    },
+    "cyc-0767": {
+      "split": "train",
+      "ids": [
+        "cyc-0422",
+        "cyc-0767",
+        "cyc-1786",
+        "cyc-2197"
+      ]
+    },
+    "cyc-0578": {
+      "split": "train",
+      "ids": [
+        "cyc-0578",
+        "cyc-0690",
+        "cyc-0729"
+      ]
+    },
+    "cyc-0667": {
+      "split": "train",
+      "ids": [
+        "cyc-0667",
+        "cyc-1523",
+        "cyc-1586"
+      ]
+    },
+    "cyc-0616": {
+      "split": "train",
+      "ids": [
+        "cyc-0616",
+        "cyc-1649",
+        "cyc-2030"
+      ]
+    },
+    "cyc-0851": {
+      "split": "train",
+      "ids": [
+        "cyc-0851",
+        "cyc-1007",
+        "cyc-1527"
+      ]
+    },
+    "cyc-0348": {
+      "split": "train",
+      "ids": [
+        "cyc-0348",
+        "cyc-0805",
+        "cyc-1696"
+      ]
+    },
+    "cyc-1361": {
+      "split": "train",
+      "ids": [
+        "cyc-1361",
+        "cyc-1488",
+        "cyc-1783"
       ]
     },
     "gdpr-125": {
@@ -198,11 +245,126 @@
         "gdpr-138"
       ]
     },
-    "gdpr-020": {
+    "cyc-1592": {
       "split": "train",
       "ids": [
-        "gdpr-020",
-        "gdpr-024"
+        "cyc-0791",
+        "cyc-1592",
+        "cyc-2126"
+      ]
+    },
+    "cyc-1199": {
+      "split": "train",
+      "ids": [
+        "cyc-0511",
+        "cyc-1199",
+        "cyc-1793"
+      ]
+    },
+    "cyc-1493": {
+      "split": "train",
+      "ids": [
+        "cyc-1493",
+        "cyc-1852",
+        "cyc-2125"
+      ]
+    },
+    "cyc-0663": {
+      "split": "train",
+      "ids": [
+        "cyc-0663",
+        "cyc-1806"
+      ]
+    },
+    "cyc-0417": {
+      "split": "train",
+      "ids": [
+        "cyc-0417",
+        "cyc-2169"
+      ]
+    },
+    "cyc-1378": {
+      "split": "train",
+      "ids": [
+        "cyc-1378",
+        "cyc-1536"
+      ]
+    },
+    "cyc-1946": {
+      "split": "train",
+      "ids": [
+        "cyc-1946",
+        "cyc-2200"
+      ]
+    },
+    "cyc-0337": {
+      "split": "train",
+      "ids": [
+        "cyc-0337",
+        "cyc-1633"
+      ]
+    },
+    "cyc-1503": {
+      "split": "train",
+      "ids": [
+        "cyc-1503",
+        "cyc-1541"
+      ]
+    },
+    "cyc-1755": {
+      "split": "train",
+      "ids": [
+        "cyc-1755",
+        "cyc-2170"
+      ]
+    },
+    "cyc-1054": {
+      "split": "train",
+      "ids": [
+        "cyc-1054",
+        "cyc-1650"
+      ]
+    },
+    "cyc-1175": {
+      "split": "train",
+      "ids": [
+        "cyc-1175",
+        "cyc-1316"
+      ]
+    },
+    "cyc-0789": {
+      "split": "train",
+      "ids": [
+        "cyc-0789",
+        "cyc-1982"
+      ]
+    },
+    "cyc-0324": {
+      "split": "train",
+      "ids": [
+        "cyc-0324",
+        "cyc-0486"
+      ]
+    },
+    "cyc-1626": {
+      "split": "train",
+      "ids": [
+        "cyc-1626",
+        "cyc-2182"
+      ]
+    },
+    "cyc-0333": {
+      "split": "train",
+      "ids": [
+        "cyc-0333",
+        "cyc-0656"
+      ]
+    },
+    "cyc-0969": {
+      "split": "train",
+      "ids": [
+        "cyc-0969",
+        "cyc-2209"
       ]
     },
     "gdpr-052": {
@@ -212,11 +374,165 @@
         "gdpr-055"
       ]
     },
-    "gdpr-001": {
+    "cyc-0650": {
       "split": "train",
       "ids": [
-        "gdpr-001",
-        "gdpr-006"
+        "cyc-0650",
+        "cyc-1519"
+      ]
+    },
+    "cyc-1158": {
+      "split": "train",
+      "ids": [
+        "cyc-1158",
+        "cyc-1827"
+      ]
+    },
+    "cyc-1516": {
+      "split": "train",
+      "ids": [
+        "cyc-1516",
+        "cyc-2155"
+      ]
+    },
+    "cyc-0829": {
+      "split": "train",
+      "ids": [
+        "cyc-0829",
+        "cyc-1075"
+      ]
+    },
+    "cyc-0312": {
+      "split": "train",
+      "ids": [
+        "cyc-0312",
+        "cyc-0314"
+      ]
+    },
+    "cyc-1415": {
+      "split": "train",
+      "ids": [
+        "cyc-1415",
+        "cyc-1829"
+      ]
+    },
+    "cyc-0746": {
+      "split": "train",
+      "ids": [
+        "cyc-0746",
+        "cyc-2040"
+      ]
+    },
+    "cyc-0853": {
+      "split": "train",
+      "ids": [
+        "cyc-0853",
+        "cyc-2142"
+      ]
+    },
+    "cyc-1029": {
+      "split": "train",
+      "ids": [
+        "cyc-1029",
+        "cyc-1830"
+      ]
+    },
+    "cyc-1531": {
+      "split": "train",
+      "ids": [
+        "cyc-1531",
+        "cyc-2087"
+      ]
+    },
+    "cyc-2221": {
+      "split": "train",
+      "ids": [
+        "cyc-2221",
+        "cyc-2274"
+      ]
+    },
+    "cyc-0552": {
+      "split": "train",
+      "ids": [
+        "cyc-0552",
+        "cyc-1347"
+      ]
+    },
+    "cyc-0373": {
+      "split": "train",
+      "ids": [
+        "cyc-0373",
+        "cyc-0687"
+      ]
+    },
+    "cyc-0475": {
+      "split": "train",
+      "ids": [
+        "cyc-0475",
+        "cyc-2095"
+      ]
+    },
+    "cyc-0846": {
+      "split": "train",
+      "ids": [
+        "cyc-0846",
+        "cyc-2161"
+      ]
+    },
+    "cyc-0602": {
+      "split": "train",
+      "ids": [
+        "cyc-0602",
+        "cyc-1597"
+      ]
+    },
+    "cyc-1569": {
+      "split": "train",
+      "ids": [
+        "cyc-1569",
+        "cyc-1871"
+      ]
+    },
+    "cyc-1155": {
+      "split": "train",
+      "ids": [
+        "cyc-1155",
+        "cyc-1814"
+      ]
+    },
+    "cyc-1648": {
+      "split": "train",
+      "ids": [
+        "cyc-1648",
+        "cyc-1790"
+      ]
+    },
+    "cyc-1797": {
+      "split": "train",
+      "ids": [
+        "cyc-1797",
+        "cyc-2085"
+      ]
+    },
+    "cyc-1095": {
+      "split": "train",
+      "ids": [
+        "cyc-1095",
+        "cyc-1390"
+      ]
+    },
+    "cyc-0832": {
+      "split": "train",
+      "ids": [
+        "cyc-0832",
+        "cyc-1938"
+      ]
+    },
+    "cyc-0571": {
+      "split": "train",
+      "ids": [
+        "cyc-0571",
+        "cyc-2130"
       ]
     },
     "gdpr-142": {
@@ -226,16 +542,192 @@
         "gdpr-147"
       ]
     },
-    "gdpr-031": {
+    "cyc-1191": {
       "split": "train",
       "ids": [
-        "gdpr-031"
+        "cyc-1191",
+        "cyc-1991"
       ]
     },
-    "gdpr-045": {
+    "cyc-1084": {
       "split": "train",
       "ids": [
-        "gdpr-045"
+        "cyc-1084",
+        "cyc-1789"
+      ]
+    },
+    "cyc-1108": {
+      "split": "train",
+      "ids": [
+        "cyc-1108",
+        "cyc-1742"
+      ]
+    },
+    "cyc-0736": {
+      "split": "train",
+      "ids": [
+        "cyc-0736",
+        "cyc-2268"
+      ]
+    },
+    "cyc-0936": {
+      "split": "train",
+      "ids": [
+        "cyc-0936",
+        "cyc-1126"
+      ]
+    },
+    "cyc-0427": {
+      "split": "train",
+      "ids": [
+        "cyc-0427",
+        "cyc-1665"
+      ]
+    },
+    "cyc-0503": {
+      "split": "train",
+      "ids": [
+        "cyc-0503",
+        "cyc-1699"
+      ]
+    },
+    "cyc-1834": {
+      "split": "train",
+      "ids": [
+        "cyc-1834",
+        "cyc-1917"
+      ]
+    },
+    "cyc-0451": {
+      "split": "train",
+      "ids": [
+        "cyc-0451",
+        "cyc-2041"
+      ]
+    },
+    "cyc-1953": {
+      "split": "train",
+      "ids": [
+        "cyc-1953",
+        "cyc-2017"
+      ]
+    },
+    "cyc-0784": {
+      "split": "train",
+      "ids": [
+        "cyc-0784",
+        "cyc-2196"
+      ]
+    },
+    "cyc-0379": {
+      "split": "train",
+      "ids": [
+        "cyc-0379",
+        "cyc-2238"
+      ]
+    },
+    "cyc-0564": {
+      "split": "train",
+      "ids": [
+        "cyc-0564",
+        "cyc-1573"
+      ]
+    },
+    "cyc-1206": {
+      "split": "train",
+      "ids": [
+        "cyc-1206",
+        "cyc-2187"
+      ]
+    },
+    "cyc-0136": {
+      "split": "train",
+      "ids": [
+        "cyc-0136",
+        "cyc-0137"
+      ]
+    },
+    "cyc-0431": {
+      "split": "train",
+      "ids": [
+        "cyc-0431",
+        "cyc-1658"
+      ]
+    },
+    "gdpr-001": {
+      "split": "train",
+      "ids": [
+        "gdpr-001",
+        "gdpr-006"
+      ]
+    },
+    "cyc-0281": {
+      "split": "train",
+      "ids": [
+        "cyc-0281",
+        "cyc-0282"
+      ]
+    },
+    "gdpr-020": {
+      "split": "train",
+      "ids": [
+        "gdpr-020",
+        "gdpr-024"
+      ]
+    },
+    "cyc-0539": {
+      "split": "train",
+      "ids": [
+        "cyc-0539",
+        "cyc-1910"
+      ]
+    },
+    "cyc-1559": {
+      "split": "train",
+      "ids": [
+        "cyc-1559",
+        "cyc-1994"
+      ]
+    },
+    "cyc-0801": {
+      "split": "train",
+      "ids": [
+        "cyc-0801",
+        "cyc-0822"
+      ]
+    },
+    "cyc-1548": {
+      "split": "train",
+      "ids": [
+        "cyc-1548",
+        "cyc-2185"
+      ]
+    },
+    "cyc-0510": {
+      "split": "train",
+      "ids": [
+        "cyc-0510",
+        "cyc-1391"
+      ]
+    },
+    "cyc-0747": {
+      "split": "train",
+      "ids": [
+        "cyc-0747",
+        "cyc-0848"
+      ]
+    },
+    "cyc-0394": {
+      "split": "train",
+      "ids": [
+        "cyc-0394",
+        "cyc-0692"
+      ]
+    },
+    "cyc-1809": {
+      "split": "train",
+      "ids": [
+        "cyc-1809"
       ]
     },
     "gdpr-135": {
@@ -244,10 +736,28 @@
         "gdpr-135"
       ]
     },
-    "gdpr-077": {
+    "cyc-0714": {
       "split": "train",
       "ids": [
-        "gdpr-077"
+        "cyc-0714"
+      ]
+    },
+    "cyc-1722": {
+      "split": "train",
+      "ids": [
+        "cyc-1722"
+      ]
+    },
+    "cyc-1218": {
+      "split": "train",
+      "ids": [
+        "cyc-1218"
+      ]
+    },
+    "cyc-1044": {
+      "split": "train",
+      "ids": [
+        "cyc-1044"
       ]
     },
     "gdpr-076": {
@@ -256,34 +766,166 @@
         "gdpr-076"
       ]
     },
-    "gdpr-094": {
-      "split": "val",
-      "ids": [
-        "gdpr-094"
-      ]
-    },
-    "gdpr-046": {
-      "split": "test",
-      "ids": [
-        "gdpr-046"
-      ]
-    },
-    "gdpr-021": {
+    "cyc-1136": {
       "split": "train",
       "ids": [
-        "gdpr-021"
+        "cyc-1136"
       ]
     },
-    "gdpr-104": {
-      "split": "val",
+    "cyc-0054": {
+      "split": "train",
       "ids": [
-        "gdpr-104"
+        "cyc-0054"
       ]
     },
-    "gdpr-072": {
-      "split": "test",
+    "cyc-0462": {
+      "split": "train",
       "ids": [
-        "gdpr-072"
+        "cyc-0462"
+      ]
+    },
+    "ayi-006": {
+      "split": "train",
+      "ids": [
+        "ayi-006"
+      ]
+    },
+    "cyc-1215": {
+      "split": "train",
+      "ids": [
+        "cyc-1215"
+      ]
+    },
+    "cyc-1688": {
+      "split": "train",
+      "ids": [
+        "cyc-1688"
+      ]
+    },
+    "cyc-1661": {
+      "split": "train",
+      "ids": [
+        "cyc-1661"
+      ]
+    },
+    "cyc-1122": {
+      "split": "train",
+      "ids": [
+        "cyc-1122"
+      ]
+    },
+    "cyc-1090": {
+      "split": "train",
+      "ids": [
+        "cyc-1090"
+      ]
+    },
+    "cyc-0173": {
+      "split": "train",
+      "ids": [
+        "cyc-0173"
+      ]
+    },
+    "cyc-0139": {
+      "split": "train",
+      "ids": [
+        "cyc-0139"
+      ]
+    },
+    "cyc-0884": {
+      "split": "train",
+      "ids": [
+        "cyc-0884"
+      ]
+    },
+    "cyc-1353": {
+      "split": "train",
+      "ids": [
+        "cyc-1353"
+      ]
+    },
+    "cyc-0974": {
+      "split": "train",
+      "ids": [
+        "cyc-0974"
+      ]
+    },
+    "cyc-0892": {
+      "split": "train",
+      "ids": [
+        "cyc-0892"
+      ]
+    },
+    "ayi-010": {
+      "split": "train",
+      "ids": [
+        "ayi-010"
+      ]
+    },
+    "cyc-0812": {
+      "split": "train",
+      "ids": [
+        "cyc-0812"
+      ]
+    },
+    "cyc-1120": {
+      "split": "train",
+      "ids": [
+        "cyc-1120"
+      ]
+    },
+    "cyc-0421": {
+      "split": "train",
+      "ids": [
+        "cyc-0421"
+      ]
+    },
+    "cyc-0092": {
+      "split": "train",
+      "ids": [
+        "cyc-0092"
+      ]
+    },
+    "cyc-1894": {
+      "split": "train",
+      "ids": [
+        "cyc-1894"
+      ]
+    },
+    "cyc-1612": {
+      "split": "train",
+      "ids": [
+        "cyc-1612"
+      ]
+    },
+    "cyc-1452": {
+      "split": "train",
+      "ids": [
+        "cyc-1452"
+      ]
+    },
+    "cyc-1065": {
+      "split": "train",
+      "ids": [
+        "cyc-1065"
+      ]
+    },
+    "cyc-1067": {
+      "split": "train",
+      "ids": [
+        "cyc-1067"
+      ]
+    },
+    "cyc-0962": {
+      "split": "train",
+      "ids": [
+        "cyc-0962"
+      ]
+    },
+    "cyc-0951": {
+      "split": "train",
+      "ids": [
+        "cyc-0951"
       ]
     },
     "gdpr-082": {
@@ -292,70 +934,910 @@
         "gdpr-082"
       ]
     },
-    "gdpr-075": {
-      "split": "val",
-      "ids": [
-        "gdpr-075"
-      ]
-    },
-    "gdpr-066": {
-      "split": "test",
-      "ids": [
-        "gdpr-066"
-      ]
-    },
-    "gdpr-049": {
+    "cyc-1293": {
       "split": "train",
       "ids": [
-        "gdpr-049"
+        "cyc-1293"
+      ]
+    },
+    "cyc-2217": {
+      "split": "train",
+      "ids": [
+        "cyc-2217"
+      ]
+    },
+    "cyc-1762": {
+      "split": "train",
+      "ids": [
+        "cyc-1762"
+      ]
+    },
+    "cyc-1505": {
+      "split": "train",
+      "ids": [
+        "cyc-1505"
+      ]
+    },
+    "cyc-1245": {
+      "split": "train",
+      "ids": [
+        "cyc-1245"
+      ]
+    },
+    "cyc-1038": {
+      "split": "train",
+      "ids": [
+        "cyc-1038"
+      ]
+    },
+    "cyc-0495": {
+      "split": "train",
+      "ids": [
+        "cyc-0495"
+      ]
+    },
+    "cyc-0083": {
+      "split": "train",
+      "ids": [
+        "cyc-0083"
+      ]
+    },
+    "cyc-0706": {
+      "split": "train",
+      "ids": [
+        "cyc-0706"
+      ]
+    },
+    "cyc-1243": {
+      "split": "train",
+      "ids": [
+        "cyc-1243"
+      ]
+    },
+    "cyc-0653": {
+      "split": "train",
+      "ids": [
+        "cyc-0653"
+      ]
+    },
+    "cyc-1940": {
+      "split": "train",
+      "ids": [
+        "cyc-1940"
+      ]
+    },
+    "cyc-1666": {
+      "split": "train",
+      "ids": [
+        "cyc-1666"
+      ]
+    },
+    "cyc-0195": {
+      "split": "train",
+      "ids": [
+        "cyc-0195"
+      ]
+    },
+    "cyc-1367": {
+      "split": "train",
+      "ids": [
+        "cyc-1367"
+      ]
+    },
+    "cyc-1841": {
+      "split": "train",
+      "ids": [
+        "cyc-1841"
+      ]
+    },
+    "cyc-1984": {
+      "split": "train",
+      "ids": [
+        "cyc-1984"
+      ]
+    },
+    "cyc-1138": {
+      "split": "train",
+      "ids": [
+        "cyc-1138"
+      ]
+    },
+    "cyc-0595": {
+      "split": "train",
+      "ids": [
+        "cyc-0595"
+      ]
+    },
+    "cyc-1445": {
+      "split": "train",
+      "ids": [
+        "cyc-1445"
+      ]
+    },
+    "cyc-1200": {
+      "split": "train",
+      "ids": [
+        "cyc-1200"
+      ]
+    },
+    "cyc-1311": {
+      "split": "train",
+      "ids": [
+        "cyc-1311"
+      ]
+    },
+    "cyc-2071": {
+      "split": "train",
+      "ids": [
+        "cyc-2071"
+      ]
+    },
+    "cyc-1677": {
+      "split": "train",
+      "ids": [
+        "cyc-1677"
+      ]
+    },
+    "cyc-0605": {
+      "split": "train",
+      "ids": [
+        "cyc-0605"
+      ]
+    },
+    "cyc-1534": {
+      "split": "train",
+      "ids": [
+        "cyc-1534"
+      ]
+    },
+    "cyc-1550": {
+      "split": "train",
+      "ids": [
+        "cyc-1550"
+      ]
+    },
+    "cyc-0759": {
+      "split": "train",
+      "ids": [
+        "cyc-0759"
+      ]
+    },
+    "cyc-0406": {
+      "split": "train",
+      "ids": [
+        "cyc-0406"
+      ]
+    },
+    "cyc-1716": {
+      "split": "train",
+      "ids": [
+        "cyc-1716"
+      ]
+    },
+    "cyc-0438": {
+      "split": "train",
+      "ids": [
+        "cyc-0438"
+      ]
+    },
+    "cyc-2259": {
+      "split": "train",
+      "ids": [
+        "cyc-2259"
+      ]
+    },
+    "cyc-0026": {
+      "split": "train",
+      "ids": [
+        "cyc-0026"
+      ]
+    },
+    "cyc-1425": {
+      "split": "train",
+      "ids": [
+        "cyc-1425"
+      ]
+    },
+    "cyc-1483": {
+      "split": "train",
+      "ids": [
+        "cyc-1483"
+      ]
+    },
+    "cyc-1358": {
+      "split": "train",
+      "ids": [
+        "cyc-1358"
+      ]
+    },
+    "cyc-0327": {
+      "split": "train",
+      "ids": [
+        "cyc-0327"
+      ]
+    },
+    "cyc-0874": {
+      "split": "train",
+      "ids": [
+        "cyc-0874"
+      ]
+    },
+    "cyc-1977": {
+      "split": "train",
+      "ids": [
+        "cyc-1977"
+      ]
+    },
+    "cyc-1787": {
+      "split": "train",
+      "ids": [
+        "cyc-1787"
+      ]
+    },
+    "cyc-0577": {
+      "split": "train",
+      "ids": [
+        "cyc-0577"
+      ]
+    },
+    "cyc-1590": {
+      "split": "train",
+      "ids": [
+        "cyc-1590"
+      ]
+    },
+    "cyc-1729": {
+      "split": "train",
+      "ids": [
+        "cyc-1729"
+      ]
+    },
+    "cyc-0815": {
+      "split": "train",
+      "ids": [
+        "cyc-0815"
+      ]
+    },
+    "cyc-0315": {
+      "split": "train",
+      "ids": [
+        "cyc-0315"
+      ]
+    },
+    "cyc-1675": {
+      "split": "train",
+      "ids": [
+        "cyc-1675"
+      ]
+    },
+    "cyc-1093": {
+      "split": "train",
+      "ids": [
+        "cyc-1093"
+      ]
+    },
+    "cyc-1906": {
+      "split": "train",
+      "ids": [
+        "cyc-1906"
+      ]
+    },
+    "cyc-0614": {
+      "split": "train",
+      "ids": [
+        "cyc-0614"
+      ]
+    },
+    "cyc-1545": {
+      "split": "train",
+      "ids": [
+        "cyc-1545"
+      ]
+    },
+    "cyc-0835": {
+      "split": "train",
+      "ids": [
+        "cyc-0835"
+      ]
+    },
+    "gdpr-028": {
+      "split": "train",
+      "ids": [
+        "gdpr-028"
+      ]
+    },
+    "cyc-2148": {
+      "split": "train",
+      "ids": [
+        "cyc-2148"
+      ]
+    },
+    "cyc-1664": {
+      "split": "train",
+      "ids": [
+        "cyc-1664"
+      ]
+    },
+    "cyc-2073": {
+      "split": "train",
+      "ids": [
+        "cyc-2073"
+      ]
+    },
+    "cyc-1375": {
+      "split": "train",
+      "ids": [
+        "cyc-1375"
+      ]
+    },
+    "cyc-1963": {
+      "split": "train",
+      "ids": [
+        "cyc-1963"
+      ]
+    },
+    "cyc-1471": {
+      "split": "train",
+      "ids": [
+        "cyc-1471"
+      ]
+    },
+    "cyc-0591": {
+      "split": "train",
+      "ids": [
+        "cyc-0591"
+      ]
+    },
+    "cyc-0383": {
+      "split": "train",
+      "ids": [
+        "cyc-0383"
+      ]
+    },
+    "cyc-1304": {
+      "split": "train",
+      "ids": [
+        "cyc-1304"
+      ]
+    },
+    "cyc-0701": {
+      "split": "train",
+      "ids": [
+        "cyc-0701"
+      ]
+    },
+    "cyc-1594": {
+      "split": "train",
+      "ids": [
+        "cyc-1594"
+      ]
+    },
+    "cyc-2062": {
+      "split": "train",
+      "ids": [
+        "cyc-2062"
+      ]
+    },
+    "cyc-0507": {
+      "split": "train",
+      "ids": [
+        "cyc-0507"
+      ]
+    },
+    "cyc-0197": {
+      "split": "train",
+      "ids": [
+        "cyc-0197"
+      ]
+    },
+    "cyc-0402": {
+      "split": "train",
+      "ids": [
+        "cyc-0402"
+      ]
+    },
+    "cyc-1145": {
+      "split": "train",
+      "ids": [
+        "cyc-1145"
+      ]
+    },
+    "cyc-0776": {
+      "split": "train",
+      "ids": [
+        "cyc-0776"
+      ]
+    },
+    "cyc-0045": {
+      "split": "train",
+      "ids": [
+        "cyc-0045"
+      ]
+    },
+    "cyc-1162": {
+      "split": "train",
+      "ids": [
+        "cyc-1162"
+      ]
+    },
+    "ayi-011": {
+      "split": "train",
+      "ids": [
+        "ayi-011"
+      ]
+    },
+    "cyc-1761": {
+      "split": "train",
+      "ids": [
+        "cyc-1761"
+      ]
+    },
+    "cyc-1842": {
+      "split": "train",
+      "ids": [
+        "cyc-1842"
+      ]
+    },
+    "cyc-1712": {
+      "split": "train",
+      "ids": [
+        "cyc-1712"
+      ]
+    },
+    "cyc-1681": {
+      "split": "train",
+      "ids": [
+        "cyc-1681"
+      ]
+    },
+    "cyc-1469": {
+      "split": "train",
+      "ids": [
+        "cyc-1469"
+      ]
+    },
+    "cyc-1714": {
+      "split": "train",
+      "ids": [
+        "cyc-1714"
+      ]
+    },
+    "cyc-0260": {
+      "split": "train",
+      "ids": [
+        "cyc-0260"
+      ]
+    },
+    "cyc-2188": {
+      "split": "train",
+      "ids": [
+        "cyc-2188"
+      ]
+    },
+    "cyc-1510": {
+      "split": "train",
+      "ids": [
+        "cyc-1510"
+      ]
+    },
+    "ayi-002": {
+      "split": "train",
+      "ids": [
+        "ayi-002"
+      ]
+    },
+    "cyc-0202": {
+      "split": "train",
+      "ids": [
+        "cyc-0202"
+      ]
+    },
+    "cyc-0284": {
+      "split": "train",
+      "ids": [
+        "cyc-0284"
+      ]
+    },
+    "cyc-2108": {
+      "split": "train",
+      "ids": [
+        "cyc-2108"
+      ]
+    },
+    "cyc-1154": {
+      "split": "train",
+      "ids": [
+        "cyc-1154"
+      ]
+    },
+    "cyc-0924": {
+      "split": "train",
+      "ids": [
+        "cyc-0924"
+      ]
+    },
+    "cyc-0887": {
+      "split": "train",
+      "ids": [
+        "cyc-0887"
+      ]
+    },
+    "cyc-2171": {
+      "split": "train",
+      "ids": [
+        "cyc-2171"
+      ]
+    },
+    "cyc-0442": {
+      "split": "train",
+      "ids": [
+        "cyc-0442"
+      ]
+    },
+    "cyc-0401": {
+      "split": "train",
+      "ids": [
+        "cyc-0401"
+      ]
+    },
+    "cyc-1458": {
+      "split": "train",
+      "ids": [
+        "cyc-1458"
+      ]
+    },
+    "cyc-1256": {
+      "split": "train",
+      "ids": [
+        "cyc-1256"
+      ]
+    },
+    "cyc-0717": {
+      "split": "train",
+      "ids": [
+        "cyc-0717"
+      ]
+    },
+    "gdpr-045": {
+      "split": "train",
+      "ids": [
+        "gdpr-045"
+      ]
+    },
+    "gdpr-063": {
+      "split": "train",
+      "ids": [
+        "gdpr-063"
+      ]
+    },
+    "cyc-1849": {
+      "split": "train",
+      "ids": [
+        "cyc-1849"
+      ]
+    },
+    "cyc-1140": {
+      "split": "train",
+      "ids": [
+        "cyc-1140"
+      ]
+    },
+    "cyc-2157": {
+      "split": "train",
+      "ids": [
+        "cyc-2157"
+      ]
+    },
+    "cyc-2114": {
+      "split": "train",
+      "ids": [
+        "cyc-2114"
+      ]
+    },
+    "ayi-025": {
+      "split": "train",
+      "ids": [
+        "ayi-025"
+      ]
+    },
+    "cyc-1654": {
+      "split": "train",
+      "ids": [
+        "cyc-1654"
+      ]
+    },
+    "cyc-2018": {
+      "split": "train",
+      "ids": [
+        "cyc-2018"
+      ]
+    },
+    "cyc-1639": {
+      "split": "train",
+      "ids": [
+        "cyc-1639"
+      ]
+    },
+    "cyc-1537": {
+      "split": "train",
+      "ids": [
+        "cyc-1537"
+      ]
+    },
+    "cyc-0257": {
+      "split": "train",
+      "ids": [
+        "cyc-0257"
+      ]
+    },
+    "cyc-0834": {
+      "split": "train",
+      "ids": [
+        "cyc-0834"
+      ]
+    },
+    "cyc-0396": {
+      "split": "train",
+      "ids": [
+        "cyc-0396"
+      ]
+    },
+    "cyc-2043": {
+      "split": "train",
+      "ids": [
+        "cyc-2043"
+      ]
+    },
+    "cyc-0872": {
+      "split": "train",
+      "ids": [
+        "cyc-0872"
+      ]
+    },
+    "cyc-0673": {
+      "split": "train",
+      "ids": [
+        "cyc-0673"
+      ]
+    },
+    "cyc-2015": {
+      "split": "train",
+      "ids": [
+        "cyc-2015"
+      ]
+    },
+    "cyc-0109": {
+      "split": "train",
+      "ids": [
+        "cyc-0109"
       ]
     },
     "gdpr-120": {
-      "split": "val",
+      "split": "train",
       "ids": [
         "gdpr-120"
       ]
     },
-    "gdpr-074": {
-      "split": "test",
-      "ids": [
-        "gdpr-074"
-      ]
-    },
-    "gdpr-070": {
+    "cyc-1013": {
       "split": "train",
       "ids": [
-        "gdpr-070"
+        "cyc-1013"
       ]
     },
-    "gdpr-140": {
-      "split": "val",
-      "ids": [
-        "gdpr-140"
-      ]
-    },
-    "gdpr-067": {
-      "split": "test",
-      "ids": [
-        "gdpr-067"
-      ]
-    },
-    "gdpr-062": {
+    "cyc-1072": {
       "split": "train",
       "ids": [
-        "gdpr-062"
+        "cyc-1072"
       ]
     },
-    "gdpr-148": {
-      "split": "val",
+    "cyc-0957": {
+      "split": "train",
       "ids": [
-        "gdpr-148"
+        "cyc-0957"
       ]
     },
-    "gdpr-081": {
-      "split": "test",
+    "cyc-0811": {
+      "split": "train",
       "ids": [
-        "gdpr-081"
+        "cyc-0811"
+      ]
+    },
+    "cyc-1556": {
+      "split": "train",
+      "ids": [
+        "cyc-1556"
+      ]
+    },
+    "cyc-1074": {
+      "split": "train",
+      "ids": [
+        "cyc-1074"
+      ]
+    },
+    "cyc-1978": {
+      "split": "train",
+      "ids": [
+        "cyc-1978"
+      ]
+    },
+    "cyc-0902": {
+      "split": "train",
+      "ids": [
+        "cyc-0902"
+      ]
+    },
+    "cyc-2151": {
+      "split": "train",
+      "ids": [
+        "cyc-2151"
+      ]
+    },
+    "cyc-0860": {
+      "split": "train",
+      "ids": [
+        "cyc-0860"
+      ]
+    },
+    "cyc-2121": {
+      "split": "train",
+      "ids": [
+        "cyc-2121"
+      ]
+    },
+    "cyc-1477": {
+      "split": "train",
+      "ids": [
+        "cyc-1477"
+      ]
+    },
+    "ayi-003": {
+      "split": "train",
+      "ids": [
+        "ayi-003"
+      ]
+    },
+    "cyc-0287": {
+      "split": "train",
+      "ids": [
+        "cyc-0287"
+      ]
+    },
+    "cyc-1993": {
+      "split": "train",
+      "ids": [
+        "cyc-1993"
+      ]
+    },
+    "cyc-0258": {
+      "split": "train",
+      "ids": [
+        "cyc-0258"
+      ]
+    },
+    "cyc-1372": {
+      "split": "train",
+      "ids": [
+        "cyc-1372"
+      ]
+    },
+    "cyc-2248": {
+      "split": "train",
+      "ids": [
+        "cyc-2248"
+      ]
+    },
+    "cyc-1501": {
+      "split": "train",
+      "ids": [
+        "cyc-1501"
+      ]
+    },
+    "cyc-1386": {
+      "split": "train",
+      "ids": [
+        "cyc-1386"
+      ]
+    },
+    "cyc-1393": {
+      "split": "train",
+      "ids": [
+        "cyc-1393"
+      ]
+    },
+    "cyc-1268": {
+      "split": "train",
+      "ids": [
+        "cyc-1268"
+      ]
+    },
+    "cyc-1030": {
+      "split": "train",
+      "ids": [
+        "cyc-1030"
+      ]
+    },
+    "cyc-0445": {
+      "split": "train",
+      "ids": [
+        "cyc-0445"
+      ]
+    },
+    "ayi-017": {
+      "split": "train",
+      "ids": [
+        "ayi-017"
+      ]
+    },
+    "cyc-1076": {
+      "split": "train",
+      "ids": [
+        "cyc-1076"
+      ]
+    },
+    "cyc-0297": {
+      "split": "train",
+      "ids": [
+        "cyc-0297"
+      ]
+    },
+    "cyc-0311": {
+      "split": "train",
+      "ids": [
+        "cyc-0311"
+      ]
+    },
+    "cyc-0169": {
+      "split": "train",
+      "ids": [
+        "cyc-0169"
+      ]
+    },
+    "cyc-0488": {
+      "split": "train",
+      "ids": [
+        "cyc-0488"
+      ]
+    },
+    "cyc-1918": {
+      "split": "train",
+      "ids": [
+        "cyc-1918"
+      ]
+    },
+    "cyc-0965": {
+      "split": "train",
+      "ids": [
+        "cyc-0965"
+      ]
+    },
+    "cyc-0800": {
+      "split": "train",
+      "ids": [
+        "cyc-0800"
+      ]
+    },
+    "cyc-1023": {
+      "split": "train",
+      "ids": [
+        "cyc-1023"
+      ]
+    },
+    "cyc-1222": {
+      "split": "train",
+      "ids": [
+        "cyc-1222"
+      ]
+    },
+    "cyc-0194": {
+      "split": "train",
+      "ids": [
+        "cyc-0194"
+      ]
+    },
+    "cyc-0847": {
+      "split": "train",
+      "ids": [
+        "cyc-0847"
       ]
     },
     "gdpr-022": {
@@ -364,16 +1846,850 @@
         "gdpr-022"
       ]
     },
-    "gdpr-023": {
-      "split": "val",
+    "cyc-0268": {
+      "split": "train",
       "ids": [
-        "gdpr-023"
+        "cyc-0268"
       ]
     },
-    "gdpr-028": {
-      "split": "test",
+    "cyc-0196": {
+      "split": "train",
       "ids": [
-        "gdpr-028"
+        "cyc-0196"
+      ]
+    },
+    "cyc-2190": {
+      "split": "train",
+      "ids": [
+        "cyc-2190"
+      ]
+    },
+    "cyc-1983": {
+      "split": "train",
+      "ids": [
+        "cyc-1983"
+      ]
+    },
+    "cyc-1272": {
+      "split": "train",
+      "ids": [
+        "cyc-1272"
+      ]
+    },
+    "cyc-0371": {
+      "split": "train",
+      "ids": [
+        "cyc-0371"
+      ]
+    },
+    "cyc-0905": {
+      "split": "train",
+      "ids": [
+        "cyc-0905"
+      ]
+    },
+    "cyc-1325": {
+      "split": "train",
+      "ids": [
+        "cyc-1325"
+      ]
+    },
+    "cyc-0393": {
+      "split": "train",
+      "ids": [
+        "cyc-0393"
+      ]
+    },
+    "cyc-0110": {
+      "split": "train",
+      "ids": [
+        "cyc-0110"
+      ]
+    },
+    "cyc-0632": {
+      "split": "train",
+      "ids": [
+        "cyc-0632"
+      ]
+    },
+    "cyc-0040": {
+      "split": "train",
+      "ids": [
+        "cyc-0040"
+      ]
+    },
+    "cyc-2070": {
+      "split": "train",
+      "ids": [
+        "cyc-2070"
+      ]
+    },
+    "cyc-0084": {
+      "split": "train",
+      "ids": [
+        "cyc-0084"
+      ]
+    },
+    "gdpr-062": {
+      "split": "train",
+      "ids": [
+        "gdpr-062"
+      ]
+    },
+    "cyc-0546": {
+      "split": "train",
+      "ids": [
+        "cyc-0546"
+      ]
+    },
+    "cyc-0270": {
+      "split": "train",
+      "ids": [
+        "cyc-0270"
+      ]
+    },
+    "gdpr-148": {
+      "split": "train",
+      "ids": [
+        "gdpr-148"
+      ]
+    },
+    "cyc-0267": {
+      "split": "train",
+      "ids": [
+        "cyc-0267"
+      ]
+    },
+    "cyc-0691": {
+      "split": "train",
+      "ids": [
+        "cyc-0691"
+      ]
+    },
+    "cyc-2093": {
+      "split": "train",
+      "ids": [
+        "cyc-2093"
+      ]
+    },
+    "cyc-0968": {
+      "split": "train",
+      "ids": [
+        "cyc-0968"
+      ]
+    },
+    "cyc-1253": {
+      "split": "train",
+      "ids": [
+        "cyc-1253"
+      ]
+    },
+    "cyc-0170": {
+      "split": "train",
+      "ids": [
+        "cyc-0170"
+      ]
+    },
+    "cyc-0621": {
+      "split": "train",
+      "ids": [
+        "cyc-0621"
+      ]
+    },
+    "cyc-0803": {
+      "split": "train",
+      "ids": [
+        "cyc-0803"
+      ]
+    },
+    "cyc-0041": {
+      "split": "train",
+      "ids": [
+        "cyc-0041"
+      ]
+    },
+    "cyc-1234": {
+      "split": "train",
+      "ids": [
+        "cyc-1234"
+      ]
+    },
+    "cyc-2231": {
+      "split": "train",
+      "ids": [
+        "cyc-2231"
+      ]
+    },
+    "cyc-1945": {
+      "split": "train",
+      "ids": [
+        "cyc-1945"
+      ]
+    },
+    "cyc-1672": {
+      "split": "train",
+      "ids": [
+        "cyc-1672"
+      ]
+    },
+    "cyc-0983": {
+      "split": "train",
+      "ids": [
+        "cyc-0983"
+      ]
+    },
+    "cyc-1235": {
+      "split": "train",
+      "ids": [
+        "cyc-1235"
+      ]
+    },
+    "ayi-022": {
+      "split": "train",
+      "ids": [
+        "ayi-022"
+      ]
+    },
+    "cyc-0719": {
+      "split": "train",
+      "ids": [
+        "cyc-0719"
+      ]
+    },
+    "cyc-1399": {
+      "split": "train",
+      "ids": [
+        "cyc-1399"
+      ]
+    },
+    "cyc-0790": {
+      "split": "train",
+      "ids": [
+        "cyc-0790"
+      ]
+    },
+    "cyc-0325": {
+      "split": "train",
+      "ids": [
+        "cyc-0325"
+      ]
+    },
+    "cyc-0696": {
+      "split": "train",
+      "ids": [
+        "cyc-0696"
+      ]
+    },
+    "cyc-1026": {
+      "split": "train",
+      "ids": [
+        "cyc-1026"
+      ]
+    },
+    "cyc-0132": {
+      "split": "train",
+      "ids": [
+        "cyc-0132"
+      ]
+    },
+    "cyc-0146": {
+      "split": "train",
+      "ids": [
+        "cyc-0146"
+      ]
+    },
+    "cyc-1530": {
+      "split": "train",
+      "ids": [
+        "cyc-1530"
+      ]
+    },
+    "cyc-0574": {
+      "split": "train",
+      "ids": [
+        "cyc-0574"
+      ]
+    },
+    "cyc-2245": {
+      "split": "train",
+      "ids": [
+        "cyc-2245"
+      ]
+    },
+    "cyc-0981": {
+      "split": "train",
+      "ids": [
+        "cyc-0981"
+      ]
+    },
+    "cyc-1278": {
+      "split": "train",
+      "ids": [
+        "cyc-1278"
+      ]
+    },
+    "cyc-0623": {
+      "split": "train",
+      "ids": [
+        "cyc-0623"
+      ]
+    },
+    "cyc-0230": {
+      "split": "train",
+      "ids": [
+        "cyc-0230"
+      ]
+    },
+    "cyc-0521": {
+      "split": "train",
+      "ids": [
+        "cyc-0521"
+      ]
+    },
+    "cyc-1441": {
+      "split": "train",
+      "ids": [
+        "cyc-1441"
+      ]
+    },
+    "cyc-0901": {
+      "split": "train",
+      "ids": [
+        "cyc-0901"
+      ]
+    },
+    "cyc-1803": {
+      "split": "train",
+      "ids": [
+        "cyc-1803"
+      ]
+    },
+    "cyc-0861": {
+      "split": "train",
+      "ids": [
+        "cyc-0861"
+      ]
+    },
+    "cyc-2262": {
+      "split": "train",
+      "ids": [
+        "cyc-2262"
+      ]
+    },
+    "cyc-0407": {
+      "split": "train",
+      "ids": [
+        "cyc-0407"
+      ]
+    },
+    "cyc-0500": {
+      "split": "train",
+      "ids": [
+        "cyc-0500"
+      ]
+    },
+    "cyc-1954": {
+      "split": "train",
+      "ids": [
+        "cyc-1954"
+      ]
+    },
+    "cyc-1848": {
+      "split": "train",
+      "ids": [
+        "cyc-1848"
+      ]
+    },
+    "cyc-1662": {
+      "split": "train",
+      "ids": [
+        "cyc-1662"
+      ]
+    },
+    "cyc-1349": {
+      "split": "train",
+      "ids": [
+        "cyc-1349"
+      ]
+    },
+    "cyc-1274": {
+      "split": "train",
+      "ids": [
+        "cyc-1274"
+      ]
+    },
+    "cyc-0124": {
+      "split": "train",
+      "ids": [
+        "cyc-0124"
+      ]
+    },
+    "cyc-1620": {
+      "split": "train",
+      "ids": [
+        "cyc-1620"
+      ]
+    },
+    "cyc-2031": {
+      "split": "train",
+      "ids": [
+        "cyc-2031"
+      ]
+    },
+    "cyc-0369": {
+      "split": "train",
+      "ids": [
+        "cyc-0369"
+      ]
+    },
+    "cyc-2010": {
+      "split": "train",
+      "ids": [
+        "cyc-2010"
+      ]
+    },
+    "gdpr-140": {
+      "split": "train",
+      "ids": [
+        "gdpr-140"
+      ]
+    },
+    "cyc-2091": {
+      "split": "train",
+      "ids": [
+        "cyc-2091"
+      ]
+    },
+    "cyc-1153": {
+      "split": "train",
+      "ids": [
+        "cyc-1153"
+      ]
+    },
+    "gdpr-075": {
+      "split": "train",
+      "ids": [
+        "gdpr-075"
+      ]
+    },
+    "cyc-1757": {
+      "split": "train",
+      "ids": [
+        "cyc-1757"
+      ]
+    },
+    "cyc-0949": {
+      "split": "train",
+      "ids": [
+        "cyc-0949"
+      ]
+    },
+    "cyc-0077": {
+      "split": "train",
+      "ids": [
+        "cyc-0077"
+      ]
+    },
+    "cyc-0103": {
+      "split": "train",
+      "ids": [
+        "cyc-0103"
+      ]
+    },
+    "cyc-2236": {
+      "split": "train",
+      "ids": [
+        "cyc-2236"
+      ]
+    },
+    "cyc-0111": {
+      "split": "train",
+      "ids": [
+        "cyc-0111"
+      ]
+    },
+    "cyc-1036": {
+      "split": "train",
+      "ids": [
+        "cyc-1036"
+      ]
+    },
+    "cyc-0255": {
+      "split": "train",
+      "ids": [
+        "cyc-0255"
+      ]
+    },
+    "cyc-0492": {
+      "split": "train",
+      "ids": [
+        "cyc-0492"
+      ]
+    },
+    "cyc-2020": {
+      "split": "train",
+      "ids": [
+        "cyc-2020"
+      ]
+    },
+    "ayi-004": {
+      "split": "train",
+      "ids": [
+        "ayi-004"
+      ]
+    },
+    "cyc-0042": {
+      "split": "train",
+      "ids": [
+        "cyc-0042"
+      ]
+    },
+    "cyc-1315": {
+      "split": "train",
+      "ids": [
+        "cyc-1315"
+      ]
+    },
+    "cyc-1796": {
+      "split": "train",
+      "ids": [
+        "cyc-1796"
+      ]
+    },
+    "cyc-0089": {
+      "split": "train",
+      "ids": [
+        "cyc-0089"
+      ]
+    },
+    "cyc-1188": {
+      "split": "train",
+      "ids": [
+        "cyc-1188"
+      ]
+    },
+    "cyc-0990": {
+      "split": "train",
+      "ids": [
+        "cyc-0990"
+      ]
+    },
+    "cyc-1998": {
+      "split": "train",
+      "ids": [
+        "cyc-1998"
+      ]
+    },
+    "cyc-0240": {
+      "split": "train",
+      "ids": [
+        "cyc-0240"
+      ]
+    },
+    "cyc-0770": {
+      "split": "train",
+      "ids": [
+        "cyc-0770"
+      ]
+    },
+    "cyc-2005": {
+      "split": "train",
+      "ids": [
+        "cyc-2005"
+      ]
+    },
+    "cyc-0737": {
+      "split": "train",
+      "ids": [
+        "cyc-0737"
+      ]
+    },
+    "cyc-0922": {
+      "split": "train",
+      "ids": [
+        "cyc-0922"
+      ]
+    },
+    "cyc-1826": {
+      "split": "train",
+      "ids": [
+        "cyc-1826"
+      ]
+    },
+    "cyc-0211": {
+      "split": "train",
+      "ids": [
+        "cyc-0211"
+      ]
+    },
+    "cyc-0750": {
+      "split": "train",
+      "ids": [
+        "cyc-0750"
+      ]
+    },
+    "cyc-0362": {
+      "split": "train",
+      "ids": [
+        "cyc-0362"
+      ]
+    },
+    "cyc-1133": {
+      "split": "train",
+      "ids": [
+        "cyc-1133"
+      ]
+    },
+    "cyc-0586": {
+      "split": "train",
+      "ids": [
+        "cyc-0586"
+      ]
+    },
+    "cyc-0660": {
+      "split": "train",
+      "ids": [
+        "cyc-0660"
+      ]
+    },
+    "cyc-2225": {
+      "split": "train",
+      "ids": [
+        "cyc-2225"
+      ]
+    },
+    "cyc-1269": {
+      "split": "train",
+      "ids": [
+        "cyc-1269"
+      ]
+    },
+    "cyc-1726": {
+      "split": "train",
+      "ids": [
+        "cyc-1726"
+      ]
+    },
+    "cyc-0946": {
+      "split": "train",
+      "ids": [
+        "cyc-0946"
+      ]
+    },
+    "cyc-1409": {
+      "split": "train",
+      "ids": [
+        "cyc-1409"
+      ]
+    },
+    "cyc-0201": {
+      "split": "train",
+      "ids": [
+        "cyc-0201"
+      ]
+    },
+    "cyc-0359": {
+      "split": "train",
+      "ids": [
+        "cyc-0359"
+      ]
+    },
+    "cyc-1925": {
+      "split": "train",
+      "ids": [
+        "cyc-1925"
+      ]
+    },
+    "cyc-1205": {
+      "split": "train",
+      "ids": [
+        "cyc-1205"
+      ]
+    },
+    "cyc-1270": {
+      "split": "train",
+      "ids": [
+        "cyc-1270"
+      ]
+    },
+    "cyc-1104": {
+      "split": "train",
+      "ids": [
+        "cyc-1104"
+      ]
+    },
+    "ayi-024": {
+      "split": "train",
+      "ids": [
+        "ayi-024"
+      ]
+    },
+    "cyc-0773": {
+      "split": "train",
+      "ids": [
+        "cyc-0773"
+      ]
+    },
+    "cyc-1549": {
+      "split": "train",
+      "ids": [
+        "cyc-1549"
+      ]
+    },
+    "cyc-0798": {
+      "split": "train",
+      "ids": [
+        "cyc-0798"
+      ]
+    },
+    "cyc-0862": {
+      "split": "train",
+      "ids": [
+        "cyc-0862"
+      ]
+    },
+    "cyc-1211": {
+      "split": "train",
+      "ids": [
+        "cyc-1211"
+      ]
+    },
+    "cyc-0934": {
+      "split": "train",
+      "ids": [
+        "cyc-0934"
+      ]
+    },
+    "cyc-1339": {
+      "split": "train",
+      "ids": [
+        "cyc-1339"
+      ]
+    },
+    "cyc-0544": {
+      "split": "train",
+      "ids": [
+        "cyc-0544"
+      ]
+    },
+    "cyc-0502": {
+      "split": "train",
+      "ids": [
+        "cyc-0502"
+      ]
+    },
+    "cyc-1634": {
+      "split": "train",
+      "ids": [
+        "cyc-1634"
+      ]
+    },
+    "cyc-0771": {
+      "split": "train",
+      "ids": [
+        "cyc-0771"
+      ]
+    },
+    "cyc-1081": {
+      "split": "train",
+      "ids": [
+        "cyc-1081"
+      ]
+    },
+    "cyc-0140": {
+      "split": "train",
+      "ids": [
+        "cyc-0140"
+      ]
+    },
+    "cyc-0066": {
+      "split": "train",
+      "ids": [
+        "cyc-0066"
+      ]
+    },
+    "cyc-0600": {
+      "split": "train",
+      "ids": [
+        "cyc-0600"
+      ]
+    },
+    "cyc-0322": {
+      "split": "train",
+      "ids": [
+        "cyc-0322"
+      ]
+    },
+    "cyc-0794": {
+      "split": "train",
+      "ids": [
+        "cyc-0794"
+      ]
+    },
+    "cyc-0483": {
+      "split": "train",
+      "ids": [
+        "cyc-0483"
+      ]
+    },
+    "cyc-0649": {
+      "split": "train",
+      "ids": [
+        "cyc-0649"
+      ]
+    },
+    "cyc-2202": {
+      "split": "train",
+      "ids": [
+        "cyc-2202"
+      ]
+    },
+    "cyc-0228": {
+      "split": "train",
+      "ids": [
+        "cyc-0228"
+      ]
+    },
+    "cyc-0266": {
+      "split": "train",
+      "ids": [
+        "cyc-0266"
+      ]
+    },
+    "cyc-1328": {
+      "split": "train",
+      "ids": [
+        "cyc-1328"
+      ]
+    },
+    "cyc-1663": {
+      "split": "train",
+      "ids": [
+        "cyc-1663"
+      ]
+    },
+    "cyc-1050": {
+      "split": "train",
+      "ids": [
+        "cyc-1050"
+      ]
+    },
+    "cyc-0877": {
+      "split": "train",
+      "ids": [
+        "cyc-0877"
+      ]
+    },
+    "cyc-0148": {
+      "split": "train",
+      "ids": [
+        "cyc-0148"
+      ]
+    },
+    "cyc-1082": {
+      "split": "train",
+      "ids": [
+        "cyc-1082"
       ]
     },
     "gdpr-054": {
@@ -382,16 +2698,454 @@
         "gdpr-054"
       ]
     },
-    "gdpr-057": {
-      "split": "val",
+    "cyc-1862": {
+      "split": "train",
       "ids": [
-        "gdpr-057"
+        "cyc-1862"
       ]
     },
-    "gdpr-063": {
-      "split": "test",
+    "cyc-1396": {
+      "split": "train",
       "ids": [
-        "gdpr-063"
+        "cyc-1396"
+      ]
+    },
+    "cyc-0993": {
+      "split": "train",
+      "ids": [
+        "cyc-0993"
+      ]
+    },
+    "cyc-0479": {
+      "split": "train",
+      "ids": [
+        "cyc-0479"
+      ]
+    },
+    "cyc-0697": {
+      "split": "train",
+      "ids": [
+        "cyc-0697"
+      ]
+    },
+    "cyc-0836": {
+      "split": "train",
+      "ids": [
+        "cyc-0836"
+      ]
+    },
+    "cyc-0876": {
+      "split": "train",
+      "ids": [
+        "cyc-0876"
+      ]
+    },
+    "cyc-1815": {
+      "split": "train",
+      "ids": [
+        "cyc-1815"
+      ]
+    },
+    "cyc-2050": {
+      "split": "train",
+      "ids": [
+        "cyc-2050"
+      ]
+    },
+    "cyc-0069": {
+      "split": "train",
+      "ids": [
+        "cyc-0069"
+      ]
+    },
+    "cyc-0720": {
+      "split": "train",
+      "ids": [
+        "cyc-0720"
+      ]
+    },
+    "cyc-1192": {
+      "split": "train",
+      "ids": [
+        "cyc-1192"
+      ]
+    },
+    "cyc-1621": {
+      "split": "train",
+      "ids": [
+        "cyc-1621"
+      ]
+    },
+    "cyc-0106": {
+      "split": "train",
+      "ids": [
+        "cyc-0106"
+      ]
+    },
+    "cyc-0269": {
+      "split": "train",
+      "ids": [
+        "cyc-0269"
+      ]
+    },
+    "cyc-1506": {
+      "split": "train",
+      "ids": [
+        "cyc-1506"
+      ]
+    },
+    "cyc-1170": {
+      "split": "train",
+      "ids": [
+        "cyc-1170"
+      ]
+    },
+    "cyc-0100": {
+      "split": "train",
+      "ids": [
+        "cyc-0100"
+      ]
+    },
+    "cyc-1229": {
+      "split": "train",
+      "ids": [
+        "cyc-1229"
+      ]
+    },
+    "cyc-1623": {
+      "split": "train",
+      "ids": [
+        "cyc-1623"
+      ]
+    },
+    "cyc-0317": {
+      "split": "train",
+      "ids": [
+        "cyc-0317"
+      ]
+    },
+    "cyc-0777": {
+      "split": "train",
+      "ids": [
+        "cyc-0777"
+      ]
+    },
+    "cyc-2003": {
+      "split": "train",
+      "ids": [
+        "cyc-2003"
+      ]
+    },
+    "cyc-0160": {
+      "split": "train",
+      "ids": [
+        "cyc-0160"
+      ]
+    },
+    "cyc-0918": {
+      "split": "train",
+      "ids": [
+        "cyc-0918"
+      ]
+    },
+    "cyc-0813": {
+      "split": "train",
+      "ids": [
+        "cyc-0813"
+      ]
+    },
+    "cyc-0744": {
+      "split": "train",
+      "ids": [
+        "cyc-0744"
+      ]
+    },
+    "cyc-0366": {
+      "split": "train",
+      "ids": [
+        "cyc-0366"
+      ]
+    },
+    "cyc-0869": {
+      "split": "train",
+      "ids": [
+        "cyc-0869"
+      ]
+    },
+    "cyc-1603": {
+      "split": "train",
+      "ids": [
+        "cyc-1603"
+      ]
+    },
+    "cyc-0814": {
+      "split": "train",
+      "ids": [
+        "cyc-0814"
+      ]
+    },
+    "cyc-0053": {
+      "split": "train",
+      "ids": [
+        "cyc-0053"
+      ]
+    },
+    "gdpr-049": {
+      "split": "train",
+      "ids": [
+        "gdpr-049"
+      ]
+    },
+    "cyc-0368": {
+      "split": "train",
+      "ids": [
+        "cyc-0368"
+      ]
+    },
+    "cyc-0051": {
+      "split": "train",
+      "ids": [
+        "cyc-0051"
+      ]
+    },
+    "cyc-1212": {
+      "split": "train",
+      "ids": [
+        "cyc-1212"
+      ]
+    },
+    "cyc-0112": {
+      "split": "train",
+      "ids": [
+        "cyc-0112"
+      ]
+    },
+    "cyc-0665": {
+      "split": "train",
+      "ids": [
+        "cyc-0665"
+      ]
+    },
+    "cyc-0364": {
+      "split": "train",
+      "ids": [
+        "cyc-0364"
+      ]
+    },
+    "cyc-1571": {
+      "split": "train",
+      "ids": [
+        "cyc-1571"
+      ]
+    },
+    "cyc-0271": {
+      "split": "train",
+      "ids": [
+        "cyc-0271"
+      ]
+    },
+    "ayi-013": {
+      "split": "train",
+      "ids": [
+        "ayi-013"
+      ]
+    },
+    "cyc-1118": {
+      "split": "train",
+      "ids": [
+        "cyc-1118"
+      ]
+    },
+    "cyc-2064": {
+      "split": "train",
+      "ids": [
+        "cyc-2064"
+      ]
+    },
+    "cyc-0756": {
+      "split": "train",
+      "ids": [
+        "cyc-0756"
+      ]
+    },
+    "cyc-0283": {
+      "split": "train",
+      "ids": [
+        "cyc-0283"
+      ]
+    },
+    "gdpr-070": {
+      "split": "train",
+      "ids": [
+        "gdpr-070"
+      ]
+    },
+    "cyc-0885": {
+      "split": "train",
+      "ids": [
+        "cyc-0885"
+      ]
+    },
+    "cyc-0292": {
+      "split": "train",
+      "ids": [
+        "cyc-0292"
+      ]
+    },
+    "cyc-0214": {
+      "split": "train",
+      "ids": [
+        "cyc-0214"
+      ]
+    },
+    "cyc-2037": {
+      "split": "train",
+      "ids": [
+        "cyc-2037"
+      ]
+    },
+    "cyc-1524": {
+      "split": "train",
+      "ids": [
+        "cyc-1524"
+      ]
+    },
+    "cyc-2119": {
+      "split": "train",
+      "ids": [
+        "cyc-2119"
+      ]
+    },
+    "cyc-1167": {
+      "split": "train",
+      "ids": [
+        "cyc-1167"
+      ]
+    },
+    "cyc-1686": {
+      "split": "train",
+      "ids": [
+        "cyc-1686"
+      ]
+    },
+    "cyc-0603": {
+      "split": "train",
+      "ids": [
+        "cyc-0603"
+      ]
+    },
+    "cyc-1150": {
+      "split": "train",
+      "ids": [
+        "cyc-1150"
+      ]
+    },
+    "cyc-0939": {
+      "split": "train",
+      "ids": [
+        "cyc-0939"
+      ]
+    },
+    "gdpr-066": {
+      "split": "train",
+      "ids": [
+        "gdpr-066"
+      ]
+    },
+    "cyc-0550": {
+      "split": "train",
+      "ids": [
+        "cyc-0550"
+      ]
+    },
+    "cyc-0019": {
+      "split": "train",
+      "ids": [
+        "cyc-0019"
+      ]
+    },
+    "cyc-0768": {
+      "split": "train",
+      "ids": [
+        "cyc-0768"
+      ]
+    },
+    "cyc-1887": {
+      "split": "train",
+      "ids": [
+        "cyc-1887"
+      ]
+    },
+    "cyc-1119": {
+      "split": "train",
+      "ids": [
+        "cyc-1119"
+      ]
+    },
+    "cyc-0572": {
+      "split": "train",
+      "ids": [
+        "cyc-0572"
+      ]
+    },
+    "cyc-1935": {
+      "split": "train",
+      "ids": [
+        "cyc-1935"
+      ]
+    },
+    "cyc-0782": {
+      "split": "train",
+      "ids": [
+        "cyc-0782"
+      ]
+    },
+    "cyc-0555": {
+      "split": "train",
+      "ids": [
+        "cyc-0555"
+      ]
+    },
+    "cyc-0391": {
+      "split": "train",
+      "ids": [
+        "cyc-0391"
+      ]
+    },
+    "cyc-1972": {
+      "split": "train",
+      "ids": [
+        "cyc-1972"
+      ]
+    },
+    "cyc-1723": {
+      "split": "train",
+      "ids": [
+        "cyc-1723"
+      ]
+    },
+    "cyc-0693": {
+      "split": "train",
+      "ids": [
+        "cyc-0693"
+      ]
+    },
+    "ayi-027": {
+      "split": "train",
+      "ids": [
+        "ayi-027"
+      ]
+    },
+    "cyc-1733": {
+      "split": "train",
+      "ids": [
+        "cyc-1733"
+      ]
+    },
+    "cyc-1312": {
+      "split": "train",
+      "ids": [
+        "cyc-1312"
       ]
     },
     "gdpr-007": {
@@ -399,9 +3153,2235 @@
       "ids": [
         "gdpr-007"
       ]
+    },
+    "gdpr-074": {
+      "split": "train",
+      "ids": [
+        "gdpr-074"
+      ]
+    },
+    "cyc-1769": {
+      "split": "train",
+      "ids": [
+        "cyc-1769"
+      ]
+    },
+    "cyc-0929": {
+      "split": "train",
+      "ids": [
+        "cyc-0929"
+      ]
+    },
+    "cyc-1552": {
+      "split": "train",
+      "ids": [
+        "cyc-1552"
+      ]
+    },
+    "cyc-1768": {
+      "split": "train",
+      "ids": [
+        "cyc-1768"
+      ]
+    },
+    "ayi-008": {
+      "split": "train",
+      "ids": [
+        "ayi-008"
+      ]
+    },
+    "cyc-2167": {
+      "split": "train",
+      "ids": [
+        "cyc-2167"
+      ]
+    },
+    "cyc-1701": {
+      "split": "train",
+      "ids": [
+        "cyc-1701"
+      ]
+    },
+    "cyc-1930": {
+      "split": "train",
+      "ids": [
+        "cyc-1930"
+      ]
+    },
+    "cyc-0469": {
+      "split": "train",
+      "ids": [
+        "cyc-0469"
+      ]
+    },
+    "cyc-0963": {
+      "split": "train",
+      "ids": [
+        "cyc-0963"
+      ]
+    },
+    "cyc-0686": {
+      "split": "train",
+      "ids": [
+        "cyc-0686"
+      ]
+    },
+    "cyc-0760": {
+      "split": "train",
+      "ids": [
+        "cyc-0760"
+      ]
+    },
+    "cyc-2109": {
+      "split": "train",
+      "ids": [
+        "cyc-2109"
+      ]
+    },
+    "cyc-1936": {
+      "split": "train",
+      "ids": [
+        "cyc-1936"
+      ]
+    },
+    "cyc-2100": {
+      "split": "train",
+      "ids": [
+        "cyc-2100"
+      ]
+    },
+    "cyc-0085": {
+      "split": "train",
+      "ids": [
+        "cyc-0085"
+      ]
+    },
+    "cyc-0639": {
+      "split": "train",
+      "ids": [
+        "cyc-0639"
+      ]
+    },
+    "cyc-0185": {
+      "split": "train",
+      "ids": [
+        "cyc-0185"
+      ]
+    },
+    "cyc-0172": {
+      "split": "train",
+      "ids": [
+        "cyc-0172"
+      ]
+    },
+    "cyc-0027": {
+      "split": "train",
+      "ids": [
+        "cyc-0027"
+      ]
+    },
+    "cyc-0827": {
+      "split": "train",
+      "ids": [
+        "cyc-0827"
+      ]
+    },
+    "ayi-015": {
+      "split": "train",
+      "ids": [
+        "ayi-015"
+      ]
+    },
+    "cyc-1025": {
+      "split": "train",
+      "ids": [
+        "cyc-1025"
+      ]
+    },
+    "cyc-1457": {
+      "split": "train",
+      "ids": [
+        "cyc-1457"
+      ]
+    },
+    "cyc-1674": {
+      "split": "train",
+      "ids": [
+        "cyc-1674"
+      ]
+    },
+    "ayi-029": {
+      "split": "train",
+      "ids": [
+        "ayi-029"
+      ]
+    },
+    "cyc-1006": {
+      "split": "train",
+      "ids": [
+        "cyc-1006"
+      ]
+    },
+    "cyc-1080": {
+      "split": "train",
+      "ids": [
+        "cyc-1080"
+      ]
+    },
+    "ayi-014": {
+      "split": "train",
+      "ids": [
+        "ayi-014"
+      ]
+    },
+    "cyc-1077": {
+      "split": "train",
+      "ids": [
+        "cyc-1077"
+      ]
+    },
+    "cyc-0209": {
+      "split": "train",
+      "ids": [
+        "cyc-0209"
+      ]
+    },
+    "cyc-0560": {
+      "split": "train",
+      "ids": [
+        "cyc-0560"
+      ]
+    },
+    "cyc-0910": {
+      "split": "train",
+      "ids": [
+        "cyc-0910"
+      ]
+    },
+    "cyc-0738": {
+      "split": "train",
+      "ids": [
+        "cyc-0738"
+      ]
+    },
+    "gdpr-021": {
+      "split": "train",
+      "ids": [
+        "gdpr-021"
+      ]
+    },
+    "cyc-2084": {
+      "split": "train",
+      "ids": [
+        "cyc-2084"
+      ]
+    },
+    "cyc-0716": {
+      "split": "train",
+      "ids": [
+        "cyc-0716"
+      ]
+    },
+    "cyc-1228": {
+      "split": "train",
+      "ids": [
+        "cyc-1228"
+      ]
+    },
+    "cyc-0654": {
+      "split": "train",
+      "ids": [
+        "cyc-0654"
+      ]
+    },
+    "cyc-0210": {
+      "split": "train",
+      "ids": [
+        "cyc-0210"
+      ]
+    },
+    "cyc-0778": {
+      "split": "train",
+      "ids": [
+        "cyc-0778"
+      ]
+    },
+    "cyc-0549": {
+      "split": "train",
+      "ids": [
+        "cyc-0549"
+      ]
+    },
+    "cyc-1772": {
+      "split": "train",
+      "ids": [
+        "cyc-1772"
+      ]
+    },
+    "cyc-1595": {
+      "split": "train",
+      "ids": [
+        "cyc-1595"
+      ]
+    },
+    "cyc-0189": {
+      "split": "train",
+      "ids": [
+        "cyc-0189"
+      ]
+    },
+    "cyc-0126": {
+      "split": "train",
+      "ids": [
+        "cyc-0126"
+      ]
+    },
+    "cyc-1008": {
+      "split": "train",
+      "ids": [
+        "cyc-1008"
+      ]
+    },
+    "cyc-1011": {
+      "split": "train",
+      "ids": [
+        "cyc-1011"
+      ]
+    },
+    "cyc-0774": {
+      "split": "train",
+      "ids": [
+        "cyc-0774"
+      ]
+    },
+    "cyc-1631": {
+      "split": "train",
+      "ids": [
+        "cyc-1631"
+      ]
+    },
+    "cyc-1198": {
+      "split": "train",
+      "ids": [
+        "cyc-1198"
+      ]
+    },
+    "cyc-1302": {
+      "split": "train",
+      "ids": [
+        "cyc-1302"
+      ]
+    },
+    "cyc-0018": {
+      "split": "train",
+      "ids": [
+        "cyc-0018"
+      ]
+    },
+    "cyc-0078": {
+      "split": "train",
+      "ids": [
+        "cyc-0078"
+      ]
+    },
+    "cyc-1832": {
+      "split": "train",
+      "ids": [
+        "cyc-1832"
+      ]
+    },
+    "gdpr-031": {
+      "split": "train",
+      "ids": [
+        "gdpr-031"
+      ]
+    },
+    "cyc-0017": {
+      "split": "train",
+      "ids": [
+        "cyc-0017"
+      ]
+    },
+    "cyc-1207": {
+      "split": "train",
+      "ids": [
+        "cyc-1207"
+      ]
+    },
+    "cyc-1058": {
+      "split": "train",
+      "ids": [
+        "cyc-1058"
+      ]
+    },
+    "cyc-0625": {
+      "split": "train",
+      "ids": [
+        "cyc-0625"
+      ]
+    },
+    "cyc-0149": {
+      "split": "train",
+      "ids": [
+        "cyc-0149"
+      ]
+    },
+    "cyc-1840": {
+      "split": "train",
+      "ids": [
+        "cyc-1840"
+      ]
+    },
+    "cyc-1280": {
+      "split": "train",
+      "ids": [
+        "cyc-1280"
+      ]
+    },
+    "cyc-1260": {
+      "split": "train",
+      "ids": [
+        "cyc-1260"
+      ]
+    },
+    "cyc-0365": {
+      "split": "train",
+      "ids": [
+        "cyc-0365"
+      ]
+    },
+    "cyc-1870": {
+      "split": "train",
+      "ids": [
+        "cyc-1870"
+      ]
+    },
+    "cyc-2166": {
+      "split": "train",
+      "ids": [
+        "cyc-2166"
+      ]
+    },
+    "cyc-0038": {
+      "split": "train",
+      "ids": [
+        "cyc-0038"
+      ]
+    },
+    "ayi-001": {
+      "split": "train",
+      "ids": [
+        "ayi-001"
+      ]
+    },
+    "cyc-2172": {
+      "split": "train",
+      "ids": [
+        "cyc-2172"
+      ]
+    },
+    "cyc-0119": {
+      "split": "train",
+      "ids": [
+        "cyc-0119"
+      ]
+    },
+    "cyc-0898": {
+      "split": "val",
+      "ids": [
+        "cyc-0898"
+      ]
+    },
+    "cyc-0420": {
+      "split": "test",
+      "ids": [
+        "cyc-0420"
+      ]
+    },
+    "cyc-1656": {
+      "split": "train",
+      "ids": [
+        "cyc-1656"
+      ]
+    },
+    "cyc-0309": {
+      "split": "val",
+      "ids": [
+        "cyc-0309"
+      ]
+    },
+    "cyc-0036": {
+      "split": "test",
+      "ids": [
+        "cyc-0036"
+      ]
+    },
+    "cyc-1178": {
+      "split": "train",
+      "ids": [
+        "cyc-1178"
+      ]
+    },
+    "cyc-1380": {
+      "split": "val",
+      "ids": [
+        "cyc-1380"
+      ]
+    },
+    "cyc-2233": {
+      "split": "test",
+      "ids": [
+        "cyc-2233"
+      ]
+    },
+    "cyc-1635": {
+      "split": "train",
+      "ids": [
+        "cyc-1635"
+      ]
+    },
+    "cyc-1166": {
+      "split": "val",
+      "ids": [
+        "cyc-1166"
+      ]
+    },
+    "cyc-1094": {
+      "split": "test",
+      "ids": [
+        "cyc-1094"
+      ]
+    },
+    "cyc-1330": {
+      "split": "train",
+      "ids": [
+        "cyc-1330"
+      ]
+    },
+    "ayi-019": {
+      "split": "val",
+      "ids": [
+        "ayi-019"
+      ]
+    },
+    "cyc-0677": {
+      "split": "test",
+      "ids": [
+        "cyc-0677"
+      ]
+    },
+    "cyc-1401": {
+      "split": "train",
+      "ids": [
+        "cyc-1401"
+      ]
+    },
+    "cyc-1608": {
+      "split": "val",
+      "ids": [
+        "cyc-1608"
+      ]
+    },
+    "cyc-0384": {
+      "split": "test",
+      "ids": [
+        "cyc-0384"
+      ]
+    },
+    "cyc-0619": {
+      "split": "train",
+      "ids": [
+        "cyc-0619"
+      ]
+    },
+    "cyc-1449": {
+      "split": "val",
+      "ids": [
+        "cyc-1449"
+      ]
+    },
+    "cyc-0222": {
+      "split": "test",
+      "ids": [
+        "cyc-0222"
+      ]
+    },
+    "cyc-1127": {
+      "split": "train",
+      "ids": [
+        "cyc-1127"
+      ]
+    },
+    "cyc-1416": {
+      "split": "val",
+      "ids": [
+        "cyc-1416"
+      ]
+    },
+    "cyc-0587": {
+      "split": "test",
+      "ids": [
+        "cyc-0587"
+      ]
+    },
+    "cyc-1049": {
+      "split": "train",
+      "ids": [
+        "cyc-1049"
+      ]
+    },
+    "cyc-1563": {
+      "split": "val",
+      "ids": [
+        "cyc-1563"
+      ]
+    },
+    "cyc-0866": {
+      "split": "test",
+      "ids": [
+        "cyc-0866"
+      ]
+    },
+    "cyc-1919": {
+      "split": "train",
+      "ids": [
+        "cyc-1919"
+      ]
+    },
+    "cyc-0249": {
+      "split": "val",
+      "ids": [
+        "cyc-0249"
+      ]
+    },
+    "cyc-1486": {
+      "split": "test",
+      "ids": [
+        "cyc-1486"
+      ]
+    },
+    "cyc-1863": {
+      "split": "train",
+      "ids": [
+        "cyc-1863"
+      ]
+    },
+    "cyc-0378": {
+      "split": "val",
+      "ids": [
+        "cyc-0378"
+      ]
+    },
+    "cyc-1117": {
+      "split": "test",
+      "ids": [
+        "cyc-1117"
+      ]
+    },
+    "cyc-2189": {
+      "split": "train",
+      "ids": [
+        "cyc-2189"
+      ]
+    },
+    "cyc-1432": {
+      "split": "val",
+      "ids": [
+        "cyc-1432"
+      ]
+    },
+    "cyc-0254": {
+      "split": "test",
+      "ids": [
+        "cyc-0254"
+      ]
+    },
+    "cyc-0423": {
+      "split": "train",
+      "ids": [
+        "cyc-0423"
+      ]
+    },
+    "cyc-2212": {
+      "split": "val",
+      "ids": [
+        "cyc-2212"
+      ]
+    },
+    "gdpr-057": {
+      "split": "test",
+      "ids": [
+        "gdpr-057"
+      ]
+    },
+    "cyc-1267": {
+      "split": "train",
+      "ids": [
+        "cyc-1267"
+      ]
+    },
+    "ayi-012": {
+      "split": "val",
+      "ids": [
+        "ayi-012"
+      ]
+    },
+    "cyc-1795": {
+      "split": "test",
+      "ids": [
+        "cyc-1795"
+      ]
+    },
+    "cyc-1288": {
+      "split": "train",
+      "ids": [
+        "cyc-1288"
+      ]
+    },
+    "cyc-1018": {
+      "split": "val",
+      "ids": [
+        "cyc-1018"
+      ]
+    },
+    "cyc-0024": {
+      "split": "test",
+      "ids": [
+        "cyc-0024"
+      ]
+    },
+    "cyc-1922": {
+      "split": "train",
+      "ids": [
+        "cyc-1922"
+      ]
+    },
+    "cyc-1465": {
+      "split": "val",
+      "ids": [
+        "cyc-1465"
+      ]
+    },
+    "cyc-0294": {
+      "split": "test",
+      "ids": [
+        "cyc-0294"
+      ]
+    },
+    "cyc-1745": {
+      "split": "train",
+      "ids": [
+        "cyc-1745"
+      ]
+    },
+    "cyc-0183": {
+      "split": "val",
+      "ids": [
+        "cyc-0183"
+      ]
+    },
+    "cyc-2158": {
+      "split": "test",
+      "ids": [
+        "cyc-2158"
+      ]
+    },
+    "cyc-1428": {
+      "split": "train",
+      "ids": [
+        "cyc-1428"
+      ]
+    },
+    "cyc-2023": {
+      "split": "val",
+      "ids": [
+        "cyc-2023"
+      ]
+    },
+    "cyc-0450": {
+      "split": "test",
+      "ids": [
+        "cyc-0450"
+      ]
+    },
+    "cyc-0095": {
+      "split": "train",
+      "ids": [
+        "cyc-0095"
+      ]
+    },
+    "cyc-0753": {
+      "split": "val",
+      "ids": [
+        "cyc-0753"
+      ]
+    },
+    "cyc-0894": {
+      "split": "test",
+      "ids": [
+        "cyc-0894"
+      ]
+    },
+    "ayi-023": {
+      "split": "train",
+      "ids": [
+        "ayi-023"
+      ]
+    },
+    "cyc-0076": {
+      "split": "val",
+      "ids": [
+        "cyc-0076"
+      ]
+    },
+    "ayi-016": {
+      "split": "test",
+      "ids": [
+        "ayi-016"
+      ]
+    },
+    "cyc-1078": {
+      "split": "train",
+      "ids": [
+        "cyc-1078"
+      ]
+    },
+    "cyc-1553": {
+      "split": "val",
+      "ids": [
+        "cyc-1553"
+      ]
+    },
+    "cyc-0970": {
+      "split": "test",
+      "ids": [
+        "cyc-0970"
+      ]
+    },
+    "cyc-2102": {
+      "split": "train",
+      "ids": [
+        "cyc-2102"
+      ]
+    },
+    "cyc-0062": {
+      "split": "val",
+      "ids": [
+        "cyc-0062"
+      ]
+    },
+    "cyc-0316": {
+      "split": "test",
+      "ids": [
+        "cyc-0316"
+      ]
+    },
+    "cyc-0903": {
+      "split": "train",
+      "ids": [
+        "cyc-0903"
+      ]
+    },
+    "cyc-1728": {
+      "split": "val",
+      "ids": [
+        "cyc-1728"
+      ]
+    },
+    "cyc-0440": {
+      "split": "test",
+      "ids": [
+        "cyc-0440"
+      ]
+    },
+    "cyc-1089": {
+      "split": "train",
+      "ids": [
+        "cyc-1089"
+      ]
+    },
+    "cyc-1384": {
+      "split": "val",
+      "ids": [
+        "cyc-1384"
+      ]
+    },
+    "cyc-1362": {
+      "split": "test",
+      "ids": [
+        "cyc-1362"
+      ]
+    },
+    "cyc-0157": {
+      "split": "train",
+      "ids": [
+        "cyc-0157"
+      ]
+    },
+    "cyc-1551": {
+      "split": "val",
+      "ids": [
+        "cyc-1551"
+      ]
+    },
+    "cyc-0426": {
+      "split": "test",
+      "ids": [
+        "cyc-0426"
+      ]
+    },
+    "cyc-0731": {
+      "split": "train",
+      "ids": [
+        "cyc-0731"
+      ]
+    },
+    "cyc-1875": {
+      "split": "val",
+      "ids": [
+        "cyc-1875"
+      ]
+    },
+    "ayi-030": {
+      "split": "test",
+      "ids": [
+        "ayi-030"
+      ]
+    },
+    "cyc-1880": {
+      "split": "train",
+      "ids": [
+        "cyc-1880"
+      ]
+    },
+    "ayi-021": {
+      "split": "val",
+      "ids": [
+        "ayi-021"
+      ]
+    },
+    "ayi-033": {
+      "split": "test",
+      "ids": [
+        "ayi-033"
+      ]
+    },
+    "cyc-2162": {
+      "split": "train",
+      "ids": [
+        "cyc-2162"
+      ]
+    },
+    "cyc-1513": {
+      "split": "val",
+      "ids": [
+        "cyc-1513"
+      ]
+    },
+    "cyc-0405": {
+      "split": "test",
+      "ids": [
+        "cyc-0405"
+      ]
+    },
+    "cyc-1301": {
+      "split": "train",
+      "ids": [
+        "cyc-1301"
+      ]
+    },
+    "cyc-1419": {
+      "split": "val",
+      "ids": [
+        "cyc-1419"
+      ]
+    },
+    "gdpr-072": {
+      "split": "test",
+      "ids": [
+        "gdpr-072"
+      ]
+    },
+    "cyc-1735": {
+      "split": "train",
+      "ids": [
+        "cyc-1735"
+      ]
+    },
+    "cyc-0398": {
+      "split": "val",
+      "ids": [
+        "cyc-0398"
+      ]
+    },
+    "cyc-0449": {
+      "split": "test",
+      "ids": [
+        "cyc-0449"
+      ]
+    },
+    "cyc-0123": {
+      "split": "train",
+      "ids": [
+        "cyc-0123"
+      ]
+    },
+    "cyc-1042": {
+      "split": "val",
+      "ids": [
+        "cyc-1042"
+      ]
+    },
+    "cyc-0995": {
+      "split": "test",
+      "ids": [
+        "cyc-0995"
+      ]
+    },
+    "cyc-2011": {
+      "split": "train",
+      "ids": [
+        "cyc-2011"
+      ]
+    },
+    "cyc-1788": {
+      "split": "val",
+      "ids": [
+        "cyc-1788"
+      ]
+    },
+    "cyc-0670": {
+      "split": "test",
+      "ids": [
+        "cyc-0670"
+      ]
+    },
+    "cyc-0356": {
+      "split": "train",
+      "ids": [
+        "cyc-0356"
+      ]
+    },
+    "cyc-1636": {
+      "split": "val",
+      "ids": [
+        "cyc-1636"
+      ]
+    },
+    "cyc-1931": {
+      "split": "test",
+      "ids": [
+        "cyc-1931"
+      ]
+    },
+    "cyc-0955": {
+      "split": "train",
+      "ids": [
+        "cyc-0955"
+      ]
+    },
+    "cyc-1473": {
+      "split": "val",
+      "ids": [
+        "cyc-1473"
+      ]
+    },
+    "cyc-1237": {
+      "split": "test",
+      "ids": [
+        "cyc-1237"
+      ]
+    },
+    "cyc-1851": {
+      "split": "train",
+      "ids": [
+        "cyc-1851"
+      ]
+    },
+    "cyc-0252": {
+      "split": "val",
+      "ids": [
+        "cyc-0252"
+      ]
+    },
+    "cyc-1281": {
+      "split": "test",
+      "ids": [
+        "cyc-1281"
+      ]
+    },
+    "cyc-1091": {
+      "split": "train",
+      "ids": [
+        "cyc-1091"
+      ]
+    },
+    "cyc-0144": {
+      "split": "val",
+      "ids": [
+        "cyc-0144"
+      ]
+    },
+    "cyc-1247": {
+      "split": "test",
+      "ids": [
+        "cyc-1247"
+      ]
+    },
+    "ayi-031": {
+      "split": "train",
+      "ids": [
+        "ayi-031"
+      ]
+    },
+    "cyc-1123": {
+      "split": "val",
+      "ids": [
+        "cyc-1123"
+      ]
+    },
+    "cyc-0043": {
+      "split": "test",
+      "ids": [
+        "cyc-0043"
+      ]
+    },
+    "cyc-2055": {
+      "split": "train",
+      "ids": [
+        "cyc-2055"
+      ]
+    },
+    "cyc-1857": {
+      "split": "val",
+      "ids": [
+        "cyc-1857"
+      ]
+    },
+    "cyc-0437": {
+      "split": "test",
+      "ids": [
+        "cyc-0437"
+      ]
+    },
+    "ayi-020": {
+      "split": "train",
+      "ids": [
+        "ayi-020"
+      ]
+    },
+    "cyc-0658": {
+      "split": "val",
+      "ids": [
+        "cyc-0658"
+      ]
+    },
+    "cyc-0802": {
+      "split": "test",
+      "ids": [
+        "cyc-0802"
+      ]
+    },
+    "cyc-1692": {
+      "split": "train",
+      "ids": [
+        "cyc-1692"
+      ]
+    },
+    "gdpr-067": {
+      "split": "val",
+      "ids": [
+        "gdpr-067"
+      ]
+    },
+    "cyc-1135": {
+      "split": "test",
+      "ids": [
+        "cyc-1135"
+      ]
+    },
+    "cyc-0709": {
+      "split": "train",
+      "ids": [
+        "cyc-0709"
+      ]
+    },
+    "cyc-1454": {
+      "split": "val",
+      "ids": [
+        "cyc-1454"
+      ]
+    },
+    "cyc-1244": {
+      "split": "test",
+      "ids": [
+        "cyc-1244"
+      ]
+    },
+    "cyc-1265": {
+      "split": "train",
+      "ids": [
+        "cyc-1265"
+      ]
+    },
+    "cyc-0242": {
+      "split": "val",
+      "ids": [
+        "cyc-0242"
+      ]
+    },
+    "cyc-0831": {
+      "split": "test",
+      "ids": [
+        "cyc-0831"
+      ]
+    },
+    "cyc-1758": {
+      "split": "train",
+      "ids": [
+        "cyc-1758"
+      ]
+    },
+    "cyc-2175": {
+      "split": "val",
+      "ids": [
+        "cyc-2175"
+      ]
+    },
+    "cyc-1943": {
+      "split": "test",
+      "ids": [
+        "cyc-1943"
+      ]
+    },
+    "cyc-1961": {
+      "split": "train",
+      "ids": [
+        "cyc-1961"
+      ]
+    },
+    "cyc-2275": {
+      "split": "val",
+      "ids": [
+        "cyc-2275"
+      ]
+    },
+    "cyc-0622": {
+      "split": "test",
+      "ids": [
+        "cyc-0622"
+      ]
+    },
+    "cyc-1539": {
+      "split": "train",
+      "ids": [
+        "cyc-1539"
+      ]
+    },
+    "cyc-0086": {
+      "split": "val",
+      "ids": [
+        "cyc-0086"
+      ]
+    },
+    "cyc-1176": {
+      "split": "test",
+      "ids": [
+        "cyc-1176"
+      ]
+    },
+    "cyc-1161": {
+      "split": "train",
+      "ids": [
+        "cyc-1161"
+      ]
+    },
+    "cyc-1802": {
+      "split": "val",
+      "ids": [
+        "cyc-1802"
+      ]
+    },
+    "cyc-1981": {
+      "split": "test",
+      "ids": [
+        "cyc-1981"
+      ]
+    },
+    "cyc-0229": {
+      "split": "train",
+      "ids": [
+        "cyc-0229"
+      ]
+    },
+    "cyc-0984": {
+      "split": "val",
+      "ids": [
+        "cyc-0984"
+      ]
+    },
+    "cyc-2044": {
+      "split": "test",
+      "ids": [
+        "cyc-2044"
+      ]
+    },
+    "cyc-2264": {
+      "split": "train",
+      "ids": [
+        "cyc-2264"
+      ]
+    },
+    "cyc-2131": {
+      "split": "val",
+      "ids": [
+        "cyc-2131"
+      ]
+    },
+    "cyc-1578": {
+      "split": "test",
+      "ids": [
+        "cyc-1578"
+      ]
+    },
+    "cyc-1957": {
+      "split": "train",
+      "ids": [
+        "cyc-1957"
+      ]
+    },
+    "cyc-2067": {
+      "split": "val",
+      "ids": [
+        "cyc-2067"
+      ]
+    },
+    "cyc-1702": {
+      "split": "test",
+      "ids": [
+        "cyc-1702"
+      ]
+    },
+    "cyc-0108": {
+      "split": "train",
+      "ids": [
+        "cyc-0108"
+      ]
+    },
+    "cyc-2136": {
+      "split": "val",
+      "ids": [
+        "cyc-2136"
+      ]
+    },
+    "gdpr-046": {
+      "split": "test",
+      "ids": [
+        "gdpr-046"
+      ]
+    },
+    "cyc-1299": {
+      "split": "train",
+      "ids": [
+        "cyc-1299"
+      ]
+    },
+    "cyc-0465": {
+      "split": "val",
+      "ids": [
+        "cyc-0465"
+      ]
+    },
+    "cyc-1239": {
+      "split": "test",
+      "ids": [
+        "cyc-1239"
+      ]
+    },
+    "cyc-1079": {
+      "split": "train",
+      "ids": [
+        "cyc-1079"
+      ]
+    },
+    "cyc-1743": {
+      "split": "val",
+      "ids": [
+        "cyc-1743"
+      ]
+    },
+    "cyc-0845": {
+      "split": "test",
+      "ids": [
+        "cyc-0845"
+      ]
+    },
+    "cyc-0852": {
+      "split": "train",
+      "ids": [
+        "cyc-0852"
+      ]
+    },
+    "ayi-026": {
+      "split": "val",
+      "ids": [
+        "ayi-026"
+      ]
+    },
+    "cyc-1448": {
+      "split": "test",
+      "ids": [
+        "cyc-1448"
+      ]
+    },
+    "cyc-2133": {
+      "split": "train",
+      "ids": [
+        "cyc-2133"
+      ]
+    },
+    "cyc-1693": {
+      "split": "val",
+      "ids": [
+        "cyc-1693"
+      ]
+    },
+    "cyc-2143": {
+      "split": "test",
+      "ids": [
+        "cyc-2143"
+      ]
+    },
+    "cyc-1546": {
+      "split": "train",
+      "ids": [
+        "cyc-1546"
+      ]
+    },
+    "cyc-0212": {
+      "split": "val",
+      "ids": [
+        "cyc-0212"
+      ]
+    },
+    "cyc-0098": {
+      "split": "test",
+      "ids": [
+        "cyc-0098"
+      ]
+    },
+    "ayi-009": {
+      "split": "train",
+      "ids": [
+        "ayi-009"
+      ]
+    },
+    "cyc-0055": {
+      "split": "val",
+      "ids": [
+        "cyc-0055"
+      ]
+    },
+    "cyc-1147": {
+      "split": "test",
+      "ids": [
+        "cyc-1147"
+      ]
+    },
+    "cyc-1182": {
+      "split": "train",
+      "ids": [
+        "cyc-1182"
+      ]
+    },
+    "cyc-0175": {
+      "split": "val",
+      "ids": [
+        "cyc-0175"
+      ]
+    },
+    "cyc-1901": {
+      "split": "test",
+      "ids": [
+        "cyc-1901"
+      ]
+    },
+    "cyc-2032": {
+      "split": "train",
+      "ids": [
+        "cyc-2032"
+      ]
+    },
+    "cyc-0886": {
+      "split": "val",
+      "ids": [
+        "cyc-0886"
+      ]
+    },
+    "cyc-1402": {
+      "split": "test",
+      "ids": [
+        "cyc-1402"
+      ]
+    },
+    "cyc-0966": {
+      "split": "train",
+      "ids": [
+        "cyc-0966"
+      ]
+    },
+    "cyc-1405": {
+      "split": "val",
+      "ids": [
+        "cyc-1405"
+      ]
+    },
+    "cyc-0508": {
+      "split": "test",
+      "ids": [
+        "cyc-0508"
+      ]
+    },
+    "cyc-1264": {
+      "split": "train",
+      "ids": [
+        "cyc-1264"
+      ]
+    },
+    "cyc-2181": {
+      "split": "val",
+      "ids": [
+        "cyc-2181"
+      ]
+    },
+    "cyc-0447": {
+      "split": "test",
+      "ids": [
+        "cyc-0447"
+      ]
+    },
+    "cyc-2239": {
+      "split": "train",
+      "ids": [
+        "cyc-2239"
+      ]
+    },
+    "cyc-0520": {
+      "split": "val",
+      "ids": [
+        "cyc-0520"
+      ]
+    },
+    "cyc-0193": {
+      "split": "test",
+      "ids": [
+        "cyc-0193"
+      ]
+    },
+    "cyc-1062": {
+      "split": "train",
+      "ids": [
+        "cyc-1062"
+      ]
+    },
+    "cyc-1591": {
+      "split": "val",
+      "ids": [
+        "cyc-1591"
+      ]
+    },
+    "cyc-0882": {
+      "split": "test",
+      "ids": [
+        "cyc-0882"
+      ]
+    },
+    "cyc-1159": {
+      "split": "train",
+      "ids": [
+        "cyc-1159"
+      ]
+    },
+    "cyc-1629": {
+      "split": "val",
+      "ids": [
+        "cyc-1629"
+      ]
+    },
+    "cyc-0377": {
+      "split": "test",
+      "ids": [
+        "cyc-0377"
+      ]
+    },
+    "cyc-0680": {
+      "split": "train",
+      "ids": [
+        "cyc-0680"
+      ]
+    },
+    "cyc-1817": {
+      "split": "val",
+      "ids": [
+        "cyc-1817"
+      ]
+    },
+    "cyc-1352": {
+      "split": "test",
+      "ids": [
+        "cyc-1352"
+      ]
+    },
+    "cyc-0374": {
+      "split": "train",
+      "ids": [
+        "cyc-0374"
+      ]
+    },
+    "ayi-028": {
+      "split": "val",
+      "ids": [
+        "ayi-028"
+      ]
+    },
+    "cyc-0541": {
+      "split": "test",
+      "ids": [
+        "cyc-0541"
+      ]
+    },
+    "cyc-0889": {
+      "split": "train",
+      "ids": [
+        "cyc-0889"
+      ]
+    },
+    "cyc-0685": {
+      "split": "val",
+      "ids": [
+        "cyc-0685"
+      ]
+    },
+    "cyc-2218": {
+      "split": "test",
+      "ids": [
+        "cyc-2218"
+      ]
+    },
+    "cyc-0404": {
+      "split": "train",
+      "ids": [
+        "cyc-0404"
+      ]
+    },
+    "ayi-018": {
+      "split": "val",
+      "ids": [
+        "ayi-018"
+      ]
+    },
+    "cyc-0710": {
+      "split": "test",
+      "ids": [
+        "cyc-0710"
+      ]
+    },
+    "cyc-1713": {
+      "split": "train",
+      "ids": [
+        "cyc-1713"
+      ]
+    },
+    "cyc-0388": {
+      "split": "val",
+      "ids": [
+        "cyc-0388"
+      ]
+    },
+    "cyc-1309": {
+      "split": "test",
+      "ids": [
+        "cyc-1309"
+      ]
+    },
+    "cyc-1719": {
+      "split": "train",
+      "ids": [
+        "cyc-1719"
+      ]
+    },
+    "cyc-1577": {
+      "split": "val",
+      "ids": [
+        "cyc-1577"
+      ]
+    },
+    "cyc-0545": {
+      "split": "test",
+      "ids": [
+        "cyc-0545"
+      ]
+    },
+    "cyc-0843": {
+      "split": "train",
+      "ids": [
+        "cyc-0843"
+      ]
+    },
+    "cyc-1069": {
+      "split": "val",
+      "ids": [
+        "cyc-1069"
+      ]
+    },
+    "cyc-0248": {
+      "split": "test",
+      "ids": [
+        "cyc-0248"
+      ]
+    },
+    "cyc-2246": {
+      "split": "train",
+      "ids": [
+        "cyc-2246"
+      ]
+    },
+    "cyc-1859": {
+      "split": "val",
+      "ids": [
+        "cyc-1859"
+      ]
+    },
+    "cyc-1250": {
+      "split": "test",
+      "ids": [
+        "cyc-1250"
+      ]
+    },
+    "cyc-0263": {
+      "split": "train",
+      "ids": [
+        "cyc-0263"
+      ]
+    },
+    "cyc-2115": {
+      "split": "val",
+      "ids": [
+        "cyc-2115"
+      ]
+    },
+    "cyc-1480": {
+      "split": "test",
+      "ids": [
+        "cyc-1480"
+      ]
+    },
+    "cyc-0008": {
+      "split": "train",
+      "ids": [
+        "cyc-0008"
+      ]
+    },
+    "cyc-1606": {
+      "split": "val",
+      "ids": [
+        "cyc-1606"
+      ]
+    },
+    "cyc-1704": {
+      "split": "test",
+      "ids": [
+        "cyc-1704"
+      ]
+    },
+    "cyc-2168": {
+      "split": "train",
+      "ids": [
+        "cyc-2168"
+      ]
+    },
+    "cyc-1670": {
+      "split": "val",
+      "ids": [
+        "cyc-1670"
+      ]
+    },
+    "cyc-0372": {
+      "split": "test",
+      "ids": [
+        "cyc-0372"
+      ]
+    },
+    "cyc-0788": {
+      "split": "train",
+      "ids": [
+        "cyc-0788"
+      ]
+    },
+    "cyc-0824": {
+      "split": "val",
+      "ids": [
+        "cyc-0824"
+      ]
+    },
+    "cyc-0243": {
+      "split": "test",
+      "ids": [
+        "cyc-0243"
+      ]
+    },
+    "cyc-0809": {
+      "split": "train",
+      "ids": [
+        "cyc-0809"
+      ]
+    },
+    "cyc-1048": {
+      "split": "val",
+      "ids": [
+        "cyc-1048"
+      ]
+    },
+    "cyc-2129": {
+      "split": "test",
+      "ids": [
+        "cyc-2129"
+      ]
+    },
+    "cyc-2103": {
+      "split": "train",
+      "ids": [
+        "cyc-2103"
+      ]
+    },
+    "cyc-0079": {
+      "split": "val",
+      "ids": [
+        "cyc-0079"
+      ]
+    },
+    "cyc-2191": {
+      "split": "test",
+      "ids": [
+        "cyc-2191"
+      ]
+    },
+    "cyc-0033": {
+      "split": "train",
+      "ids": [
+        "cyc-0033"
+      ]
+    },
+    "cyc-0601": {
+      "split": "val",
+      "ids": [
+        "cyc-0601"
+      ]
+    },
+    "cyc-0403": {
+      "split": "test",
+      "ids": [
+        "cyc-0403"
+      ]
+    },
+    "cyc-1646": {
+      "split": "train",
+      "ids": [
+        "cyc-1646"
+      ]
+    },
+    "ayi-007": {
+      "split": "val",
+      "ids": [
+        "ayi-007"
+      ]
+    },
+    "ayi-032": {
+      "split": "test",
+      "ids": [
+        "ayi-032"
+      ]
+    },
+    "cyc-1763": {
+      "split": "train",
+      "ids": [
+        "cyc-1763"
+      ]
+    },
+    "cyc-0318": {
+      "split": "val",
+      "ids": [
+        "cyc-0318"
+      ]
+    },
+    "cyc-1385": {
+      "split": "test",
+      "ids": [
+        "cyc-1385"
+      ]
+    },
+    "cyc-1514": {
+      "split": "train",
+      "ids": [
+        "cyc-1514"
+      ]
+    },
+    "cyc-0608": {
+      "split": "val",
+      "ids": [
+        "cyc-0608"
+      ]
+    },
+    "cyc-1298": {
+      "split": "test",
+      "ids": [
+        "cyc-1298"
+      ]
+    },
+    "cyc-0031": {
+      "split": "train",
+      "ids": [
+        "cyc-0031"
+      ]
+    },
+    "cyc-0837": {
+      "split": "val",
+      "ids": [
+        "cyc-0837"
+      ]
+    },
+    "cyc-0133": {
+      "split": "test",
+      "ids": [
+        "cyc-0133"
+      ]
+    },
+    "cyc-1259": {
+      "split": "train",
+      "ids": [
+        "cyc-1259"
+      ]
+    },
+    "cyc-1063": {
+      "split": "val",
+      "ids": [
+        "cyc-1063"
+      ]
+    },
+    "cyc-1860": {
+      "split": "test",
+      "ids": [
+        "cyc-1860"
+      ]
+    },
+    "ayi-005": {
+      "split": "train",
+      "ids": [
+        "ayi-005"
+      ]
+    },
+    "cyc-1468": {
+      "split": "val",
+      "ids": [
+        "cyc-1468"
+      ]
+    },
+    "cyc-0795": {
+      "split": "test",
+      "ids": [
+        "cyc-0795"
+      ]
+    },
+    "cyc-0071": {
+      "split": "train",
+      "ids": [
+        "cyc-0071"
+      ]
+    },
+    "cyc-0844": {
+      "split": "val",
+      "ids": [
+        "cyc-0844"
+      ]
+    },
+    "cyc-0056": {
+      "split": "test",
+      "ids": [
+        "cyc-0056"
+      ]
+    },
+    "cyc-2235": {
+      "split": "train",
+      "ids": [
+        "cyc-2235"
+      ]
+    },
+    "cyc-1979": {
+      "split": "val",
+      "ids": [
+        "cyc-1979"
+      ]
+    },
+    "cyc-0381": {
+      "split": "test",
+      "ids": [
+        "cyc-0381"
+      ]
+    },
+    "cyc-0226": {
+      "split": "train",
+      "ids": [
+        "cyc-0226"
+      ]
+    },
+    "cyc-2154": {
+      "split": "val",
+      "ids": [
+        "cyc-2154"
+      ]
+    },
+    "cyc-0755": {
+      "split": "test",
+      "ids": [
+        "cyc-0755"
+      ]
+    },
+    "cyc-2220": {
+      "split": "train",
+      "ids": [
+        "cyc-2220"
+      ]
+    },
+    "cyc-1754": {
+      "split": "val",
+      "ids": [
+        "cyc-1754"
+      ]
+    },
+    "cyc-0235": {
+      "split": "test",
+      "ids": [
+        "cyc-0235"
+      ]
+    },
+    "cyc-1965": {
+      "split": "train",
+      "ids": [
+        "cyc-1965"
+      ]
+    },
+    "gdpr-023": {
+      "split": "val",
+      "ids": [
+        "gdpr-023"
+      ]
+    },
+    "cyc-0562": {
+      "split": "test",
+      "ids": [
+        "cyc-0562"
+      ]
+    },
+    "cyc-1420": {
+      "split": "train",
+      "ids": [
+        "cyc-1420"
+      ]
+    },
+    "cyc-1033": {
+      "split": "val",
+      "ids": [
+        "cyc-1033"
+      ]
+    },
+    "cyc-0389": {
+      "split": "test",
+      "ids": [
+        "cyc-0389"
+      ]
+    },
+    "cyc-0948": {
+      "split": "train",
+      "ids": [
+        "cyc-0948"
+      ]
+    },
+    "cyc-2230": {
+      "split": "val",
+      "ids": [
+        "cyc-2230"
+      ]
+    },
+    "cyc-1759": {
+      "split": "test",
+      "ids": [
+        "cyc-1759"
+      ]
+    },
+    "cyc-1609": {
+      "split": "train",
+      "ids": [
+        "cyc-1609"
+      ]
+    },
+    "cyc-1810": {
+      "split": "val",
+      "ids": [
+        "cyc-1810"
+      ]
+    },
+    "cyc-0342": {
+      "split": "test",
+      "ids": [
+        "cyc-0342"
+      ]
+    },
+    "cyc-1324": {
+      "split": "train",
+      "ids": [
+        "cyc-1324"
+      ]
+    },
+    "gdpr-081": {
+      "split": "val",
+      "ids": [
+        "gdpr-081"
+      ]
+    },
+    "cyc-1462": {
+      "split": "test",
+      "ids": [
+        "cyc-1462"
+      ]
+    },
+    "cyc-1173": {
+      "split": "train",
+      "ids": [
+        "cyc-1173"
+      ]
+    },
+    "cyc-0411": {
+      "split": "val",
+      "ids": [
+        "cyc-0411"
+      ]
+    },
+    "cyc-0386": {
+      "split": "test",
+      "ids": [
+        "cyc-0386"
+      ]
+    },
+    "cyc-0058": {
+      "split": "train",
+      "ids": [
+        "cyc-0058"
+      ]
+    },
+    "gdpr-094": {
+      "split": "val",
+      "ids": [
+        "gdpr-094"
+      ]
+    },
+    "gdpr-104": {
+      "split": "test",
+      "ids": [
+        "gdpr-104"
+      ]
+    },
+    "cyc-0952": {
+      "split": "train",
+      "ids": [
+        "cyc-0952"
+      ]
+    },
+    "cyc-1421": {
+      "split": "val",
+      "ids": [
+        "cyc-1421"
+      ]
+    },
+    "cyc-0047": {
+      "split": "test",
+      "ids": [
+        "cyc-0047"
+      ]
+    },
+    "cyc-1273": {
+      "split": "train",
+      "ids": [
+        "cyc-1273"
+      ]
+    },
+    "cyc-1908": {
+      "split": "val",
+      "ids": [
+        "cyc-1908"
+      ]
+    },
+    "cyc-1683": {
+      "split": "test",
+      "ids": [
+        "cyc-1683"
+      ]
+    },
+    "cyc-0080": {
+      "split": "train",
+      "ids": [
+        "cyc-0080"
+      ]
+    },
+    "cyc-1889": {
+      "split": "val",
+      "ids": [
+        "cyc-1889"
+      ]
+    },
+    "cyc-0181": {
+      "split": "test",
+      "ids": [
+        "cyc-0181"
+      ]
+    },
+    "cyc-0443": {
+      "split": "train",
+      "ids": [
+        "cyc-0443"
+      ]
+    },
+    "cyc-0554": {
+      "split": "val",
+      "ids": [
+        "cyc-0554"
+      ]
+    },
+    "cyc-1915": {
+      "split": "test",
+      "ids": [
+        "cyc-1915"
+      ]
+    },
+    "gdpr-077": {
+      "split": "train",
+      "ids": [
+        "gdpr-077"
+      ]
+    },
+    "cyc-0102": {
+      "split": "val",
+      "ids": [
+        "cyc-0102"
+      ]
+    },
+    "cyc-1574": {
+      "split": "test",
+      "ids": [
+        "cyc-1574"
+      ]
     }
   },
-  "excluded_source_ids": {
+  "excluded_claimrag_ids": {
     "2": "question_depends_on_external_context",
     "3": "label_Partially Correct",
     "4": "label_Partially Correct",

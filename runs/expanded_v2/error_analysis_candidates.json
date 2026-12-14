@@ -1,0 +1,450 @@
+[
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "cyc-0222",
+    "question": "What are the requirements for processors to process data only on documented instructions from the controller under the GDPR?",
+    "reference_answer": "Under the GDPR, processors are required to process personal data only on documented instructions from the controller, as specified in Article 28(3)(a). Purpose: The processor processes data on behalf of the controller, necessitating clear instructions from the controller related to each processing activity. This ensures that the processor acts strictly within the scope defined by the controller. Content of Instructions: Instructions can include permissible and unacceptable handling of personal data, detailed procedures for processing, ways to secure data, and more.",
+    "M1_prediction": "Under the GDPR, data subjects have the right to erasure (Article 17(1)): The controller or processor is a controller, if a controller or processor must be if the controller, a controller, and the data is if the controller.",
+    "M1_F1": 25.74,
+    "M2_prediction": "Under the GDPR, processors must document the processing of personal data in a manner incompatible with the GDPR.",
+    "M2_F1": 18.6,
+    "M3_prediction": "The controller and processor is governed by the GDPR, as stipulated in Article 32(1), which governs the processing of personal data in a manner incompatible with the processing. This includes ensuring that the controller is not able to process personal data on behalf of the controller, as stated in Article 33(1). This means that the processor must ensure that the data subject’s rights and rights of data subjects are not obligated to provide the right to the processing, which is a lawful basis for processing personal data.",
+    "M3_F1": 44.9,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 29",
+      "Regulation (EU) 2016/679 (GDPR), Article 28(3)",
+      "Regulation (EU) 2016/679 (GDPR), Article 32(4)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03279,
+        "dense_score": 0.6817,
+        "chunk_id": 321,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 29",
+        "type": "article",
+        "number": 29,
+        "paragraph": null,
+        "title": "Processing under the authority of the controller or processor",
+        "text": "Article 29 (Processing under the authority of the controller or processor): The processor and any person acting under the authority of the controller or of the processor, who has access to personal data, shall not process those data except on instructions from the controller, unless required to do so by Union or Member State law."
+      },
+      {
+        "rank": 2,
+        "score": 0.03175,
+        "dense_score": 0.6057,
+        "chunk_id": 312,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 28(3)",
+        "type": "article",
+        "number": 28,
+        "paragraph": 3,
+        "title": "Processor",
+        "text": "Article 28 (Processor) - Paragraph 3: Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller and that sets out the subject-matter and duration of the processing, the nature and purpose of the processing, the type of personal data and categories of data subjects and the obligations and rights of the controller. That contract or other legal act shall stipulate, in particular, that the processor: (a) processes the personal data only on documented instructions from the controller, including with regard to transfers of personal data to a third country or an international organisation, unless required to do so by Union or Member State law to which the processor is subject; in such a case, the processor shall inform the controller of that legal requirement before processing, unless that law prohibits such information on important grounds of public interest; (b) ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality; (c) takes all measures required pursuant to Article 32; (d) respects the conditions referred to in paragraphs 2 and 4 for engaging another processor; (e) taking into account the nature of the processing, assists the controller by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the controller's obligation to respond to requests for exercising the data subject's rights laid down in Chapter III; (f) assists the controller"
+      },
+      {
+        "rank": 3,
+        "score": 0.03175,
+        "dense_score": 0.6204,
+        "chunk_id": 331,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 32(4)",
+        "type": "article",
+        "number": 32,
+        "paragraph": 4,
+        "title": "Security of processing",
+        "text": "Article 32 (Security of processing) - Paragraph 4: The controller and processor shall take steps to ensure that any natural person acting under the authority of the controller or the processor who has access to personal data does not process them except on instructions from the controller, unless he or she is required to do so by Union or Member State law."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "cyc-1117",
+    "question": "Distinguish the right to erasure (Article 17) from rectification (Article 16) and restriction of processing (Article 18) under GDPR.",
+    "reference_answer": "Purpose: Corrects inaccurate or incomplete data. Scope: Applies when personal data is factually incorrect (e.g., a misspelled name) or lacks essential details (e.g., omitting a middle name in ID verification). Action Required: The controller must update the data without delay. If the data was disclosed to third parties, they must be notified of the correction (Article 16(2)). Example: A customer requests their address be updated in a delivery database after moving house. Purpose: Demands permanent deletion of data when specific conditions are met.",
+    "M1_prediction": "Under the GDPR, data subjects have the right to erasure (Article 17(1)): The controller’s erasure is no longer necessary for the data is a a a a a if the data subject’s if the right is no longer necessary for the data subject’s if the data is a a a a a a a a a a a a a a a a a a a a if the data subject’s if the data subject’s if the right is no longer necessary for the data subject’s if the data subject’s if the right is no longer necessary for the right is",
+    "M1_F1": 13.24,
+    "M2_prediction": "Under GDPR Article 17(1), the right to erasure (Article 17(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)): The right to erasure (Article 16(1)(a)).",
+    "M2_F1": 3.36,
+    "M3_prediction": "Under GDPR Article 17(1), the controller must inform the controller of the processing of personal data concerning the data subject, as stated in Article 17(2)(a) (Article 17(1)(b)) and Article 17(3)(f) is a valid obligation to inform controllers of the data subjects’ rights and freedoms. This means that the controller can provide a clear and clear legal basis for processing personal data. For example, if the data is not collected, the data was collected, or the processing is not necessary for the purpose, a)).",
+    "M3_F1": 26.21,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 19",
+      "Regulation (EU) 2016/679 (GDPR), Article 16",
+      "Regulation (EU) 2016/679 (GDPR), Article 17(2)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03252,
+        "dense_score": 0.7104,
+        "chunk_id": 278,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 19",
+        "type": "article",
+        "number": 19,
+        "paragraph": null,
+        "title": "Notification obligation regarding rectification or erasure of personal data or restriction of",
+        "text": "Article 19 (Notification obligation regarding rectification or erasure of personal data or restriction of): processing The controller shall communicate any rectification or erasure of personal data or restriction of processing carried out in accordance with Article 16, Article 17(1) and Article 18 to each recipient to whom the personal data have been disclosed, unless this proves impossible or involves disproportionate effort. The controller shall inform the data subject about those recipients if the data subject requests it."
+      },
+      {
+        "rank": 2,
+        "score": 0.03125,
+        "dense_score": 0.6802,
+        "chunk_id": 271,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 16",
+        "type": "article",
+        "number": 16,
+        "paragraph": null,
+        "title": "Right to rectification",
+        "text": "Article 16 (Right to rectification): The data subject shall have the right to obtain from the controller without undue delay the rectification of inaccurate personal data concerning him or her. Taking into account the purposes of the processing, the data subject shall have the right to have incomplete personal data completed, including by means of providing a supplementary statement."
+      },
+      {
+        "rank": 3,
+        "score": 0.0308,
+        "dense_score": 0.6969,
+        "chunk_id": 273,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 17(2)",
+        "type": "article",
+        "number": 17,
+        "paragraph": 2,
+        "title": "Right to erasure (‘right to be forgotten’)",
+        "text": "Article 17 (Right to erasure (‘right to be forgotten’)) - Paragraph 2: Where the controller has made the personal data public and is obliged pursuant to paragraph 1 to erase the personal data, the controller, taking account of available technology and the cost of implementation, shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure by such controllers of any links to, or copy or replication of, those personal data."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "gdpr-072",
+    "question": "An employer uses employee medical records to build a predictive model for future staff absenteeism, claiming this is necessary for the legitimate business interest of workforce planning. Is this processing lawful on that basis alone?",
+    "reference_answer": "No, this processing is not lawful on the basis of legitimate interests alone. While legitimate interests can be a valid legal basis for processing personal data under the GDPR, the data in question—employee medical records—qualifies as 'data concerning health,' which is a special category of personal data. The processing of such special categories is generally prohibited unless one of the specific exceptions applies. Therefore, in addition to establishing a lawful basis like legitimate interests, the employer must also satisfy one of the specific conditions for processing special category data, such as obtaining the employees' explicit consent or demonstrating that the processing is necessary for assessing the working capacity of the employee under specific legal safeguards.",
+    "M1_prediction": "Under GDPR, a lawful basis for processing personal data, and Article 6(1)(a) (Article 6(1)(f)) or legitimate interests (Article 6(1)(f)) or legitimate interests (Article 6(1)(f)) or legitimate interests (Article 6(1)(f)) or legitimate interests (Article 6(1)(f)). For example, a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(f))): a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(f))): a Legitim",
+    "M1_F1": 20.92,
+    "M2_prediction": "Under GDPR, employee medical records must establish a predictive model for future staff, as outlined in Article 6(1)(a) (Article 6(1)(a)) and Article 6(1)(b) (Article 6(1)(f)) (Article 6(1)(f)) (Article 6(1)(f)) (Article 6(1)(f)) (Article 6(1)(f)) (Article 6(1)(f)) (Article 6(1)(f))))))))))))))))))))))))))).",
+    "M2_F1": 11.68,
+    "M3_prediction": "The GDPR is a legal obligation to the data subject as outlined in Article 6(1)(a) (Article 6(2)(b)) and the provision of personal data to the controller. This includes ensuring that the data subjects are able to provide information about the processing of their personal data, as stated in Article 9(2)(f) and Article 9(1)(b), which includes a data subject’s rights and freedoms of natural persons, as stipulated in Article 2(1)(f), which states that the processing is not if the data is not in the data processing is if it is not only a lawful basis.",
+    "M3_F1": 32.79,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 9(2)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 40",
+      "Regulation (EU) 2016/679 (GDPR), Recital 35"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03227,
+        "dense_score": 0.4394,
+        "chunk_id": 243,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 9(2)",
+        "type": "article",
+        "number": 9,
+        "paragraph": 2,
+        "title": "Processing of special categories of personal data",
+        "text": "Article 9 (Processing of special categories of personal data) - Paragraph 2: or to persons who have regular contact with it in connection with its purposes and that the personal data are not disclosed outside that body without the consent of the data subjects; (e) processing relates to personal data which are manifestly made public by the data subject; (f) processing is necessary for the establishment, exercise or defence of legal claims or whenever courts are acting in their judicial capacity; (g) processing is necessary for reasons of substantial public interest, on the basis of Union or Member State law which shall be proportionate to the aim pursued, respect the essence of the right to data protection and provide for suitable and specific measures to safeguard the fundamental rights and the interests of the data subject; (h) processing is necessary for the purposes of preventive or occupational medicine, for the assessment of the working capacity of the employee, medical diagnosis, the provision of health or social care or treatment or the management of health or social care systems and services on the basis of Union or Member State law or pursuant to contract with a health professional and subject to the conditions and safeguards referred to in paragraph 3; (i) processing is necessary for reasons of public interest in the area of public health, such as protecting against serious cross-border threats to health or ensuring high standards of quality and safety of health care and of medicinal products or medical devices, on the basis of Union or Member State law which provides"
+      },
+      {
+        "rank": 2,
+        "score": 0.03009,
+        "dense_score": 0.3942,
+        "chunk_id": 49,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 40",
+        "type": "recital",
+        "number": 40,
+        "paragraph": null,
+        "title": "Recital 40",
+        "text": "Recital 40: In order for processing to be lawful, personal data should be processed on the basis of the consent of the data subject concerned or some other legitimate basis, laid down by law, either in this Regulation or in other Union or 4.5.2016 L 119/7 Official Journal of the European Union EN Member State law as referred to in this Regulation, including the necessity for compliance with the legal obligation to which the controller is subject or the necessity for the performance of a contract to which the data subject is party or in order to take steps at the request of the data subject prior to entering into a contract."
+      },
+      {
+        "rank": 3,
+        "score": 0.02862,
+        "dense_score": 0.3795,
+        "chunk_id": 41,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 35",
+        "type": "recital",
+        "number": 35,
+        "paragraph": null,
+        "title": "Recital 35",
+        "text": "Recital 35: Personal data concerning health should include all data pertaining to the health status of a data subject which reveal information relating to the past, current or future physical or mental health status of the data subject. This includes information about the natural person collected in the course of the registration for, or the provision of, health care services as referred to in Directive 2011/24/EU of the European Parliament and of the Council (1) to that natural person; a number, symbol or particular assigned to a natural person to uniquely identify the natural person for health purposes; information derived from the testing or examination of a body part or bodily substance, including from genetic data and biological samples; and any information on, for example, a disease, disability, disease risk, medical history, clinical treatment or the physiological or biomedical state of the data subject independent of its source, for example from a physician or other health professional, a hospital, a medical device or an in vitro diagnostic test."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_IMPROVEMENT",
+    "id": "cyc-0248",
+    "question": "What are the GDPR requirements for notifying cross-border personal data breaches and breaches at non-EU establishments?",
+    "reference_answer": "The GDPR outlines specific requirements for notifying personal data breaches, particularly for cross-border breaches and breaches at non-EU establishments. Notification to Lead Supervisory Authority: Article 33(1) GDPR mandates that when a breach occurs, the controller must notify the supervisory authority competent under Article 55, unless the breach is unlikely to result in a risk to the rights and freedoms of natural persons. Article 56(1) GDPR states that for cross-border processing, the supervisory authority of the main establishment or single establishment of the controller or processor acts as the lead supervisory authority (Article 56(6)).",
+    "M1_prediction": "Under GDPR, a personal data of a Data Protection Impact Assessment (DPIA) (DPIA) (DPIA) (DPIA) (DPIA) (DPIA) under Article 35(1) for processing, and Article 35(1) for processing of a) (Article 35(1)) (Article 35(1)). The DPIA) (Article 35(1)). The DPIA) (Article 35(1)). The DPIA) (Article 35(1)). The DPIA) (Article 35(1)). This is a DPIA) (Article 35(1)). The DPIA) (Article 35(1)). The DPIA) (Article",
+    "M1_F1": 22.39,
+    "M2_prediction": "Under GDPR, a cross-border breach (e.g., unauthorized access, unauthorized access, unauthorized access, or unauthorized access). This includes a clear and clear approach to individuals’ rights and freedoms (Article 6(1)(a)) and unauthorized access (Article 6(1)(b)). This includes a clear, concise, and unambiguous (Article 6(1)(f)). The EU’s responsibilities include a clear, and unambiguous (Article 6(1)(b): A): A): The EU member states.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.",
+    "M2_F1": 21.05,
+    "M3_prediction": "Under GDPR Article 88, a controller must ensure that the data subjects are able to comply with the GDPR. This includes ensuring that the rights of data subjects, as outlined in Article 33(1), which includes a clear and clear legal basis for processing personal data. This means that a data breach is likely to result in a high risk to individuals’ rights and freedoms, as stipulated in Article 32(1), and a third-party mechanism for preventing unauthorized access to personal data in the context of the breach.",
+    "M3_F1": 40.51,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 116",
+      "Regulation (EU) 2016/679 (GDPR), Article 70(1)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 88"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03202,
+        "dense_score": 0.5823,
+        "chunk_id": 141,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 116",
+        "type": "recital",
+        "number": 116,
+        "paragraph": null,
+        "title": "Recital 116",
+        "text": "Recital 116: When personal data moves across borders outside the Union it may put at increased risk the ability of natural persons to exercise data protection rights in particular to protect themselves from the unlawful use or disclosure of that information. At the same time, supervisory authorities may find that they are unable to pursue complaints or conduct investigations relating to the activities outside their borders. Their efforts to work together in the cross-border context may also be hampered by insufficient preventative or remedial powers, inconsistent legal regimes, and practical obstacles like resource constraints. Therefore, there is a need to promote closer cooperation among data protection supervisory authorities to help them exchange information and carry out investigations with their international counterparts. For the purposes of developing international cooperation mechanisms to facilitate and provide international mutual assistance for the enforcement of legislation for the protection of personal data, the Commission and the supervisory authorities should exchange information and cooperate in activities related to the exercise of their powers with competent authorities in third countries, based on reciprocity and in accordance with this Regulation."
+      },
+      {
+        "rank": 2,
+        "score": 0.02946,
+        "dense_score": 0.5274,
+        "chunk_id": 531,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 70(1)",
+        "type": "article",
+        "number": 70,
+        "paragraph": 1,
+        "title": "Tasks of the Board",
+        "text": "Article 70 (Tasks of the Board) - Paragraph 1: criteria and conditions for decisions based on profiling pursuant to Article 22(2); (g) issue guidelines, recommendations and best practices in accordance with point (e) of this paragraph for establishing the personal data breaches and determining the undue delay referred to in Article 33(1) and (2) and for the particular circumstances in which a controller or a processor is required to notify the personal data breach; (h) issue guidelines, recommendations and best practices in accordance with point (e) of this paragraph as to the circumstances in which a personal data breach is likely to result in a high risk to the rights and freedoms of the natural persons referred to in Article 34(1). (i) issue guidelines, recommendations and best practices in accordance with point (e) of this paragraph for the purpose of further specifying the criteria and requirements for personal data transfers based on binding corporate rules adhered to by controllers and binding corporate rules adhered to by processors and on further necessary requirements to ensure the protection of personal data of the data subjects concerned referred to in Article 47; (j) issue guidelines, recommendations and best practices in accordance with point (e) of this paragraph for the purpose of further specifying the criteria and requirements for the personal data transfers on the basis of Article 49(1); (k) draw up guidelines for supervisory authorities concerning the application of measures referred to in Article 58(1), (2) and (3) and the setting of administrative fines pursuant to Article 83; (l) review the practical"
+      },
+      {
+        "rank": 3,
+        "score": 0.0276,
+        "dense_score": 0.5426,
+        "chunk_id": 111,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 88",
+        "type": "recital",
+        "number": 88,
+        "paragraph": null,
+        "title": "Recital 88",
+        "text": "Recital 88: In setting detailed rules concerning the format and procedures applicable to the notification of personal data breaches, due consideration should be given to the circumstances of that breach, including whether or not personal data had been protected by appropriate technical protection measures, effectively limiting the likelihood of identity fraud or other forms of misuse. Moreover, such rules and procedures should take into account the legitimate interests of law-enforcement authorities where early disclosure could unnecessarily hamper the investi­ gation of the circumstances of a personal data breach."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "ayi-016",
+    "question": "What evidence of compliance is needed for accountability?",
+    "reference_answer": "1) Processing records; 2) DPIAs; 3) Internal policies; 4) Processor contracts (Art. 28); 5) Consent records; 6) Rights management procedures; 7) Breach register; 8) Training records; 9) Audits and action plans; 10) Technical security documentation; 11) Certifications; 12) DPO appointment records.",
+    "M1_prediction": "Under GDPR, a lawful basis for processing personal data, and Article 6(1)(a) (Article 6(1)(f)) (Article 6(1)(a)) or legitimate interests (Article 6(1)(f))) or legitimate interests (Article 6(1)(f)). For example, a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(f))): a Legitimate interests (Article 6(1)(f))): a Legitimate interests (Article 6(1)(f))): a Legitimate interests (Article 6(1)(f))))",
+    "M1_F1": 4.55,
+    "M2_prediction": "Under GDPR, data subjects must demonstrate compliance with the GDPR, which includes ensuring compliance with the GDPR.",
+    "M2_F1": 0.0,
+    "M3_prediction": "Under GDPR Article 2(1), the controller must implement appropriate safeguards for processing personal data in a manner incompatible with the GDPR. This includes ensuring that the data subject’s data subject rights and freedoms of natural persons (Article 2(1)(a)) and e.g., a legal basis for processing of personal data.",
+    "M3_F1": 7.14,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 5(2)",
+      "Regulation (EU) 2016/679 (GDPR), Recital 169",
+      "Regulation (EU) 2016/679 (GDPR), Article 6(2)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03252,
+        "dense_score": 0.5207,
+        "chunk_id": 229,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 5(2)",
+        "type": "article",
+        "number": 5,
+        "paragraph": 2,
+        "title": "Principles relating to processing of personal data",
+        "text": "Article 5 (Principles relating to processing of personal data) - Paragraph 2: The controller shall be responsible for, and be able to demonstrate compliance with, paragraph 1 (‘accountability’)."
+      },
+      {
+        "rank": 2,
+        "score": 0.03175,
+        "dense_score": 0.5091,
+        "chunk_id": 204,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 169",
+        "type": "recital",
+        "number": 169,
+        "paragraph": null,
+        "title": "Recital 169",
+        "text": "Recital 169: The Commission should adopt immediately applicable implementing acts where available evidence reveals that a third country, a territory or a specified sector within that third country, or an international organisation does not ensure an adequate level of protection, and imperative grounds of urgency so require."
+      },
+      {
+        "rank": 3,
+        "score": 0.0274,
+        "dense_score": 0.4564,
+        "chunk_id": 231,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 6(2)",
+        "type": "article",
+        "number": 6,
+        "paragraph": 2,
+        "title": "Lawfulness of processing",
+        "text": "Article 6 (Lawfulness of processing) - Paragraph 2: Member States may maintain or introduce more specific provisions to adapt the application of the rules of this Regulation with regard to processing for compliance with points (c) and (e) of paragraph 1 by determining more precisely specific requirements for the processing and other measures to ensure lawful and fair processing including for other specific processing situations as provided for in Chapter IX."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "cyc-1943",
+    "question": "Distinguish between GDPR's data minimization, privacy by design, and transparency requirements for an IoT smart home device manufacturer.",
+    "reference_answer": "The GDPR imposes distinct but complementary obligations on IoT smart home device manufacturers through data minimization, privacy by design, and transparency. Legal requirement: Collect only data strictly necessary for specified purposes. Prohibits excessive or irrelevant data collection. Practical application: An IoT device tracking room occupancy need not record video if motion sensors suffice. For user behavior analytics, avoid storing raw voice data if anonymized usage patterns achieve the same purpose. Compliance step: Conduct a data impact assessment to justify each data field (e.g., “Is precise geolocation required, or can city-level data suffice?”).",
+    "M1_prediction": "Under GDPR Article 25(1), processing of personal data (e.g., data, a) and Article 6(1)(a) (Article 6(1)(a)) (Article 6(1)(a))) (Article 6(1)(b)): a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(b)): a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(f)): a Legitimate interests (Article 6(1)(a",
+    "M1_F1": 7.63,
+    "M2_prediction": "Under GDPR, data minimization (Article 6(1)(a)): A data minimization (Article 6(1)(b)): A data minimization (Article 6(1)(f)): A data minimization (Article 6(1)(f)): A data minimization (Article 6(1)(f)): A data minimization (Article 6(1)(f)): A data minimization (Article 6(1)(f)): A data minimization (Article 6(1)(b)).",
+    "M2_F1": 14.75,
+    "M3_prediction": "Under GDPR, the controller must implement appropriate technical and organisational measures to ensure that the data protection measures are incorporated in the GDPR.",
+    "M3_F1": 7.41,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 78",
+      "Regulation (EU) 2016/679 (GDPR), Article 25(2)",
+      "Regulation (EU) 2016/679 (GDPR), Article 25(1)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03202,
+        "dense_score": 0.4968,
+        "chunk_id": 99,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 78",
+        "type": "recital",
+        "number": 78,
+        "paragraph": null,
+        "title": "Recital 78",
+        "text": "Recital 78: The protection of the rights and freedoms of natural persons with regard to the processing of personal data require that appropriate technical and organisational measures be taken to ensure that the requirements of this Regulation are met. In order to be able to demonstrate compliance with this Regulation, the controller should adopt internal policies and implement measures which meet in particular the principles of data protection by design and data protection by default. Such measures could consist, inter alia, of minimising the processing of personal data, pseudonymising personal data as soon as possible, transparency with regard to the functions and processing of personal data, enabling the data subject to monitor the data processing, enabling the controller to create and improve security features. When developing, designing, selecting and using applications, services and products that are based on the processing of personal data or process personal data to fulfil their task, producers of the products, services and applications should be encouraged to take into account the right to data protection when developing and designing such products, services and applications and, with due regard to the state of the art, to make sure that controllers and processors are able to fulfil their data protection obligations. The principles of data protection by design and by default should also be taken into consideration in the context of public tenders."
+      },
+      {
+        "rank": 2,
+        "score": 0.03151,
+        "dense_score": 0.4573,
+        "chunk_id": 300,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 25(2)",
+        "type": "article",
+        "number": 25,
+        "paragraph": 2,
+        "title": "Data protection by design and by default",
+        "text": "Article 25 (Data protection by design and by default) - Paragraph 2: The controller shall implement appropriate technical and organisational measures for ensuring that, by default, only personal data which are necessary for each specific purpose of the processing are processed. That obligation applies to the amount of personal data collected, the extent of their processing, the period of their storage and their accessibility. In particular, such measures shall ensure that by default personal data are not made accessible without the individual's intervention to an indefinite number of natural persons."
+      },
+      {
+        "rank": 3,
+        "score": 0.03101,
+        "dense_score": 0.4607,
+        "chunk_id": 299,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 25(1)",
+        "type": "article",
+        "number": 25,
+        "paragraph": 1,
+        "title": "Data protection by design and by default",
+        "text": "Article 25 (Data protection by design and by default) - Paragraph 1: Taking into account the state of the art, the cost of implementation and the nature, scope, context and purposes of processing as well as the risks of varying likelihood and severity for rights and freedoms of natural persons posed by the processing, the controller shall, both at the time of the determination of the means for processing and at the time of the processing itself, implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner and to integrate the necessary safeguards into the processing in order to meet the requirements of this Regulation and protect the rights of data subjects."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "cyc-1795",
+    "question": "What GDPR obligations must CloudHost meet when appointing a U.S.-based sub-processor for a French client under a data processing agreement?",
+    "reference_answer": "CloudHost must obtain prior specific or general written authorization from the French e-commerce client (the controller) before engaging the U.S. sub-processor. If the DPA includes a general authorization clause, CloudHost must notify the client of the new sub-processor and allow the client to object. If the DPA requires specific approval, CloudHost must obtain written consent before onboarding the sub-processor. Example: Update the DPA to list the U.S. backup service and its processing activities, or issue a formal notice to the client for approval.",
+    "M1_prediction": "Under the GDPR, data subjects have the right to erasure (Article 17(1)): The controller must be a data is the right is a a a a a a a a a a a a a a a a a a a a a data is no longer necessary for the data subject’ rights (Article 17(1)(a)). This includes a) or (Article 17(1)(b)).",
+    "M1_F1": 11.76,
+    "M2_prediction": "CloudHost must appoint a U.S. (Article 6(1)(a)): CloudHost must appoint a U.S. (Article 6(1)(f)): CloudHost must appoint a U.S. (Article 6(1)(f)): CloudHost must appoint a U.S. (Article 6(1)(f)): CloudHost must appoint a sub-processors.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.g.",
+    "M2_F1": 16.49,
+    "M3_prediction": "The GDPR is binding on the controller, as outlined in Article 4(1)(a) (Article 6(1)(b)) and Article 4(f) is a binding agreement for the processing of personal data, as stated in Article 6(2)(b), which states that the controller must provide appropriate safeguards for processing personal data. This includes ensuring that the processing activities are governed by the GDPR.",
+    "M3_F1": 13.45,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Article 28(4)",
+      "Regulation (EU) 2016/679 (GDPR), Article 28(3)",
+      "Regulation (EU) 2016/679 (GDPR), Article 47(2)"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03279,
+        "dense_score": 0.4769,
+        "chunk_id": 314,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 28(4)",
+        "type": "article",
+        "number": 28,
+        "paragraph": 4,
+        "title": "Processor",
+        "text": "Article 28 (Processor) - Paragraph 4: Where a processor engages another processor for carrying out specific processing activities on behalf of the controller, the same data protection obligations as set out in the contract or other legal act between the controller and the processor as referred to in paragraph 3 shall be imposed on that other processor by way of a contract or other legal act under Union or Member State law, in particular providing sufficient guarantees to implement appropriate technical and organisational measures in such a manner that the processing will meet the requirements of this Regulation. Where that other processor fails to fulfil its data protection obligations, the initial processor shall remain fully liable to the controller for the performance of that other processor's obligations."
+      },
+      {
+        "rank": 2,
+        "score": 0.0315,
+        "dense_score": 0.4737,
+        "chunk_id": 312,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 28(3)",
+        "type": "article",
+        "number": 28,
+        "paragraph": 3,
+        "title": "Processor",
+        "text": "Article 28 (Processor) - Paragraph 3: Processing by a processor shall be governed by a contract or other legal act under Union or Member State law, that is binding on the processor with regard to the controller and that sets out the subject-matter and duration of the processing, the nature and purpose of the processing, the type of personal data and categories of data subjects and the obligations and rights of the controller. That contract or other legal act shall stipulate, in particular, that the processor: (a) processes the personal data only on documented instructions from the controller, including with regard to transfers of personal data to a third country or an international organisation, unless required to do so by Union or Member State law to which the processor is subject; in such a case, the processor shall inform the controller of that legal requirement before processing, unless that law prohibits such information on important grounds of public interest; (b) ensures that persons authorised to process the personal data have committed themselves to confidentiality or are under an appropriate statutory obligation of confidentiality; (c) takes all measures required pursuant to Article 32; (d) respects the conditions referred to in paragraphs 2 and 4 for engaging another processor; (e) taking into account the nature of the processing, assists the controller by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the controller's obligation to respond to requests for exercising the data subject's rights laid down in Chapter III; (f) assists the controller"
+      },
+      {
+        "rank": 3,
+        "score": 0.01613,
+        "dense_score": 0.4752,
+        "chunk_id": 422,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 47(2)",
+        "type": "article",
+        "number": 47,
+        "paragraph": 2,
+        "title": "Binding corporate rules",
+        "text": "Article 47 (Binding corporate rules) - Paragraph 2: The binding corporate rules referred to in paragraph 1 shall specify at least: (a) the structure and contact details of the group of undertakings, or group of enterprises engaged in a joint economic activity and of each of its members; (b) the data transfers or set of transfers, including the categories of personal data, the type of processing and its purposes, the type of data subjects affected and the identification of the third country or countries in question; (c) their legally binding nature, both internally and externally; (d) the application of the general data protection principles, in particular purpose limitation, data minimisation, limited storage periods, data quality, data protection by design and by default, legal basis for processing, processing of special categories of personal data, measures to ensure data security, and the requirements in respect of onward transfers to bodies not bound by the binding corporate rules; (e) the rights of data subjects in regard to processing and the means to exercise those rights, including the right not to be subject to decisions based solely on automated processing, including profiling in accordance with Article 22, the right to lodge a complaint with the competent supervisory authority and before the competent courts of the Member States in accordance with Article 79, and to obtain redress and, where appropriate, compensation for a breach of the binding corporate rules; (f) the acceptance by the controller or processor established on the territory of a Member State of liability for any breaches of the binding"
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  },
+  {
+    "category": "M3_REMAINING_ERROR",
+    "id": "cyc-0386",
+    "question": "What GDPR obligations apply to FashionHub regarding the customer's right to erasure request?",
+    "reference_answer": "FashionHub must authenticate the requester using reliable methods (e.g., matching email/account details or requiring ID verification) to prevent unauthorized erasure. This step is critical when handling sensitive disputes. Note: Article 17(3) exemptions may apply if retention is legally mandated (e.g., tax records under national law) or for defending legal claims (the unresolved dispute might temporarily block erasure). If the dispute is ongoing, FashionHub may delay erasure under Article 17(3)(e) until the statute of limitations expires or the claim is settled.",
+    "M1_prediction": "Under the GDPR, data subjects have the right to erasure (Article 17(1)): The right to erasure is no longer necessary for the right is a a a a a a a a a a a if the right is no longer necessary for the data is no longer necessary for the data subject’s if the data is no longer necessary for the data is no longer necessary for the data is no longer necessary for the data subject’s if the data is a a a a a a a a a a a a a a a a a a a a a a a a",
+    "M1_F1": 17.91,
+    "M2_prediction": "FashionHub must ensure the data subject’s right to erasure request (Article 6(1)(a)) is a valid basis (Article 6(1)(b)). FashionHub must ensure the data subject’s right to erasure request (Article 6(1)(f)) and (b) (Article 6(1)(f)). FashionHub must ensure the data subject’s data is processed (Article 6(1)(f)) and (b) (Article 6(1)(a))))))))))))))).",
+    "M2_F1": 16.67,
+    "M3_prediction": "FashionHub must inform the controller of the data subject’s rights and freedoms of processing, as stipulated in Article 17(1)(a) (Article 17(3)(b)) and the right to erasure (Articles 17(3)). This means that the controller must provide appropriate safeguards for the processing of personal data, as stated in Article 18(1)(b). The data subject must notify the controller about the processing activities of their personal data in a manner incompatible with the data subjects’ rights and rights of the controller.",
+    "M3_F1": 14.18,
+    "M3_citations": [
+      "Regulation (EU) 2016/679 (GDPR), Recital 66",
+      "Regulation (EU) 2016/679 (GDPR), Article 17(2)",
+      "Regulation (EU) 2016/679 (GDPR), Article 19"
+    ],
+    "M3_retrieved_passages": [
+      {
+        "rank": 1,
+        "score": 0.03202,
+        "dense_score": 0.5355,
+        "chunk_id": 85,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Recital 66",
+        "type": "recital",
+        "number": 66,
+        "paragraph": null,
+        "title": "Recital 66",
+        "text": "Recital 66: To strengthen the right to be forgotten in the online environment, the right to erasure should also be extended in such a way that a controller who has made the personal data public should be obliged to inform the controllers which are processing such personal data to erase any links to, or copies or replications of those personal data. In doing so, that controller should take reasonable steps, taking into account available technology and the means available to the controller, including technical measures, to inform the controllers which are processing the personal data of the data subject's request."
+      },
+      {
+        "rank": 2,
+        "score": 0.03151,
+        "dense_score": 0.5685,
+        "chunk_id": 273,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 17(2)",
+        "type": "article",
+        "number": 17,
+        "paragraph": 2,
+        "title": "Right to erasure (‘right to be forgotten’)",
+        "text": "Article 17 (Right to erasure (‘right to be forgotten’)) - Paragraph 2: Where the controller has made the personal data public and is obliged pursuant to paragraph 1 to erase the personal data, the controller, taking account of available technology and the cost of implementation, shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure by such controllers of any links to, or copy or replication of, those personal data."
+      },
+      {
+        "rank": 3,
+        "score": 0.0315,
+        "dense_score": 0.5489,
+        "chunk_id": 278,
+        "citation": "Regulation (EU) 2016/679 (GDPR), Article 19",
+        "type": "article",
+        "number": 19,
+        "paragraph": null,
+        "title": "Notification obligation regarding rectification or erasure of personal data or restriction of",
+        "text": "Article 19 (Notification obligation regarding rectification or erasure of personal data or restriction of): processing The controller shall communicate any rectification or erasure of personal data or restriction of processing carried out in accordance with Article 16, Article 17(1) and Article 18 to each recipient to whom the personal data have been disclosed, unless this proves impossible or involves disproportionate effort. The controller shall inform the data subject about those recipients if the data subject requests it."
+      }
+    ],
+    "diagnosis_guide": "Kiểm tra M3_retrieved_passages để kết luận lỗi do: Retrieval / Generation / Both"
+  }
+]

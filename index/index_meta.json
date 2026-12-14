@@ -11,7 +11,7 @@
   "similarity": "cosine (IndexFlatIP + L2 normalized)",
   "leakage_check": {
     "test_file_found": true,
-    "test_samples": 8,
+    "test_samples": 100,
     "leaked_questions": 0,
     "leaked_reference_answers": 0,
     "status": "CLEAN"

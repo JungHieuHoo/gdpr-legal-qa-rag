@@ -12,3 +12,5 @@ sentence-transformers
 rouge-score
 bert-score
 tqdm
+fastapi
+uvicorn
