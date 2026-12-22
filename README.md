@@ -81,6 +81,19 @@ To score the saved `expanded_v2` predictions without retraining:
 & $python evaluate.py --run_dir runs/expanded_v2
 ```
 
+## Run the Interactive Web App
+
+Launch the built-in FastAPI demo web app (`app.py`):
+
+```powershell
+& $python app.py
+```
+
+Open `http://127.0.0.1:8000` in your browser to:
+- Compare **M1**, **M2**, and **M3** live on custom or preset GDPR questions.
+- Inspect **Hybrid (FAISS + BM25 + RRF)**, **FAISS**, or **BM25** retrieved passages and legal citations.
+- Browse all **100 held-out test samples** and featured error-analysis cases side by side.
+
 ## Outputs (`runs/expanded_v2/`)
 
 | File | Contents |
